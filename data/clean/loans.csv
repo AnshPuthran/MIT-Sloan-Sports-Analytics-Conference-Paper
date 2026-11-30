@@ -1,0 +1,927 @@
+pid,player,club,mco,loan_start,return_start,dest,loan_type,loan_fee_m,acq_route,acq_fee_m,outcome,group
+215,Roque Santa Cruz,Manchester City,City Football Group,2010,2010,Blackburn,outside,0.0,bought_fee,21.2,stay,CFG
+3136,Darren Huckerby,Manchester City,City Football Group,2002,2002,Nott'm Forest,outside,0.0,bought_fee,4.5,stay,CFG
+3207,Thierry Henry,New York Red Bulls,Red Bull GmbH,2011,2011,Arsenal,outside,0.0,free,0.0,stay,RedBull
+3291,Gareth Barry,Manchester City,City Football Group,2013,2013,Everton,outside,0.0,bought_fee,13.9,stay,CFG
+3297,Craig Bellamy,Manchester City,City Football Group,2010,2010,Cardiff,outside,0.0,bought_fee,15.5,stay,CFG
+3302,Mikkel Bischoff,Manchester City,City Football Group,2004,2004,Wolves,outside,0.0,bought_fee,0.95,loan_again,CFG
+3302,Mikkel Bischoff,Manchester City,City Football Group,2004,2004,Wolves,outside,0.0,bought_fee,0.95,loan_again,CFG
+3302,Mikkel Bischoff,Manchester City,City Football Group,2005,2005,Sheff Wed,outside,0.0,bought_fee,0.95,stay,CFG
+3310,Nicky Weaver,Manchester City,City Football Group,2005,2005,Sheff Wed,outside,0.0,unknown,,stay,CFG
+3317,Jeff Whitley,Manchester City,City Football Group,2001,2001,Notts County,outside,0.0,unknown,,stay,CFG
+3317,Jeff Whitley,Manchester City,City Football Group,2002,2002,Notts County,outside,0.0,unknown,,stay,CFG
+3355,Rhys Day,Manchester City,City Football Group,2002,2002,Mansfield Town,outside,0.0,unknown,,released,CFG
+3466,Kevin Stuhr-Ellegaard,Manchester City,City Football Group,2004,2004,Blackpool,outside,0.0,bought_fee,1.2,stay,CFG
+3682,Wayne Bridge,Manchester City,City Football Group,2010,2010,West Ham,outside,0.35,bought_fee,13.0,stay,CFG
+3682,Wayne Bridge,Manchester City,City Football Group,2011,2011,Sunderland,outside,0.0,bought_fee,13.0,stay,CFG
+3682,Wayne Bridge,Manchester City,City Football Group,2012,2012,Brighton,outside,0.0,bought_fee,13.0,stay,CFG
+3743,Danny Mills,Manchester City,City Football Group,2006,2006,Hull City,outside,0.0,free,0.0,stay,CFG
+3743,Danny Mills,Manchester City,City Football Group,2007,2007,Charlton,outside,0.0,free,0.0,loan_again,CFG
+3743,Danny Mills,Manchester City,City Football Group,2007,2007,Derby,outside,0.0,free,0.0,loan_again,CFG
+3811,Christian Negouai,Manchester City,City Football Group,2004,2004,Coventry,outside,0.0,bought_fee,2.25,stay,CFG
+7932,Chris Shuker,Manchester City,City Football Group,2000,2000,Macclesfield,outside,0.0,academy,0.0,stay,CFG
+7932,Chris Shuker,Manchester City,City Football Group,2003,2003,Rochdale,outside,0.0,academy,0.0,loan_again,CFG
+7932,Chris Shuker,Manchester City,City Football Group,2003,2003,Hartlepool,outside,0.0,academy,0.0,loan_again,CFG
+7980,David Villa,New York City FC,City Football Group,2014,2014,Melbourne City,sister,0.0,free,0.0,stay,CFG
+8883,Emmanuel Adebayor,Manchester City,City Football Group,2011,2011,Tottenham,outside,2.25,bought_fee,29.0,stay,CFG
+9221,Paul Dickov,Manchester City,City Football Group,2007,2007,Crystal Palace,outside,0.0,free,0.0,loan_again,CFG
+9221,Paul Dickov,Manchester City,City Football Group,2007,2007,Blackpool,outside,0.0,free,0.0,loan_again,CFG
+9976,Tony Grant,Manchester City,City Football Group,2000,2000,West Brom,outside,0.0,unknown,,stay,CFG
+12063,Benjani,Manchester City,City Football Group,2009,2009,Sunderland,outside,0.0,bought_fee,5.2,stay,CFG
+13698,Nick Fenton,Manchester City,City Football Group,2000,2000,Notts County,outside,0.0,unknown,,sold,CFG
+13698,Nick Fenton,Manchester City,City Football Group,2000,2000,Bournemouth,outside,0.0,unknown,,sold,CFG
+13724,Richard Edghill,Manchester City,City Football Group,2000,2000,Birmingham,outside,0.0,unknown,,stay,CFG
+13789,Danny Granville,Manchester City,City Football Group,2000,2000,Norwich,outside,0.0,unknown,,stay,CFG
+15164,Keiren Westwood,Manchester City,City Football Group,2003,2003,Oldham Athletic,outside,0.0,academy,0.0,stay,CFG
+15308,Ronald Gercaliu,Red Bull Salzburg,Red Bull GmbH,2006,2006,Sturm Graz,outside,0.0,bought_fee,1.0,loan_again,RedBull
+16510,Manfred Pamminger,Red Bull Salzburg,Red Bull GmbH,2001,2001,Braunau,outside,0.0,unknown,,released,RedBull
+16639,Douglas Silva,Red Bull Salzburg,Red Bull GmbH,2012,2013,Figueirense FC,outside,0.0,bought_fee,2.6,loan_again,RedBull
+16639,Douglas Silva,Red Bull Salzburg,Red Bull GmbH,2013,2014,Vasco da Gama,outside,0.0,bought_fee,2.6,released,RedBull
+16911,Kasper Schmeichel,Manchester City,City Football Group,2007,2007,Cardiff,outside,0.0,academy,0.0,loan_again,CFG
+16911,Kasper Schmeichel,Manchester City,City Football Group,2007,2007,Coventry,outside,0.0,academy,0.0,loan_again,CFG
+18727,Alexander Pöllhuber,Red Bull Salzburg,Red Bull GmbH,2006,2006,Sturm Graz,outside,0.0,academy,0.0,loan_again,RedBull
+20714,Tal Ben Haim,Manchester City,City Football Group,2008,2008,Sunderland,outside,0.0,bought_fee,6.4,stay,CFG
+20726,Rolando Bianchi,Manchester City,City Football Group,2007,2007,Lazio,outside,0.0,bought_fee,13.0,stay,CFG
+22686,Cephas Malele,Palermo,City Football Group,2016,2016,Leixões,outside,0.0,unknown,,loan_again,CFG
+23086,Gunnar Nielsen,Manchester City,City Football Group,2008,2008,Wrexham,outside,0.0,free,0.0,stay,CFG
+23086,Gunnar Nielsen,Manchester City,City Football Group,2010,2010,Tranmere,outside,0.0,free,0.0,stay,CFG
+25384,Matt Mills,Manchester City,City Football Group,2006,2006,Colchester Utd.,outside,0.0,bought_fee,0.375,stay,CFG
+25384,Matt Mills,Manchester City,City Football Group,2007,2007,Doncaster,outside,0.0,bought_fee,0.375,stay,CFG
+27510,Lee Croft,Manchester City,City Football Group,2004,2004,Oldham Athletic,outside,0.0,academy,0.0,stay,CFG
+27554,Manuel Pamic,Red Bull Salzburg,Red Bull GmbH,2008,2009,Sparta Praha,outside,0.0,bought_fee,0.8,sold,RedBull
+28809,Willo Flood,Manchester City,City Football Group,2003,2003,Rochdale,outside,0.0,academy,0.0,stay,CFG
+28809,Willo Flood,Manchester City,City Football Group,2005,2005,Coventry,outside,0.0,academy,0.0,stay,CFG
+28810,Nedum Onuoha,Manchester City,City Football Group,2010,2010,Sunderland,outside,0.0,academy,0.0,stay,CFG
+29555,Karl Bermingham,Manchester City,City Football Group,2004,2004,Lincoln City,outside,0.0,academy,0.0,stay,CFG
+29555,Karl Bermingham,Manchester City,City Football Group,2005,2005,Burnley,outside,0.0,academy,0.0,stay,CFG
+31552,Scott Sinclair,Manchester City,City Football Group,2013,2013,West Brom,outside,2.3,bought_fee,7.8,stay,CFG
+32414,Josh Saunders,New York City FC,City Football Group,2014,2014,San Antonio,outside,0.0,free,,stay,CFG
+32644,Marc Laird,Manchester City,City Football Group,2006,2006,Northampton,outside,0.0,academy,0.0,stay,CFG
+32644,Marc Laird,Manchester City,City Football Group,2007,2007,Port Vale,outside,0.0,academy,0.0,released,CFG
+32857,Michael Behonick,New York Red Bulls,Red Bull GmbH,2006,2006,Long Island RR,outside,0.0,bought_undisclosed,,sold,RedBull
+34156,Jô,Manchester City,City Football Group,2008,2009,Everton,outside,0.0,bought_fee,24.0,loan_again,CFG
+37766,Chris Killen,Manchester City,City Football Group,2000,2000,Wrexham,outside,0.0,unknown,,stay,CFG
+37766,Chris Killen,Manchester City,City Football Group,2001,2001,Port Vale,outside,0.0,unknown,,stay,CFG
+37834,Felipe Caicedo,Manchester City,City Football Group,2009,2009,Sporting,outside,0.0,bought_fee,7.0,loan_again,CFG
+38220,Greg Sutton,New York Red Bulls,Red Bull GmbH,2000,2000,Cincinnati Riverhawks,outside,0.0,unknown,,sold,RedBull
+38220,Greg Sutton,New York Red Bulls,Red Bull GmbH,2011,2011,Montreal,outside,0.0,free,,sold,RedBull
+40204,Joe Hart,Manchester City,City Football Group,2006,2006,Blackpool,outside,0.0,bought_fee,0.9,loan_again,CFG
+40204,Joe Hart,Manchester City,City Football Group,2006,2006,Tranmere,outside,0.0,bought_fee,0.9,loan_again,CFG
+40204,Joe Hart,Manchester City,City Football Group,2009,2009,Birmingham,outside,1.15,bought_fee,0.9,stay,CFG
+40204,Joe Hart,Manchester City,City Football Group,2017,2017,West Ham,outside,2.3,bought_fee,0.9,stay,CFG
+43131,Danny Allsopp,Manchester City,City Football Group,2000,2000,Bristol Rovers,outside,0.0,unknown,,sold,CFG
+44516,Wolfgang Schober,Red Bull Salzburg,Red Bull GmbH,2010,2010,TSV Hartberg,outside,0.0,academy,0.0,stay,RedBull
+44946,Nathan D'Laryea,Manchester City,City Football Group,2006,2006,Macclesfield,outside,0.0,academy,0.0,stay,CFG
+45274,Michael Johnson,Manchester City,City Football Group,2011,2011,Leicester,outside,0.0,academy,0.0,stay,CFG
+45792,Kelvin Etuhu,Manchester City,City Football Group,2007,2007,Leicester,outside,0.0,academy,0.0,stay,CFG
+45792,Kelvin Etuhu,Manchester City,City Football Group,2009,2009,Cardiff,outside,0.0,academy,0.0,loan_again,CFG
+45792,Kelvin Etuhu,Manchester City,City Football Group,2009,2009,Cardiff,outside,0.0,academy,0.0,loan_again,CFG
+45792,Kelvin Etuhu,Manchester City,City Football Group,2010,2010,Cardiff,outside,0.0,academy,0.0,released,CFG
+45859,Lincom,Red Bull Bragantino,Red Bull GmbH,2015,2015,Corinthians,outside,0.0,free,0.0,stay,RedBull
+46104,Stevan Jovetić,Manchester City,City Football Group,2015,2016,Inter,outside,2.5,bought_fee,26.0,sold,CFG
+51019,Dane Richards,New York Red Bulls,Red Bull GmbH,2015,2015,Indy Eleven,outside,0.0,free,0.0,released,RedBull
+52267,David González,Manchester City,City Football Group,2011,2011,Aberdeen FC,outside,0.0,free,,released,CFG
+53681,Marc Rzatkowski,Red Bull Salzburg,Red Bull GmbH,2017,2018,New York,sister,0.0,bought_fee,2.0,released,RedBull
+55378,Kayke,Yokohama F. Marinos,City Football Group,2016,2017,Santos,outside,0.0,bought_fee,1.8,loan_again,CFG
+55378,Kayke,Yokohama F. Marinos,City Football Group,2017,2018,EC Bahia,outside,0.0,bought_fee,1.8,released,CFG
+55378,Kayke,Yokohama F. Marinos,City Football Group,2018,2018,Fluminense,outside,0.0,bought_fee,1.8,released,CFG
+58579,Shay Logan,Manchester City,City Football Group,2007,2007,Scunthorpe Utd.,outside,0.0,academy,0.0,loan_again,CFG
+58579,Shay Logan,Manchester City,City Football Group,2007,2007,Grimsby Town,outside,0.0,academy,0.0,loan_again,CFG
+58579,Shay Logan,Manchester City,City Football Group,2007,2007,Stockport,outside,0.0,academy,0.0,loan_again,CFG
+58579,Shay Logan,Manchester City,City Football Group,2009,2009,Tranmere,outside,0.0,academy,0.0,stay,CFG
+59866,Victor Moses,Chelsea,BlueCo,2018,2019,Fenerbahçe,outside,0.0,unknown,,loan_again,BlueCo
+60593,Masato Fujita,Yokohama F. Marinos,City Football Group,2010,2011,Yokohama FC,outside,0.0,free,0.0,sold,CFG
+61583,Eunan O'Kane,Leeds United,Red Bull GmbH,2019,2020,Luton,outside,0.0,unknown,,stay,RedBull
+61622,Ched Evans,Manchester City,City Football Group,2007,2007,Norwich,outside,0.0,academy,0.0,stay,CFG
+61625,Karl Moore,Manchester City,City Football Group,2008,2008,Millwall,outside,0.0,academy,0.0,stay,CFG
+61632,Ryan McGivern,Manchester City,City Football Group,2008,2008,Morecambe FC,outside,0.0,academy,0.0,stay,CFG
+61632,Ryan McGivern,Manchester City,City Football Group,2009,2009,Leicester,outside,0.0,academy,0.0,stay,CFG
+61632,Ryan McGivern,Manchester City,City Football Group,2010,2010,Walsall,outside,0.0,academy,0.0,stay,CFG
+61632,Ryan McGivern,Manchester City,City Football Group,2011,2011,Crystal Palace,outside,0.0,academy,0.0,loan_again,CFG
+61632,Ryan McGivern,Manchester City,City Football Group,2011,2011,Bristol City,outside,0.0,academy,0.0,loan_again,CFG
+61632,Ryan McGivern,Manchester City,City Football Group,2012,2012,Hibernian FC,outside,0.0,academy,0.0,stay,CFG
+62839,Jason Hoffman,Melbourne City,City Football Group,2010,2011,Richmond SC,outside,0.0,bought_undisclosed,,stay,CFG
+63562,Song Wang,Shenzhen Peng City,City Football Group,2021,2021,SJZ Gongfu,outside,0.0,free,0.0,released,CFG
+64601,Sunil Chhetri,Mumbai City FC,City Football Group,2015,2015,Bengaluru FC,outside,0.0,bought_fee,0.142,stay,CFG
+65350,Fran Sandaza,Girona,City Football Group,2017,2017,Al-Ahli SC,outside,0.0,free,,released,CFG
+65644,Christian Bekamenga,Troyes,City Football Group,2015,2015,Lens,outside,0.0,bought_fee,0.3,loan_again,CFG
+67420,Luke Ayling,Leeds United,Red Bull GmbH,2023,2023,Middlesbrough,outside,0.0,unknown,,stay,RedBull
+67651,Andrew Jacobson,New York City FC,City Football Group,2014,2014,Stabæk,outside,0.0,bought_undisclosed,,stay,CFG
+70784,Ytalo,Red Bull Bragantino,Red Bull GmbH,2022,2023,Sampaio-MA,outside,0.0,bought_undisclosed,,sold,RedBull
+70784,Ytalo,Red Bull Bragantino,Red Bull GmbH,2022,2022,EC Bahia,outside,0.0,bought_undisclosed,,loan_again,RedBull
+70784,Ytalo,Red Bull Bragantino,Red Bull GmbH,2022,2022,Ferroviária,outside,0.0,bought_undisclosed,,loan_again,RedBull
+72111,Alexander Aschauer,Red Bull Salzburg,Red Bull GmbH,2012,2012,W. Burghausen,outside,0.0,academy,0.0,loan_again,RedBull
+72111,Alexander Aschauer,Red Bull Salzburg,Red Bull GmbH,2012,2013,FC Liefering,farm,0.0,academy,0.0,released,RedBull
+72640,Jorge Rojas,New York Red Bulls,Red Bull GmbH,2008,2008,Mineros,outside,0.0,bought_undisclosed,,stay,RedBull
+73491,Danny Drinkwater,Chelsea,BlueCo,2019,2019,Burnley,outside,0.0,unknown,,loan_again,BlueCo
+73491,Danny Drinkwater,Chelsea,BlueCo,2021,2021,Reading,outside,0.0,unknown,,stay,BlueCo
+74810,Ben Mee,Manchester City,City Football Group,2010,2010,Leicester,outside,0.0,academy,0.0,stay,CFG
+74810,Ben Mee,Manchester City,City Football Group,2011,2011,Burnley,outside,0.0,academy,0.0,sold,CFG
+76198,Léo Jaime,Red Bull Bragantino,Red Bull GmbH,2014,2015,Daegu FC,outside,0.0,unknown,,stay,RedBull
+77817,André Luge,RB Leipzig,Red Bull GmbH,2014,2014,SV Elversberg,outside,0.0,bought_fee,0.08,loan_again,RedBull
+79390,Takashi Amano,Yokohama F. Marinos,City Football Group,2013,2014,JEF Utd. Chiba,outside,0.0,unknown,,stay,CFG
+79396,Kenta Furube,Yokohama F. Marinos,City Football Group,2009,2009,Zweig. Kanazawa,outside,0.0,free,0.0,released,CFG
+79405,Taku Ishihara,Yokohama F. Marinos,City Football Group,2008,2008,Tokushima Vort.,outside,0.0,unknown,,released,CFG
+79408,Takashi Kanai,Yokohama F. Marinos,City Football Group,2012,2013,Sagan Tosu,outside,0.0,academy,0.0,sold,CFG
+79419,Kota Mizunuma,Yokohama F. Marinos,City Football Group,2010,2011,Tochigi SC,outside,0.0,academy,0.0,loan_again,CFG
+79419,Kota Mizunuma,Yokohama F. Marinos,City Football Group,2011,2012,Sagan Tosu,outside,0.0,academy,0.0,sold,CFG
+79431,Yosuke Saito,Yokohama F. Marinos,City Football Group,2010,2010,Zweig. Kanazawa,outside,0.0,unknown,,sold,CFG
+79433,Takumi Shimohira,Yokohama F. Marinos,City Football Group,2018,2018,JEF Utd. Chiba,outside,0.0,bought_undisclosed,,released,CFG
+79442,Daiki Umei,Yokohama F. Marinos,City Football Group,2009,2010,Thespa Kusatsu,outside,0.0,free,0.0,released,CFG
+79446,Yukihiro Yamase,Yokohama F. Marinos,City Football Group,2008,2009,Sagan Tosu,outside,0.0,unknown,,released,CFG
+79470,Mike Havenaar,Yokohama F. Marinos,City Football Group,2007,2008,Avispa Fukuoka,outside,0.0,unknown,,loan_again,CFG
+79470,Mike Havenaar,Yokohama F. Marinos,City Football Group,2008,2009,Sagan Tosu,outside,0.0,unknown,,sold,CFG
+79926,Yasuhiro Tominaga,Yokohama F. Marinos,City Football Group,2007,2007,C'dole Sapporo,outside,0.0,unknown,,sold,CFG
+81632,Richard Martin,Manchester City,City Football Group,2008,2008,Burton Albion,outside,0.0,free,0.0,stay,CFG
+81808,Wilfried Bony,Manchester City,City Football Group,2016,2016,Stoke City,outside,2.35,bought_fee,32.3,stay,CFG
+83505,Daniel Offenbacher,Red Bull Salzburg,Red Bull GmbH,2011,2011,Blau Weiss Linz,outside,0.0,academy,0.0,stay,RedBull
+86180,Kun-hoan Kim,Yokohama F. Marinos,City Football Group,2009,2010,Monte. Yamagata,outside,0.0,free,0.0,stay,CFG
+86180,Kun-hoan Kim,Yokohama F. Marinos,City Football Group,2011,2012,Sagan Tosu,outside,0.0,free,0.0,sold,CFG
+86208,Masakazu Tashiro,Yokohama F. Marinos,City Football Group,2010,2012,Machida Zelvia,outside,0.0,unknown,,stay,CFG
+86917,Fabrício,Red Bull Bragantino,Red Bull GmbH,2015,2015,Partizan,outside,0.0,free,,sold,RedBull
+88262,Dedryck Boyata,Manchester City,City Football Group,2011,2011,Bolton,outside,0.0,academy,0.0,stay,CFG
+88262,Dedryck Boyata,Manchester City,City Football Group,2012,2012,FC Twente,outside,0.0,academy,0.0,stay,CFG
+90681,Eliaquim Mangala,Manchester City,City Football Group,2017,2017,Everton,outside,0.0,bought_fee,45.0,stay,CFG
+91854,Barry Douglas,Leeds United,Red Bull GmbH,2020,2020,Blackburn,outside,0.0,bought_fee,3.4,stay,RedBull
+92701,Vladimir Weiss,Manchester City,City Football Group,2010,2010,Rangers,outside,0.6,academy,0.0,stay,CFG
+96073,Lázaro,Red Bull Bragantino,Red Bull GmbH,2018,2018,CRB,outside,0.0,bought_undisclosed,,sold,RedBull
+98249,Takashi Inui,Yokohama F. Marinos,City Football Group,2008,2008,Cerezo Osaka,outside,0.0,unknown,,sold,CFG
+98596,John Guidetti,Manchester City,City Football Group,2010,2010,Burnley,outside,0.0,academy,0.0,stay,CFG
+98596,John Guidetti,Manchester City,City Football Group,2013,2013,Stoke City,outside,0.0,academy,0.0,stay,CFG
+98596,John Guidetti,Manchester City,City Football Group,2014,2014,Celtic,outside,0.0,academy,0.0,stay,CFG
+99452,Javan Vidal,Manchester City,City Football Group,2009,2009,Derby,outside,0.0,academy,0.0,stay,CFG
+99452,Javan Vidal,Manchester City,City Football Group,2010,2010,Chesterfield,outside,0.0,academy,0.0,stay,CFG
+99453,Donal McDermott,Manchester City,City Football Group,2008,2008,MK Dons,outside,0.0,academy,0.0,stay,CFG
+99453,Donal McDermott,Manchester City,City Football Group,2009,2009,Chesterfield,outside,0.0,academy,0.0,loan_again,CFG
+99453,Donal McDermott,Manchester City,City Football Group,2010,2010,Bournemouth,outside,0.0,academy,0.0,stay,CFG
+101542,Juninho Valoura,Bahia,City Football Group,2018,2019,Fortaleza,outside,0.0,unknown,,released,CFG
+103559,Mix Diskerud,New York City FC,City Football Group,2016,2017,IFK Göteborg,outside,0.0,free,0.0,sold,CFG
+105336,Dilly Duka,New York Red Bulls,Red Bull GmbH,2017,2017,NYRB II,outside,0.0,free,,released,RedBull
+107965,Jeffrey Ket,Lommel,City Football Group,2018,2018,Quick Boys,outside,0.0,free,0.0,sold,CFG
+108135,Attila Korsós,Red Bull Salzburg,Red Bull GmbH,2000,2000,Újpest,outside,0.0,bought_undisclosed,,loan_again,RedBull
+108135,Attila Korsós,Red Bull Salzburg,Red Bull GmbH,2000,2001,Videoton FC,outside,0.0,bought_undisclosed,,stay,RedBull
+110668,Laurens De Bock,Leeds United,Red Bull GmbH,2019,2019,Sunderland,outside,0.0,unknown,,loan_again,RedBull
+110871,Dong-ho Jeong,Yokohama F. Marinos,City Football Group,2010,2011,Gainare Tottori,outside,0.0,free,0.0,loan_again,CFG
+110871,Dong-ho Jeong,Yokohama F. Marinos,City Football Group,2011,2012,HZ Greentown,outside,0.0,free,0.0,stay,CFG
+110875,Jin Hanato,Yokohama F. Marinos,City Football Group,2011,2012,Gir. Kitakyushu,outside,0.0,academy,0.0,stay,CFG
+110877,Manabu Saito,Yokohama F. Marinos,City Football Group,2010,2011,Ehime FC,outside,0.0,academy,0.0,stay,CFG
+112703,Omer Damari,RB Leipzig,Red Bull GmbH,2016,2016,New York,sister,0.0,bought_fee,7.0,loan_again,RedBull
+114365,Luke Brattan,Manchester City,City Football Group,2015,2015,Bolton,outside,0.0,free,0.0,stay,CFG
+115337,Marc Serramitja,Girona,City Football Group,2012,2012,UE Llagostera,outside,0.0,free,0.0,loan_again,CFG
+115507,Bruno Zuculini,Manchester City,City Football Group,2014,2014,Valencia,outside,0.0,bought_fee,2.5,loan_again,CFG
+115507,Bruno Zuculini,Manchester City,City Football Group,2015,2015,Middlesbrough,outside,0.0,bought_fee,2.5,loan_again,CFG
+115507,Bruno Zuculini,Manchester City,City Football Group,2016,2016,Rayo Vallecano,outside,0.0,bought_fee,2.5,loan_again,CFG
+120191,Christoph Martschinko,Red Bull Salzburg,Red Bull GmbH,2012,2013,Wiener Neustadt,outside,0.0,academy,0.0,sold,RedBull
+121387,Eirik Holmen,Manchester City,City Football Group,2012,2012,Scunthorpe Utd.,outside,0.0,academy,0.0,stay,CFG
+121387,Eirik Holmen,Manchester City,City Football Group,2013,2014,Sandefjord,outside,0.0,academy,0.0,sold,CFG
+121387,Eirik Holmen,New York City FC,City Football Group,2014,2015,Wilmington,outside,0.0,bought_undisclosed,,stay,CFG
+121402,Ahmad Benali,Manchester City,City Football Group,2011,2011,Rochdale,outside,0.0,academy,0.0,stay,CFG
+121406,Abdisalam Ibrahim,Manchester City,City Football Group,2010,2010,Scunthorpe Utd.,outside,0.0,academy,0.0,stay,CFG
+121406,Abdisalam Ibrahim,Manchester City,City Football Group,2011,2011,N.E.C.,outside,0.0,academy,0.0,stay,CFG
+121406,Abdisalam Ibrahim,Manchester City,City Football Group,2012,2012,Strømsgodset,outside,0.0,academy,0.0,loan_again,CFG
+121406,Abdisalam Ibrahim,Manchester City,City Football Group,2012,2013,Strømsgodset,outside,0.0,academy,0.0,released,CFG
+121416,Reece Wabara,Manchester City,City Football Group,2011,2011,Ipswich,outside,0.0,academy,0.0,stay,CFG
+121416,Reece Wabara,Manchester City,City Football Group,2012,2012,Oldham Athletic,outside,0.0,academy,0.0,loan_again,CFG
+121416,Reece Wabara,Manchester City,City Football Group,2012,2012,Blackpool,outside,0.0,academy,0.0,loan_again,CFG
+121416,Reece Wabara,Manchester City,City Football Group,2013,2013,Doncaster,outside,0.0,academy,0.0,released,CFG
+123951,Aaron Mooy,Manchester City,City Football Group,2016,2016,Huddersfield,outside,0.0,free,0.0,stay,CFG
+128898,Jamal Blackman,Chelsea,BlueCo,2018,2018,Leeds,outside,0.0,unknown,,stay,BlueCo
+128898,Jamal Blackman,Chelsea,BlueCo,2019,2019,Bristol Rovers,outside,0.0,unknown,,loan_again,BlueCo
+128898,Jamal Blackman,Chelsea,BlueCo,2019,2019,Vitesse,outside,0.0,unknown,,loan_again,BlueCo
+128898,Jamal Blackman,Chelsea,BlueCo,2020,2020,Rotherham,outside,0.0,unknown,,stay,BlueCo
+131480,Il-lok Yun,Yokohama F. Marinos,City Football Group,2018,2019,Jeju United,outside,0.0,bought_undisclosed,,released,CFG
+131694,Olarenwaju Kayode,Manchester City,City Football Group,2017,2017,Girona,sister,0.0,bought_fee,3.8,loan_again,CFG
+131978,Ross Barkley,Chelsea,BlueCo,2020,2020,Aston Villa,outside,0.0,unknown,,stay,BlueCo
+132235,Rei Matsumoto,Yokohama F. Marinos,City Football Group,2012,2014,Oita Trinita,outside,0.0,free,0.0,sold,CFG
+137225,Rodrigo Andrade,Red Bull Bragantino,Red Bull GmbH,2014,2014,Brasiliense-DF,outside,0.0,unknown,,released,RedBull
+138141,Diego Maurício,Red Bull Bragantino,Red Bull GmbH,2015,2015,Al-Qadisiyah,outside,0.0,free,0.0,loan_again,RedBull
+138141,Diego Maurício,Red Bull Bragantino,Red Bull GmbH,2015,2016,SJZ Ever Bright,outside,0.0,free,0.0,loan_again,RedBull
+138141,Diego Maurício,Red Bull Bragantino,Red Bull GmbH,2015,2015,Ratchaburi FC,outside,0.0,free,0.0,loan_again,RedBull
+138141,Diego Maurício,Red Bull Bragantino,Red Bull GmbH,2016,2018,Gangwon FC,outside,0.0,free,0.0,released,RedBull
+146020,Vinícius,Bahia,City Football Group,2021,2022,Goiás,outside,0.0,free,0.0,sold,CFG
+147131,Javier Cabrera,Melbourne City,City Football Group,2019,2020,Unión Santa Fe,outside,0.0,free,0.0,released,CFG
+148657,Tomas Kalas,Chelsea,BlueCo,2018,2018,Bristol City,outside,0.0,unknown,,stay,BlueCo
+149752,Vitor Hugo,Bahia,City Football Group,2024,2025,Atlético-MG,outside,0.0,bought_fee,1.8,sold,CFG
+150520,Eijiro Takeda,Yokohama F. Marinos,City Football Group,2011,2012,JEF Utd. Chiba,outside,0.0,free,0.0,loan_again,CFG
+150520,Eijiro Takeda,Yokohama F. Marinos,City Football Group,2012,2013,Gainare Tottori,outside,0.0,free,0.0,loan_again,CFG
+150520,Eijiro Takeda,Yokohama F. Marinos,City Football Group,2013,2014,Avispa Fukuoka,outside,0.0,free,0.0,sold,CFG
+153950,Guilherme Mattis,Red Bull Bragantino,Red Bull GmbH,2014,2014,Fluminense,outside,0.0,unknown,,loan_again,RedBull
+153950,Guilherme Mattis,Red Bull Bragantino,Red Bull GmbH,2014,2016,EC Vitória,outside,0.0,unknown,,stay,RedBull
+153950,Guilherme Mattis,Red Bull Bragantino,Red Bull GmbH,2017,2017,Santa Cruz-PE,outside,0.0,unknown,,stay,RedBull
+154080,Takashi Kasahara,RB Omiya Ardija,Red Bull GmbH,2021,2022,V-V. Nagasaki,outside,0.0,unknown,,stay,RedBull
+154210,Kensei Nakashima,Yokohama F. Marinos,City Football Group,2017,2017,FC Gifu,outside,0.0,free,0.0,released,CFG
+154287,Todd Kane,Chelsea,BlueCo,2018,2018,Hull City,outside,0.0,unknown,,stay,BlueCo
+155860,Fumiya Yamamoto,Yokohama F. Marinos,City Football Group,2008,2009,Grulla Morioka,outside,0.0,unknown,,released,CFG
+156932,Takamitsu Tomiyama,RB Omiya Ardija,Red Bull GmbH,2020,2021,Gir. Kitakyushu,outside,0.0,unknown,,stay,RedBull
+157450,Subash Singh,Mumbai City FC,City Football Group,2014,2014,Bharat,outside,0.0,other,,stay,CFG
+157450,Subash Singh,Mumbai City FC,City Football Group,2015,2016,Mohun Bagan SG,outside,0.0,other,,released,CFG
+157509,Kurt Zouma,Chelsea,BlueCo,2018,2018,Everton,outside,7.9,unknown,,stay,BlueCo
+158579,Yuki Saneto,Yokohama F. Marinos,City Football Group,2024,2024,Vegalta Sendai,outside,0.0,bought_undisclosed,,sold,CFG
+159584,Thomas Mayer,FC Liefering,Red Bull GmbH,2014,2015,Pasching/LASK,outside,0.0,bought_undisclosed,,loan_again,RedBull
+164478,Mohammed Abu,Manchester City,City Football Group,2010,2011,Strømsgodset,outside,0.0,bought_undisclosed,,loan_again,CFG
+164478,Mohammed Abu,Manchester City,City Football Group,2011,2011,Frankfurt,outside,0.0,bought_undisclosed,,loan_again,CFG
+164478,Mohammed Abu,Manchester City,City Football Group,2012,2012,Rayo Vallecano,outside,0.0,bought_undisclosed,,loan_again,CFG
+164478,Mohammed Abu,Manchester City,City Football Group,2013,2013,Aarhus GF,outside,0.0,bought_undisclosed,,stay,CFG
+164811,Matthias Felber,FC Liefering,Red Bull GmbH,2013,2013,FC Pasching,outside,0.0,academy,0.0,stay,RedBull
+171159,Leo Stulac,Palermo,City Football Group,2024,2025,Reggiana,outside,0.0,bought_fee,1.0,sold,CFG
+172857,Morato,Red Bull Bragantino,Red Bull GmbH,2020,2021,Vasco da Gama,outside,0.0,bought_undisclosed,,loan_again,RedBull
+172857,Morato,Red Bull Bragantino,Red Bull GmbH,2021,2022,Avaí FC,outside,0.0,bought_undisclosed,,released,RedBull
+174716,Jeb Brovsky,New York City FC,City Football Group,2014,2014,Strømsgodset,outside,0.0,free,0.0,stay,CFG
+174989,Sho Matsumoto,Yokohama F. Marinos,City Football Group,2012,2013,Ehime FC,outside,0.0,academy,0.0,stay,CFG
+175256,Rogério,Bahia,City Football Group,2019,2020,Ceará SC,outside,0.0,free,0.0,loan_again,CFG
+175256,Rogério,Bahia,City Football Group,2020,2020,Juventude,outside,0.0,free,0.0,loan_again,CFG
+175256,Rogério,Bahia,City Football Group,2020,2020,Sport Recife,outside,0.0,free,0.0,loan_again,CFG
+175897,Richard Jobson,Manchester City,City Football Group,2000,2000,Watford,outside,0.0,unknown,,released,CFG
+175897,Richard Jobson,Manchester City,City Football Group,2000,2000,Tranmere,outside,0.0,unknown,,released,CFG
+175898,Andy Morrison,Manchester City,City Football Group,2000,2000,Crystal Palace,outside,0.0,unknown,,loan_again,CFG
+175898,Andy Morrison,Manchester City,City Football Group,2000,2000,Blackpool,outside,0.0,unknown,,loan_again,CFG
+175898,Andy Morrison,Manchester City,City Football Group,2000,2000,Sheff Utd,outside,0.0,unknown,,loan_again,CFG
+176485,Lucas Piazón,Chelsea,BlueCo,2019,2020,Rio Ave,outside,0.0,unknown,,released,BlueCo
+177321,Abdul Razak,Manchester City,City Football Group,2011,2011,Portsmouth,outside,0.0,academy,0.0,loan_again,CFG
+177321,Abdul Razak,Manchester City,City Football Group,2012,2012,Charlton,outside,0.0,academy,0.0,stay,CFG
+177321,Abdul Razak,Manchester City,City Football Group,2013,2013,Anzhi,outside,0.0,academy,0.0,released,CFG
+179184,Michy Batshuayi,Chelsea,BlueCo,2018,2018,Valencia,outside,3.0,unknown,,loan_again,BlueCo
+179184,Michy Batshuayi,Chelsea,BlueCo,2018,2020,Crystal Palace,outside,1.15,unknown,,loan_again,BlueCo
+182427,Tyler Lassiter,New York Red Bulls,Red Bull GmbH,2011,2011,RailHawks,outside,0.0,other,,released,RedBull
+182579,Karim Rekik,Manchester City,City Football Group,2011,2011,Portsmouth,outside,0.0,academy,0.0,stay,CFG
+182579,Karim Rekik,Manchester City,City Football Group,2012,2012,Blackburn,outside,0.0,academy,0.0,stay,CFG
+186292,Adam Drury,Manchester City,City Football Group,2012,2012,Burton Albion,outside,0.0,academy,0.0,stay,CFG
+186292,Adam Drury,Manchester City,City Football Group,2014,2014,St. Mirren,outside,0.0,academy,0.0,stay,CFG
+186518,Ryuji Sugimoto,Yokohama F. Marinos,City Football Group,2020,2020,Yokohama FC,outside,0.0,bought_undisclosed,,sold,CFG
+187178,Yusuke Higa,Yokohama F. Marinos,City Football Group,2013,2014,Kyoto Sanga,outside,0.0,free,0.0,stay,CFG
+187210,Léo Cittadini,Bahia,City Football Group,2023,2024,SH Port,outside,0.0,free,0.0,stay,CFG
+189390,Jefferson Mena,New York City FC,City Football Group,2016,2017,Barcelona SC,outside,0.0,bought_undisclosed,,released,CFG
+189612,Edigar Junio,Bahia,City Football Group,2018,2020,Yokohama F. M.,outside,0.0,unknown,,sold,CFG
+189612,Edigar Junio,Bahia,City Football Group,2020,2020,V-V. Nagasaki,outside,0.0,unknown,,sold,CFG
+190310,Denner,Red Bull Bragantino,Red Bull GmbH,2014,2014,Penapolense,outside,0.0,unknown,,stay,RedBull
+191921,Akira Fitzgerald,New York City FC,City Football Group,2014,2015,RailHawks,outside,0.0,free,0.0,released,CFG
+192073,Rubén Bover,New York Red Bulls,Red Bull GmbH,2014,2015,NY Cosmos,outside,0.0,free,0.0,released,RedBull
+193135,Jackson,Bahia,City Football Group,2019,2020,Fortaleza,outside,0.0,unknown,,released,CFG
+197499,Andrew Kumagai,Yokohama F. Marinos,City Football Group,2014,2014,Shonan Bellmare,outside,0.0,academy,0.0,stay,CFG
+197499,Andrew Kumagai,Yokohama F. Marinos,City Football Group,2015,2016,Zweig. Kanazawa,outside,0.0,academy,0.0,loan_again,CFG
+197499,Andrew Kumagai,Yokohama F. Marinos,City Football Group,2016,2017,JEF Utd. Chiba,outside,0.0,academy,0.0,released,CFG
+197500,Ryota Suzuki,Yokohama F. Marinos,City Football Group,2015,2016,Tokyo Verdy,outside,0.0,academy,0.0,sold,CFG
+198135,Takayuki Mae,Yokohama F. Marinos,City Football Group,2020,2020,Matsumoto Yama.,outside,0.0,bought_undisclosed,,sold,CFG
+198589,Lewis Baker,Chelsea,BlueCo,2018,2018,Leeds,outside,0.0,unknown,,loan_again,BlueCo
+198589,Lewis Baker,Chelsea,BlueCo,2018,2018,Reading,outside,0.0,unknown,,loan_again,BlueCo
+198589,Lewis Baker,Chelsea,BlueCo,2019,2019,F. Düsseldorf,outside,0.0,unknown,,stay,BlueCo
+199268,Zsolt Kalmár,RB Leipzig,Red Bull GmbH,2016,2017,Bröndby IF,outside,0.0,bought_fee,1.0,loan_again,RedBull
+199921,Davide Petermann,Palermo,City Football Group,2016,2016,Teramo,outside,0.0,unknown,,loan_again,CFG
+200779,Yordy Reyna,Red Bull Salzburg,Red Bull GmbH,2014,2014,Grödig,outside,0.0,bought_fee,1.5,loan_again,RedBull
+201574,Angus Gunn,Manchester City,City Football Group,2017,2017,Norwich,outside,0.0,academy,0.0,stay,CFG
+202886,Ruben Loftus-Cheek,Chelsea,BlueCo,2020,2020,Fulham,outside,0.0,unknown,,stay,BlueCo
+203361,Manuel Arteaga,Palermo,City Football Group,2016,2016,The Strongest,outside,0.0,unknown,,sold,CFG
+203460,Jack Grealish,Manchester City,City Football Group,2025,2025,Everton,outside,0.0,bought_fee,117.5,stay,CFG
+205276,Pol Llonch,Girona,City Football Group,2016,2016,Granada B,outside,0.0,free,0.0,released,CFG
+206780,Tommy Wright,Manchester City,City Football Group,2000,2000,Bolton,outside,0.0,unknown,,released,CFG
+207600,Cristiano,Red Bull Salzburg,Red Bull GmbH,2012,2013,Tochigi SC,outside,0.0,bought_fee,1.2,sold,RedBull
+207834,Yassine Bounou,Girona,City Football Group,2019,2020,Sevilla FC,outside,0.0,bought_undisclosed,,sold,CFG
+209649,Alexandru Mitriță,New York City FC,City Football Group,2020,2021,Al-Ahli,outside,0.0,bought_fee,8.0,loan_again,CFG
+209845,Connor Lade,New York Red Bulls,Red Bull GmbH,2014,2014,NY Cosmos,outside,0.0,free,0.0,stay,RedBull
+209845,Connor Lade,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,free,0.0,stay,RedBull
+212331,Zhun Huang,Shenzhen Peng City,City Football Group,2019,2019,QD Jonoon,outside,0.0,free,0.0,released,CFG
+212718,Dimitri Oberlin,Red Bull Salzburg,Red Bull GmbH,2016,2016,SCR Altach,outside,0.0,bought_fee,2.0,stay,RedBull
+213051,Ryan Meara,New York Red Bulls,Red Bull GmbH,2014,2015,New York City,outside,0.0,other,,loan_again,RedBull
+213051,Ryan Meara,New York Red Bulls,Red Bull GmbH,2015,2016,NYRB II,outside,0.0,other,,loan_again,RedBull
+213051,Ryan Meara,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,other,,stay,RedBull
+213555,Zymer Bytyqi,Red Bull Salzburg,Red Bull GmbH,2012,2014,Sandnes Ulf,outside,0.0,bought_fee,0.675,sold,RedBull
+218316,Lei Yang,Shenzhen Peng City,City Football Group,2022,2022,LN SY Urban,outside,0.0,free,0.0,released,CFG
+220574,Zeiko Lewis,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,other,,released,RedBull
+221624,Zack Steffen,Manchester City,City Football Group,2022,2022,Middlesbrough,outside,0.0,bought_fee,6.82,stay,CFG
+222830,Danilo Pantic,Chelsea,BlueCo,2019,2019,Vidi FC,outside,0.0,unknown,,stay,BlueCo
+223849,Pawel Cibicki,Leeds United,Red Bull GmbH,2019,2019,ADO Den Haag,outside,0.0,unknown,,sold,RedBull
+224587,Il-gyu Park,Yokohama F. Marinos,City Football Group,2020,2020,Sagan Tosu,outside,0.0,bought_undisclosed,,sold,CFG
+224884,Abdul Rahman Baba,Chelsea,BlueCo,2021,2021,Reading,outside,0.0,unknown,,stay,BlueCo
+224884,Abdul Rahman Baba,Chelsea,BlueCo,2022,2022,Reading,outside,0.0,unknown,,stay,BlueCo
+225129,Ricardinho,Red Bull Bragantino,Red Bull GmbH,2014,2014,Primavera,outside,0.0,unknown,,loan_again,RedBull
+225129,Ricardinho,Red Bull Bragantino,Red Bull GmbH,2014,2014,Juventus-SP,outside,0.0,unknown,,loan_again,RedBull
+225452,Patrick Roberts,Manchester City,City Football Group,2015,2016,Celtic,outside,0.0,bought_fee,7.2,stay,CFG
+225452,Patrick Roberts,Manchester City,City Football Group,2017,2017,Celtic,outside,0.0,bought_fee,7.2,stay,CFG
+225452,Patrick Roberts,Manchester City,City Football Group,2019,2019,Norwich,outside,0.0,bought_fee,7.2,loan_again,CFG
+225452,Patrick Roberts,Manchester City,City Football Group,2019,2020,Middlesbrough,outside,0.0,bought_fee,7.2,loan_again,CFG
+225452,Patrick Roberts,Manchester City,City Football Group,2020,2020,Derby,outside,0.0,bought_fee,7.2,loan_again,CFG
+225452,Patrick Roberts,Manchester City,City Football Group,2021,2021,Troyes,sister,0.0,bought_fee,7.2,released,CFG
+226090,Ante Roguljic,Red Bull Salzburg,Red Bull GmbH,2015,2015,Hajduk Split,outside,0.0,bought_fee,2.0,stay,RedBull
+226090,Ante Roguljic,Red Bull Salzburg,Red Bull GmbH,2016,2016,Admira Wacker,outside,0.0,bought_fee,2.0,loan_again,RedBull
+226382,Cesinha,Red Bull Bragantino,Red Bull GmbH,2014,2014,Atlético-MG,outside,0.0,unknown,,loan_again,RedBull
+226382,Cesinha,Red Bull Bragantino,Red Bull GmbH,2014,2015,Ponte Preta,outside,0.0,unknown,,loan_again,RedBull
+226382,Cesinha,Red Bull Bragantino,Red Bull GmbH,2015,2016,Daegu FC,outside,0.0,unknown,,sold,RedBull
+226739,Anthony Cáceres,Manchester City,City Football Group,2015,2016,Melbourne City,sister,0.0,bought_fee,0.32,stay,CFG
+226739,Anthony Cáceres,Manchester City,City Football Group,2018,2018,Melbourne City,sister,0.0,bought_fee,0.32,loan_again,CFG
+227231,Kwadwo Poku,New York City FC,City Football Group,2014,2015,Wilmington,outside,0.0,bought_undisclosed,,stay,CFG
+227240,Jules Iloki,Shenzhen Peng City,City Football Group,2020,2020,SZ Dongwu,outside,0.0,free,,released,CFG
+228325,Ötkür Hesen,Shenzhen Peng City,City Football Group,2020,2021,ZB Cuju,outside,0.0,free,0.0,stay,CFG
+228325,Ötkür Hesen,Shenzhen Peng City,City Football Group,2020,2020,SX W. Beyond,outside,0.0,free,0.0,loan_again,CFG
+228325,Ötkür Hesen,Shenzhen Peng City,City Football Group,2022,2022,GX PG Haliao,outside,0.0,free,0.0,released,CFG
+229604,Gerónimo Rulli,Manchester City,City Football Group,2016,2016,Real Sociedad,outside,0.0,bought_fee,4.7,sold,CFG
+229695,Bersant Celina,Manchester City,City Football Group,2017,2017,Ipswich,outside,0.0,academy,0.0,stay,CFG
+229857,Bright Edomwonyi,FC Liefering,Red Bull GmbH,2014,2014,TSV Hartberg,outside,0.0,bought_undisclosed,,released,RedBull
+238266,Duje Caleta-Car,Red Bull Salzburg,Red Bull GmbH,2014,2014,FC Liefering,farm,0.0,bought_fee,0.05,stay,RedBull
+240813,Matías Santos,Montevideo City Torque,City Football Group,2020,2021,U. Concepción,outside,0.0,free,0.0,stay,CFG
+241694,Philippe Paoli,Lommel,City Football Group,2016,2016,KFC Oosterzonen,outside,0.0,free,0.0,released,CFG
+245805,Izzy Brown,Chelsea,BlueCo,2018,2018,Leeds,outside,0.0,academy,0.0,stay,BlueCo
+245805,Izzy Brown,Chelsea,BlueCo,2020,2020,Sheff Wed,outside,0.0,academy,0.0,stay,BlueCo
+245893,Matt Miazga,Chelsea,BlueCo,2018,2018,FC Nantes,outside,0.3,unknown,,loan_again,BlueCo
+245893,Matt Miazga,Chelsea,BlueCo,2018,2018,Reading,outside,0.0,unknown,,loan_again,BlueCo
+248105,Jonatan Álvez,Montevideo City Torque,City Football Group,2015,2015,LDU Quito,outside,0.0,free,0.0,sold,CFG
+248183,John Syzard,Montevideo City Torque,City Football Group,2011,2011,Unknown,outside,0.0,unknown,,stay,CFG
+248764,Felix Beiersdorf,RB Leipzig,Red Bull GmbH,2017,2017,Wiener Neustadt,outside,0.0,academy,0.0,loan_again,RedBull
+248764,Felix Beiersdorf,RB Leipzig,Red Bull GmbH,2018,2018,ZFC Meuselwitz,outside,0.0,academy,0.0,released,RedBull
+248850,Yuhei Sato,Yokohama F. Marinos,City Football Group,2015,2015,Albirex Niigata,outside,0.0,free,0.0,sold,CFG
+251106,Enes Ünal,Manchester City,City Football Group,2015,2015,Genk,outside,0.0,bought_fee,4.4,loan_again,CFG
+252094,Fangzhou Chen,Shenzhen Peng City,City Football Group,2022,2022,GX PG Haliao,outside,0.0,free,0.0,stay,CFG
+253540,Ian Christianson,New York Red Bulls,Red Bull GmbH,2014,2014,Orlando City SC,outside,0.0,other,,released,RedBull
+253564,Santiago Castaño,New York Red Bulls,Red Bull GmbH,2014,2015,NYRB II,outside,0.0,academy,0.0,released,RedBull
+253740,Brandon Allen,New York Red Bulls,Red Bull GmbH,2015,2016,NYRB II,outside,0.0,free,0.0,loan_again,RedBull
+253740,Brandon Allen,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,free,0.0,released,RedBull
+253740,Brandon Allen,New York Red Bulls,Red Bull GmbH,2017,2017,Minnesota,outside,0.0,free,0.0,released,RedBull
+253779,Dan Metzger,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,academy,0.0,released,RedBull
+254284,David Atanga,Red Bull Salzburg,Red Bull GmbH,2016,2016,Heidenheim,outside,0.0,bought_undisclosed,,loan_again,RedBull
+255626,Conor Shaughnessy,Leeds United,Red Bull GmbH,2019,2019,Burton Albion,outside,0.0,unknown,,loan_again,RedBull
+255626,Conor Shaughnessy,Leeds United,Red Bull GmbH,2019,2019,Mansfield Town,outside,0.0,unknown,,loan_again,RedBull
+259281,Jim Whitley,Manchester City,City Football Group,2000,2000,Norwich,outside,0.0,unknown,,loan_again,CFG
+259281,Jim Whitley,Manchester City,City Football Group,2000,2000,Swindon Town,outside,0.0,unknown,,loan_again,CFG
+259281,Jim Whitley,Manchester City,City Football Group,2000,2000,Northampton,outside,0.0,unknown,,loan_again,CFG
+262939,Johan Mojica,Girona,City Football Group,2020,2020,Atalanta,outside,0.52,bought_fee,5.0,loan_again,CFG
+264740,José Álvarez,Montevideo City Torque,City Football Group,2022,2022,Banfield,outside,0.099,free,0.0,stay,CFG
+264956,Jean-Kévin Augustin,RB Leipzig,Red Bull GmbH,2019,2019,Monaco,outside,4.0,bought_fee,16.0,loan_again,RedBull
+265719,Gideon Baah,New York Red Bulls,Red Bull GmbH,2017,2017,NYRB II,outside,0.0,bought_undisclosed,,released,RedBull
+266809,Nicolás Freire,Montevideo City Torque,City Football Group,2018,2018,Palmeiras,outside,0.15,bought_fee,0.325,loan_again,CFG
+266809,Nicolás Freire,Montevideo City Torque,City Football Group,2018,2018,LDU Quito,outside,0.0,bought_fee,0.325,loan_again,CFG
+270532,Saad Abdul-Salaam,New York City FC,City Football Group,2018,2018,Phoenix Rising,outside,0.0,bought_undisclosed,,sold,CFG
+271062,Connor Brandt,New York City FC,City Football Group,2014,2015,Wilmington,outside,0.0,other,,stay,CFG
+271125,Junto Taguchi,Yokohama F. Marinos,City Football Group,2016,2017,Fujieda MYFC,outside,0.0,academy,0.0,released,CFG
+271184,Sean Davis,New York Red Bulls,Red Bull GmbH,2014,2015,NYRB II,outside,0.0,free,0.0,loan_again,RedBull
+271184,Sean Davis,New York Red Bulls,Red Bull GmbH,2015,2016,NYRB II,outside,0.0,free,0.0,stay,RedBull
+272554,Régis,Bahia,City Football Group,2018,2019,Corinthians,outside,0.0,bought_undisclosed,,stay,CFG
+275480,Yuki Kato,RB Omiya Ardija,Red Bull GmbH,2020,2023,Gir. Kitakyushu,outside,0.0,unknown,,stay,RedBull
+277114,Jason Denayer,Manchester City,City Football Group,2016,2016,Sunderland,outside,0.0,academy,0.0,stay,CFG
+277179,Angeliño,RB Leipzig,Red Bull GmbH,2023,2023,Galatasaray,outside,0.75,bought_fee,18.0,loan_again,RedBull
+279248,Igor Bosnjak,FC Liefering,Red Bull GmbH,2014,2014,Eugendorf,outside,0.0,bought_undisclosed,,loan_again,RedBull
+280416,Housem Ferchichi,Palermo,City Football Group,2017,2017,Vicenza,outside,0.0,unknown,,stay,CFG
+280936,Amey Ranawade,Mumbai City FC,City Football Group,2023,2023,Odisha FC,outside,0.0,free,0.0,stay,CFG
+280936,Amey Ranawade,Mumbai City FC,City Football Group,2024,2024,Odisha FC,outside,0.0,free,0.0,stay,CFG
+281144,Ayub,Girona,City Football Group,2015,2015,Marbella,outside,0.0,free,0.0,loan_again,CFG
+281158,Jin Izumisawa,Yokohama F. Marinos,City Football Group,2019,2020,Ventforet Kofu,outside,0.0,free,0.0,sold,CFG
+281404,Kenedy,Chelsea,BlueCo,2021,2021,Flamengo,outside,0.5,unknown,,stay,BlueCo
+281516,Qiao Wang,Shenzhen Peng City,City Football Group,2021,2021,CQ Liangjiang,outside,0.0,loan_in,0.0,stay,CFG
+282106,Toshiki Ishikawa,RB Omiya Ardija,Red Bull GmbH,2021,2022,Ventforet Kofu,outside,0.0,unknown,,stay,RedBull
+282199,Erik Palmer-Brown,Manchester City,City Football Group,2021,2021,Troyes,sister,0.0,academy,0.0,released,CFG
+283497,Mathias Honsak,FC Liefering,Red Bull GmbH,2015,2016,SV Ried,outside,0.0,bought_undisclosed,,stay,RedBull
+287871,Fabrizio Alastra,Palermo,City Football Group,2016,2016,Matera,outside,0.0,unknown,,loan_again,CFG
+289802,Rafael Ratão,Bahia,City Football Group,2024,2025,Cerezo Osaka,outside,0.0,bought_fee,2.5,sold,CFG
+290189,Shang Jin,Shenzhen Peng City,City Football Group,2023,2024,SZ Dongwu,outside,0.019,free,0.0,released,CFG
+291408,Simone Giuliano,Palermo,City Football Group,2018,2018,Pro Piacenza,outside,0.0,academy,0.0,stay,CFG
+294814,Anderson Niangbo,FC Liefering,Red Bull GmbH,2019,2019,Wolfsberger AC,outside,0.0,bought_undisclosed,,sold,RedBull
+294889,Franco Pizzichillo,Montevideo City Torque,City Football Group,2021,2022,Santos Laguna,outside,0.0,free,0.0,stay,CFG
+296986,Tyler Roberts,Leeds United,Red Bull GmbH,2022,2022,QPR,outside,0.0,unknown,,stay,RedBull
+297422,Cody Mizell,New York City FC,City Football Group,2021,2021,New Mexico Utd.,outside,0.0,bought_undisclosed,,stay,CFG
+302067,Yuan Tao,Shenzhen Peng City,City Football Group,2022,2022,GX PG Haliao,outside,0.0,free,0.0,released,CFG
+302067,Yuan Tao,Shenzhen Peng City,City Football Group,2024,2024,GX Pingguo,outside,0.013,free,0.0,released,CFG
+303254,Fikayo Tomori,Chelsea,BlueCo,2018,2018,Derby,outside,0.0,unknown,,stay,BlueCo
+305428,Zé Roberto,Bahia,City Football Group,2018,2018,Daegu FC,outside,0.0,unknown,,released,CFG
+306757,Sean Okoli,New York City FC,City Football Group,2017,2018,Landskrona,outside,0.0,free,0.0,released,CFG
+307052,Masaya Okugawa,Red Bull Salzburg,Red Bull GmbH,2015,2016,FC Liefering,farm,0.0,bought_fee,0.75,stay,RedBull
+307892,Tommy McNamara,New York City FC,City Football Group,2014,2014,Wilmington,outside,0.0,other,,stay,CFG
+307924,Mergim Berisha,Red Bull Salzburg,Red Bull GmbH,2018,2018,1.FC Magdeburg,outside,0.0,bought_undisclosed,,loan_again,RedBull
+307924,Mergim Berisha,Red Bull Salzburg,Red Bull GmbH,2018,2019,SCR Altach,outside,0.0,bought_undisclosed,,stay,RedBull
+308214,Jun Amano,Yokohama F. Marinos,City Football Group,2019,2019,KSC Lokeren,outside,0.0,free,0.0,stay,CFG
+308214,Jun Amano,Yokohama F. Marinos,City Football Group,2021,2022,Ulsan Hyundai,outside,0.0,free,0.0,loan_again,CFG
+308214,Jun Amano,Yokohama F. Marinos,City Football Group,2022,2023,Jeonbuk Hyundai,outside,0.15,free,0.0,stay,CFG
+308238,Fumitaka Kitatani,Yokohama F. Marinos,City Football Group,2015,2016,Reno. Yamaguchi,outside,0.0,free,0.0,released,CFG
+309465,Shintaro Shimada,RB Omiya Ardija,Red Bull GmbH,2019,2019,Oita Trinita,outside,0.0,unknown,,stay,RedBull
+309465,Shintaro Shimada,RB Omiya Ardija,Red Bull GmbH,2020,2021,Zweig. Kanazawa,outside,0.0,unknown,,released,RedBull
+310458,Giangiacomo Magnani,Palermo,City Football Group,2025,2025,Reggiana,outside,0.0,bought_fee,0.31,stay,CFG
+314288,Lukas Nmecha,Manchester City,City Football Group,2019,2019,Wolfsburg,outside,0.0,academy,0.0,loan_again,CFG
+316037,Bowen Li,Shenzhen Peng City,City Football Group,2023,2024,FS Nanshi,outside,0.0,academy,0.0,released,CFG
+316067,Wanderson,Bahia,City Football Group,2020,2021,Fortaleza,outside,0.0,bought_fee,0.4,released,CFG
+316067,Wanderson,Bahia,City Football Group,2021,2021,Atlético-GO,outside,0.0,bought_fee,0.4,released,CFG
+316551,Jake Clarke-Salter,Chelsea,BlueCo,2019,2020,Birmingham,outside,0.0,academy,0.0,loan_again,BlueCo
+316551,Jake Clarke-Salter,Chelsea,BlueCo,2021,2021,Coventry,outside,0.0,academy,0.0,stay,BlueCo
+316756,Xiaoheng Nan,Shenzhen Peng City,City Football Group,2021,2022,SJZ Gongfu,outside,0.0,free,0.0,released,CFG
+318463,Tommy Redding,New York Red Bulls,Red Bull GmbH,2017,2018,NYRB II,outside,0.0,bought_undisclosed,,released,RedBull
+319301,Daniel James,Leeds United,Red Bull GmbH,2022,2022,Fulham,outside,0.0,bought_fee,29.1,stay,RedBull
+319429,Joaquín Zeballos,Montevideo City Torque,City Football Group,2022,2022,CD Maldonado,outside,0.0,free,0.0,loan_again,CFG
+319429,Joaquín Zeballos,Montevideo City Torque,City Football Group,2022,2023,Wanderers,outside,0.0,free,0.0,stay,CFG
+323944,Vitinho,Red Bull Bragantino,Red Bull GmbH,2021,2022,Guarani,outside,0.0,bought_fee,1.5,loan_again,RedBull
+323944,Vitinho,Red Bull Bragantino,Red Bull GmbH,2022,2023,Juventude,outside,0.0,bought_fee,1.5,stay,RedBull
+323944,Vitinho,Red Bull Bragantino,Red Bull GmbH,2024,2024,Noroeste,outside,0.0,bought_fee,1.5,stay,RedBull
+327707,Nigel Atangana,Girona,City Football Group,2011,2011,Riudellots CF,outside,0.0,free,0.0,released,CFG
+331726,Tammy Abraham,Chelsea,BlueCo,2018,2018,Aston Villa,outside,0.0,unknown,,stay,BlueCo
+332705,Tyler Adams,New York Red Bulls,Red Bull GmbH,2015,2016,NYRB II,outside,0.0,academy,0.0,stay,RedBull
+335002,Elias Abouchabaka,RB Leipzig,Red Bull GmbH,2018,2019,Greuther Fürth,outside,0.0,academy,0.0,released,RedBull
+336174,Jeff Caldwell,New York City FC,City Football Group,2018,2019,Memphis 901,outside,0.0,other,,released,CFG
+336390,Óscar Ruiz,Bahia,City Football Group,2021,2022,Juventude,outside,0.0,bought_fee,0.34,released,CFG
+339943,Iké Ugbo,Troyes,City Football Group,2023,2023,Cardiff,outside,0.0,bought_fee,3.0,loan_again,CFG
+339979,Maximiliano Noble,Montevideo City Torque,City Football Group,2016,2017,Plaza Colonia,outside,0.0,academy,0.0,loan_again,CFG
+339979,Maximiliano Noble,Montevideo City Torque,City Football Group,2017,2017,Cerrito,outside,0.0,academy,0.0,loan_again,CFG
+339979,Maximiliano Noble,Montevideo City Torque,City Football Group,2017,2018,Villa Española,outside,0.0,academy,0.0,released,CFG
+340460,Philippe Sandler,Manchester City,City Football Group,2021,2021,Troyes,sister,0.0,bought_fee,2.5,released,CFG
+341265,Pau Miguélez,Girona,City Football Group,2019,2019,Sevilla Atl.,outside,0.0,bought_undisclosed,,released,CFG
+343408,Munmun Lugun,Mumbai City FC,City Football Group,2016,2016,Mumbai FC,outside,0.0,free,0.0,stay,CFG
+343454,Lalrinfela,Mumbai City FC,City Football Group,2014,2014,FC Green Valley,outside,0.0,free,0.0,stay,CFG
+345326,Teruhito Nakagawa,Yokohama F. Marinos,City Football Group,2016,2016,Machida Zelvia,outside,0.0,free,0.0,stay,CFG
+345326,Teruhito Nakagawa,Yokohama F. Marinos,City Football Group,2017,2017,Avispa Fukuoka,outside,0.0,free,0.0,stay,CFG
+345654,Marlos Moreno,Manchester City,City Football Group,2017,2017,Girona,sister,0.0,bought_fee,5.5,loan_again,CFG
+345654,Marlos Moreno,Manchester City,City Football Group,2017,2018,Flamengo,outside,0.0,bought_fee,5.5,loan_again,CFG
+345716,Fidel Escobar,New York Red Bulls,Red Bull GmbH,2017,2017,NYRB II,outside,0.0,loan_in,0.0,stay,RedBull
+345900,Issam Al Kamouchi,Lommel,City Football Group,2016,2016,RC Hades,outside,0.0,academy,0.0,released,CFG
+346314,Trevoh Chalobah,Chelsea,BlueCo,2024,2024,Crystal Palace,outside,0.0,academy,0.0,stay,BlueCo
+346729,Tiago Pagnussat,Bahia,City Football Group,2018,2019,Lanús,outside,0.0,free,0.0,loan_again,CFG
+346729,Tiago Pagnussat,Bahia,City Football Group,2019,2020,Ceará SC,outside,0.0,free,0.0,sold,CFG
+346935,Yago Felipe,Bahia,City Football Group,2024,2025,Mirassol-SP,outside,0.0,bought_fee,1.8,released,CFG
+347529,Alemão,Red Bull Bragantino,Red Bull GmbH,2015,2016,FELDA United,outside,0.0,free,0.0,stay,RedBull
+349699,Kyle Duncan,New York Red Bulls,Red Bull GmbH,2018,2019,NYRB II,outside,0.0,bought_undisclosed,,stay,RedBull
+351898,Leandrinho,Red Bull Bragantino,Red Bull GmbH,2022,2022,Londrina-PR,outside,0.0,bought_fee,0.5,loan_again,RedBull
+351898,Leandrinho,Red Bull Bragantino,Red Bull GmbH,2022,2023,Maringá,outside,0.0,bought_fee,0.5,loan_again,RedBull
+353554,Kazuma Takayama,RB Omiya Ardija,Red Bull GmbH,2019,2020,Monte. Yamagata,outside,0.0,unknown,,stay,RedBull
+353959,Kévin Soni,Girona,City Football Group,2020,2020,Villarreal CF B,outside,0.0,free,0.0,loan_again,CFG
+354763,Derrick Etienne Jr.,New York Red Bulls,Red Bull GmbH,2015,2016,NYRB II,outside,0.0,free,0.0,loan_again,RedBull
+354763,Derrick Etienne Jr.,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,free,0.0,stay,RedBull
+354763,Derrick Etienne Jr.,New York Red Bulls,Red Bull GmbH,2019,2019,Cincinnati,outside,0.0,free,0.0,released,RedBull
+354848,Manolo Sánchez,New York Red Bulls,Red Bull GmbH,2014,2015,NYRB II,outside,0.0,other,,released,RedBull
+354887,Andre Rawls,New York City FC,City Football Group,2017,2018,Orange County,outside,0.0,free,,released,CFG
+355496,Lucas Cunha,Red Bull Bragantino,Red Bull GmbH,2024,2025,Sport Recife,outside,0.0,bought_fee,1.5,loan_again,RedBull
+356014,Takashi Kondo,RB Omiya Ardija,Red Bull GmbH,2020,2021,Ehime FC,outside,0.0,bought_undisclosed,,sold,RedBull
+358216,Powell Obinna Obi,Yokohama F. Marinos,City Football Group,2020,2020,Tochigi SC,outside,0.0,free,0.0,stay,CFG
+358752,Samuel Tetteh,Red Bull Salzburg,Red Bull GmbH,2016,2016,FC Liefering,farm,0.0,bought_fee,0.7,stay,RedBull
+358752,Samuel Tetteh,Red Bull Salzburg,Red Bull GmbH,2020,2020,New York,sister,0.0,bought_fee,0.7,loan_again,RedBull
+360140,Majeed Ashimeru,Red Bull Salzburg,Red Bull GmbH,2017,2017,A. Lustenau,outside,0.0,bought_undisclosed,,loan_again,RedBull
+361516,Kilian Ludewig,Red Bull Salzburg,Red Bull GmbH,2019,2020,Barnsley,outside,0.0,free,0.0,loan_again,RedBull
+363177,Matheus Cassini,Palermo,City Football Group,2016,2016,Siracusa,outside,0.0,unknown,,released,CFG
+363264,Anatole Abang,New York Red Bulls,Red Bull GmbH,2016,2016,Hobro IK,outside,0.0,bought_undisclosed,,loan_again,RedBull
+363264,Anatole Abang,New York Red Bulls,Red Bull GmbH,2016,2016,SJK Seinäjoki,outside,0.0,bought_undisclosed,,loan_again,RedBull
+363264,Anatole Abang,New York Red Bulls,Red Bull GmbH,2018,2018,NYRB II,outside,0.0,bought_undisclosed,,sold,RedBull
+363465,Masashi Wada,Yokohama F. Marinos,City Football Group,2016,2017,Reno. Yamaguchi,outside,0.0,academy,0.0,stay,CFG
+363465,Masashi Wada,Yokohama F. Marinos,City Football Group,2018,2019,Blaublitz Akita,outside,0.0,academy,0.0,released,CFG
+363563,Xinyu Liu,Shenzhen Peng City,City Football Group,2023,2023,LN Tieren,outside,0.0,free,0.0,released,CFG
+364570,Jackichand Singh,Mumbai City FC,City Football Group,2021,2021,SC East Bengal,outside,0.0,free,0.0,stay,CFG
+367584,Makito Ito,Yokohama F. Marinos,City Football Group,2021,2021,Júbilo Iwata,outside,0.0,bought_undisclosed,,sold,CFG
+368468,Moisés,Bahia,City Football Group,2019,2021,Internacional,outside,0.485,bought_fee,0.41,released,CFG
+368693,Francisco Tinaglini,Montevideo City Torque,City Football Group,2020,2020,CA Atenas,outside,0.0,free,0.0,stay,CFG
+368693,Francisco Tinaglini,Montevideo City Torque,City Football Group,2022,2023,San Martín (T),outside,0.0,free,0.0,stay,CFG
+368898,Juan Torres,New York City FC,City Football Group,2020,2021,Bold FC,outside,0.0,bought_undisclosed,,released,CFG
+369848,Daniel Bedoya,New York City FC,City Football Group,2019,2019,Hartford,outside,0.0,free,0.0,released,CFG
+371003,Ante Palaversa,Manchester City,City Football Group,2018,2019,Hajduk Split,outside,0.0,bought_fee,6.3,loan_again,CFG
+371003,Ante Palaversa,Manchester City,City Football Group,2020,2020,Getafe,outside,0.0,bought_fee,6.3,loan_again,CFG
+371021,Arijanet Murić,Manchester City,City Football Group,2018,2018,NAC Breda,outside,0.0,academy,0.0,stay,CFG
+371021,Arijanet Murić,Manchester City,City Football Group,2019,2019,Nott'm Forest,outside,0.0,academy,0.0,stay,CFG
+371021,Arijanet Murić,Manchester City,City Football Group,2020,2020,Girona,sister,0.0,academy,0.0,loan_again,CFG
+371996,Alerrandro,Red Bull Bragantino,Red Bull GmbH,2023,2024,EC Vitória,outside,0.0,bought_fee,3.0,sold,RedBull
+373193,Yuri Lara,Bahia,City Football Group,2019,2019,Tochigi SC,outside,0.0,unknown,,stay,CFG
+374094,Douglas Friedrich,Bahia,City Football Group,2021,2021,Juventude,outside,0.0,free,0.0,released,CFG
+374096,Alemão,Red Bull Bragantino,Red Bull GmbH,2016,2016,Botafogo,outside,0.0,free,0.0,sold,RedBull
+374413,Wesley Pionteck,Red Bull Bragantino,Red Bull GmbH,2020,2020,Botafogo-SP,outside,0.0,loan_in,0.0,loan_again,RedBull
+374413,Wesley Pionteck,Red Bull Bragantino,Red Bull GmbH,2020,2021,EC Vitória,outside,0.0,loan_in,0.0,released,RedBull
+374560,Ryo Takano,Yokohama F. Marinos,City Football Group,2017,2018,Ventforet Kofu,outside,0.0,free,0.0,stay,CFG
+375561,Arun Basuljevic,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,free,0.0,released,RedBull
+375564,Evan Louro,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,academy,0.0,loan_again,RedBull
+375564,Evan Louro,New York Red Bulls,Red Bull GmbH,2017,2018,NYRB II,outside,0.0,academy,0.0,loan_again,RedBull
+375564,Evan Louro,New York Red Bulls,Red Bull GmbH,2018,2019,NYRB II,outside,0.0,academy,0.0,released,RedBull
+375568,Kevin Politz,New York Red Bulls,Red Bull GmbH,2017,2018,NYRB II,outside,0.0,free,0.0,released,RedBull
+377799,Airton,Red Bull Salzburg,Red Bull GmbH,2016,2017,Red Bull,sister,0.0,bought_fee,0.286,sold,RedBull
+377875,Sehnaj Singh,Mumbai City FC,City Football Group,2016,2016,Mohun Bagan SG,outside,0.0,bought_undisclosed,,stay,CFG
+378293,Yangel Herrera,Manchester City,City Football Group,2016,2018,New York City,sister,0.0,bought_fee,1.0,loan_again,CFG
+378871,Carlos Coronel,Red Bull Salzburg,Red Bull GmbH,2018,2019,Philadelphia,outside,0.0,bought_undisclosed,,stay,RedBull
+378871,Carlos Coronel,Red Bull Salzburg,Red Bull GmbH,2020,2021,New York,sister,0.0,bought_undisclosed,,sold,RedBull
+381426,Lalchhawnkima,Mumbai City FC,City Football Group,2017,2017,Aizawl FC,outside,0.0,other,,stay,CFG
+382247,Sena Ralte,Mumbai City FC,City Football Group,2016,2016,Bengaluru FC,outside,0.0,bought_undisclosed,,stay,CFG
+384807,Thomas Agyepong,Manchester City,City Football Group,2018,2018,Hibernian FC,outside,0.0,bought_undisclosed,,stay,CFG
+386091,Cayman Togashi,Yokohama F. Marinos,City Football Group,2017,2018,FC Tokyo,outside,0.0,free,0.0,sold,CFG
+392757,Marc Guéhi,Chelsea,BlueCo,2019,2020,Swansea,outside,0.0,academy,0.0,loan_again,BlueCo
+392763,Ian Poveda,Leeds United,Red Bull GmbH,2021,2021,Blackburn,outside,0.0,free,0.0,stay,RedBull
+392763,Ian Poveda,Leeds United,Red Bull GmbH,2022,2022,Blackpool,outside,0.0,free,0.0,stay,RedBull
+392763,Ian Poveda,Leeds United,Red Bull GmbH,2023,2023,Sheff Wed,outside,0.0,free,0.0,stay,RedBull
+392771,Ethan Ampadu,Chelsea,BlueCo,2020,2020,Sheff Utd,outside,0.0,unknown,,stay,BlueCo
+392809,Clayson,Bahia,City Football Group,2020,2021,Cuiabá-MT,outside,0.0,bought_fee,0.9,released,CFG
+393321,James Sands,New York City FC,City Football Group,2018,2018,Louisville City,outside,0.0,academy,0.0,stay,CFG
+393321,James Sands,New York City FC,City Football Group,2021,2022,Rangers,outside,0.0,academy,0.0,stay,CFG
+394326,Mahamadou Dembélé,Red Bull Salzburg,Red Bull GmbH,2017,2018,FC Liefering,farm,0.0,free,0.0,loan_again,RedBull
+394326,Mahamadou Dembélé,Red Bull Salzburg,Red Bull GmbH,2018,2018,Fortuna Sittard,outside,0.0,free,0.0,stay,RedBull
+394851,Carmine Setola,Palermo,City Football Group,2017,2017,Cesena,outside,0.0,bought_undisclosed,,loan_again,CFG
+396744,Ikki Arai,Yokohama F. Marinos,City Football Group,2017,2017,Nagoya Grampus,outside,0.0,free,0.0,released,CFG
+399997,Daniel Arzani,Manchester City,City Football Group,2020,2020,Utrecht,outside,0.0,bought_fee,0.89,loan_again,CFG
+402007,Ousmane Diakité,Red Bull Salzburg,Red Bull GmbH,2021,2021,FC St. Gallen,outside,0.0,bought_undisclosed,,stay,RedBull
+405685,Fabrice Hartmann,RB Leipzig,Red Bull GmbH,2021,2021,SC Paderborn,outside,0.0,academy,0.0,loan_again,RedBull
+407510,Rowllin Borges,Mumbai City FC,City Football Group,2023,2023,FC Goa,outside,0.0,free,0.0,stay,CFG
+412369,Leonardo Ribeiro,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Red Bull,outside,0.0,unknown,,released,RedBull
+413402,Lewie Coyle,Leeds United,Red Bull GmbH,2019,2019,Fleetwood,outside,0.0,unknown,,sold,RedBull
+413690,Alex Muyl,New York Red Bulls,Red Bull GmbH,2015,2016,NYRB II,outside,0.0,free,0.0,stay,RedBull
+414216,Manel Martínez,Girona,City Football Group,2016,2016,UE Llagostera,outside,0.0,free,0.0,loan_again,CFG
+414216,Manel Martínez,Girona,City Football Group,2016,2017,Lorca FC,outside,0.0,free,0.0,sold,CFG
+417346,Jack Harrison,Manchester City,City Football Group,2017,2017,Middlesbrough,outside,0.0,bought_fee,4.0,stay,CFG
+417388,Justin Bilyeu,New York Red Bulls,Red Bull GmbH,2015,2016,NYRB II,outside,0.0,other,,released,RedBull
+417625,Zach Carroll,New York Red Bulls,Red Bull GmbH,2015,2015,NYRB II,outside,0.0,other,,released,RedBull
+420848,Jan Kaye,Troyes,City Football Group,2016,2016,Grenoble,outside,0.0,free,0.0,stay,CFG
+421730,Kento Kawata,RB Omiya Ardija,Red Bull GmbH,2019,2020,Nagano Parceiro,outside,0.0,unknown,,released,RedBull
+423744,Billy Gilmour,Chelsea,BlueCo,2021,2021,Norwich,outside,0.0,academy,0.0,stay,BlueCo
+424996,Wu Xu,Shenzhen Peng City,City Football Group,2022,2022,GX PG Haliao,outside,0.0,free,0.0,released,CFG
+425173,Nizamdin Ependi,Shenzhen Peng City,City Football Group,2024,2025,DN United,outside,0.0,free,0.0,released,CFG
+426666,Ryotaro Meshino,Manchester City,City Football Group,2019,2019,Heart of Midl.,outside,0.0,bought_fee,1.0,stay,CFG
+428250,Alejandro Della Nave,Montevideo City Torque,City Football Group,2018,2019,Cerrito,outside,0.0,academy,0.0,stay,CFG
+429790,Luka Ilic,Manchester City,City Football Group,2020,2021,FC Twente,outside,0.0,bought_fee,2.5,sold,CFG
+430094,Endian Li,Shenzhen Peng City,City Football Group,2020,2021,SC Minzu,outside,0.0,unknown,,loan_again,CFG
+430094,Endian Li,Shenzhen Peng City,City Football Group,2022,2022,Zibo Cuju,outside,0.0,unknown,,released,CFG
+431475,Mateusz Bogusz,Leeds United,Red Bull GmbH,2021,2022,UD Ibiza,outside,0.0,bought_fee,0.1,sold,RedBull
+432166,Luan Cândido,Red Bull Bragantino,Red Bull GmbH,2024,2025,Grêmio,outside,0.0,bought_fee,1.5,loan_again,RedBull
+432166,Luan Cândido,Red Bull Bragantino,Red Bull GmbH,2025,2025,Sport Recife,outside,0.0,bought_fee,1.5,loan_again,RedBull
+432166,Luan Cândido,RB Leipzig,Red Bull GmbH,2019,2021,RB Bragantino,sister,0.0,bought_fee,8.0,sold,RedBull
+432404,Noah Kenshin Browne,Yokohama F. Marinos,City Football Group,2019,2020,Kamatam. Sanuki,outside,0.0,academy,0.0,sold,CFG
+433183,Tommy Doyle,Manchester City,City Football Group,2023,2023,Wolves,outside,0.0,academy,0.0,stay,CFG
+435163,Bruno Pacheco,Red Bull Bragantino,Red Bull GmbH,2016,2017,Atlético-GO,outside,0.0,free,0.0,loan_again,RedBull
+435163,Bruno Pacheco,Red Bull Bragantino,Red Bull GmbH,2017,2018,Chapecoense,outside,0.065,free,0.0,sold,RedBull
+439629,Nahuel Bustos,Manchester City,City Football Group,2022,2022,São Paulo,outside,0.0,bought_fee,6.5,loan_again,CFG
+441330,Alyson,Red Bull Bragantino,Red Bull GmbH,2018,2018,Osasco-SP,outside,0.0,unknown,,released,RedBull
+441330,Alyson,Red Bull Bragantino,Red Bull GmbH,2018,2018,Caldense,outside,0.0,unknown,,released,RedBull
+441330,Alyson,Red Bull Bragantino II,Red Bull GmbH,2017,2017,Noroeste,outside,0.0,bought_undisclosed,,stay,RedBull
+455564,Ben Mines,New York Red Bulls,Red Bull GmbH,2017,2018,NYRB II,outside,0.0,academy,0.0,loan_again,RedBull
+455564,Ben Mines,New York Red Bulls,Red Bull GmbH,2018,2019,NYRB II,outside,0.0,academy,0.0,loan_again,RedBull
+455564,Ben Mines,New York Red Bulls,Red Bull GmbH,2019,2020,NYRB II,outside,0.0,academy,0.0,released,RedBull
+457718,Juninho,FC Liefering,Red Bull GmbH,2016,2016,LASK,outside,0.0,bought_undisclosed,,released,RedBull
+461924,Fabiano,Red Bull Bragantino,Red Bull GmbH,2017,2017,Água Santa-SP,outside,0.0,bought_undisclosed,,stay,RedBull
+465819,Santiago Rodríguez,Montevideo City Torque,City Football Group,2020,2020,Nacional,outside,0.0,bought_fee,4.3,stay,CFG
+467271,Omir Fernandez,New York Red Bulls,Red Bull GmbH,2019,2019,NYRB II,outside,0.0,free,0.0,stay,RedBull
+467632,Cristian Cásseres Jr.,New York Red Bulls,Red Bull GmbH,2017,2018,NYRB II,outside,0.0,bought_undisclosed,,stay,RedBull
+468165,Adenilson,Red Bull Bragantino,Red Bull GmbH,2018,2018,Sport Recife,outside,0.0,bought_undisclosed,,released,RedBull
+468165,Adenilson,Red Bull Bragantino II,Red Bull GmbH,2019,2020,Criciúma,outside,0.0,bought_undisclosed,,stay,RedBull
+468253,Éverson,Bahia,City Football Group,2019,2019,Portimonense,outside,0.0,unknown,,stay,CFG
+469786,Nico Benalcázar,New York City FC,City Football Group,2021,2022,NYCFC II,outside,0.0,free,0.0,stay,CFG
+479610,Jonathan Lewis,New York City FC,City Football Group,2018,2018,Louisville City,outside,0.0,other,,sold,CFG
+479870,Alonso Martínez,Lommel,City Football Group,2021,2021,LD Alajuelense,outside,0.0,bought_fee,0.425,stay,CFG
+480230,Anderson Ligeiro,Red Bull Bragantino,Red Bull GmbH,2017,2017,Água Santa-SP,outside,0.0,bought_undisclosed,,stay,RedBull
+482646,Marcus Epps,New York Red Bulls,Red Bull GmbH,2018,2019,NYRB II,outside,0.0,other,,released,RedBull
+482646,Marcus Epps,New York Red Bulls,Red Bull GmbH,2019,2019,Memphis 901,outside,0.0,other,,released,RedBull
+482662,Ethan Kutler,New York Red Bulls,Red Bull GmbH,2017,2018,NYRB II,outside,0.0,academy,0.0,released,RedBull
+485337,Bikramjit Singh,Mumbai City FC,City Football Group,2018,2018,ATK Mohun Bagan,outside,0.0,bought_undisclosed,,stay,CFG
+485529,Hassan Ndam,New York Red Bulls,Red Bull GmbH,2016,2017,NYRB II,outside,0.0,bought_undisclosed,,loan_again,RedBull
+485529,Hassan Ndam,New York Red Bulls,Red Bull GmbH,2017,2018,NYRB II,outside,0.0,bought_undisclosed,,released,RedBull
+486181,Jin Ikoma,Yokohama F. Marinos,City Football Group,2018,2018,Kataller Toyama,outside,0.0,free,0.0,loan_again,CFG
+486181,Jin Ikoma,Yokohama F. Marinos,City Football Group,2018,2021,Gir. Kitakyushu,outside,0.0,free,0.0,sold,CFG
+486184,Kenta Hori,Yokohama F. Marinos,City Football Group,2018,2019,Blaublitz Akita,outside,0.0,academy,0.0,released,CFG
+486187,Kota Yamada,Yokohama F. Marinos,City Football Group,2019,2020,Mito HollyHock,outside,0.0,academy,0.0,loan_again,CFG
+486187,Kota Yamada,Yokohama F. Marinos,City Football Group,2019,2019,Nagoya Grampus,outside,0.0,academy,0.0,loan_again,CFG
+486187,Kota Yamada,Yokohama F. Marinos,City Football Group,2020,2021,Monte. Yamagata,outside,0.0,academy,0.0,sold,CFG
+486814,Filip Krastev,Lommel,City Football Group,2020,2020,Slavia Sofia,outside,0.0,bought_fee,2.3,loan_again,CFG
+486814,Filip Krastev,Lommel,City Football Group,2020,2021,Troyes,sister,0.0,bought_fee,2.3,loan_again,CFG
+486814,Filip Krastev,Lommel,City Football Group,2021,2021,SC Cambuur,outside,0.0,bought_fee,2.3,loan_again,CFG
+486814,Filip Krastev,Lommel,City Football Group,2023,2023,LAFC,outside,0.0,bought_fee,2.3,loan_again,CFG
+486814,Filip Krastev,Lommel,City Football Group,2025,2025,Oxford United,outside,0.0,bought_fee,2.3,loan_again,CFG
+489077,Riku Yamada,RB Omiya Ardija,Red Bull GmbH,2019,2020,Ventforet Kofu,outside,0.0,unknown,,sold,RedBull
+489361,Gaku Harada,Yokohama F. Marinos,City Football Group,2019,2020,SC Sagamihara,outside,0.0,academy,0.0,loan_again,CFG
+489361,Gaku Harada,Yokohama F. Marinos,City Football Group,2020,2021,V-V. Nagasaki,outside,0.0,academy,0.0,sold,CFG
+489362,Kaina Yoshio,Yokohama F. Marinos,City Football Group,2018,2019,Vegalta Sendai,outside,0.0,academy,0.0,loan_again,CFG
+489362,Kaina Yoshio,Yokohama F. Marinos,City Football Group,2019,2021,Machida Zelvia,outside,0.0,academy,0.0,stay,CFG
+489362,Kaina Yoshio,Yokohama F. Marinos,City Football Group,2024,2024,Jeju SK,outside,0.0,academy,0.0,sold,CFG
+489415,Keiya Sento,Yokohama F. Marinos,City Football Group,2020,2020,Kyoto Sanga,outside,0.0,bought_undisclosed,,sold,CFG
+490712,Pranjal Bhumij,Mumbai City FC,City Football Group,2022,2022,Punjab FC,outside,0.0,other,,stay,CFG
+491198,Naoki Tsubaki,Yokohama F. Marinos,City Football Group,2019,2020,Gir. Kitakyushu,outside,0.0,academy,0.0,loan_again,CFG
+491198,Naoki Tsubaki,Yokohama F. Marinos,City Football Group,2021,2021,Gir. Kitakyushu,outside,0.0,academy,0.0,loan_again,CFG
+491198,Naoki Tsubaki,Yokohama F. Marinos,City Football Group,2021,2022,Mito HollyHock,outside,0.0,academy,0.0,released,CFG
+491616,Jackson Porozo,Troyes,City Football Group,2023,2023,Olympiacos,outside,0.0,bought_fee,3.5,loan_again,CFG
+491616,Jackson Porozo,Troyes,City Football Group,2024,2024,CD Leganés,outside,0.0,bought_fee,3.5,loan_again,CFG
+491616,Jackson Porozo,Troyes,City Football Group,2024,2025,Club Tijuana,outside,0.0,bought_fee,3.5,sold,CFG
+496094,Karim Adeyemi,Red Bull Salzburg,Red Bull GmbH,2018,2019,FC Liefering,farm,0.0,bought_fee,10.1,stay,RedBull
+497156,Bautista Cejas,Montevideo City Torque,City Football Group,2020,2020,Lommel SK,sister,0.0,free,0.0,stay,CFG
+501274,Yushi Yamaya,Yokohama F. Marinos,City Football Group,2019,2020,Mito HollyHock,outside,0.0,academy,0.0,loan_again,CFG
+501274,Yushi Yamaya,Yokohama F. Marinos,City Football Group,2020,2021,Kagoshima Utd.,outside,0.0,academy,0.0,loan_again,CFG
+501274,Yushi Yamaya,Yokohama F. Marinos,City Football Group,2021,2022,Yokohama FC,outside,0.0,academy,0.0,released,CFG
+503977,Taylor Harwood-Bellis,Manchester City,City Football Group,2020,2020,Blackburn,outside,0.0,academy,0.0,stay,CFG
+503977,Taylor Harwood-Bellis,Manchester City,City Football Group,2021,2021,Anderlecht,outside,0.0,academy,0.0,loan_again,CFG
+503977,Taylor Harwood-Bellis,Manchester City,City Football Group,2021,2021,Stoke City,outside,0.0,academy,0.0,loan_again,CFG
+503977,Taylor Harwood-Bellis,Manchester City,City Football Group,2022,2022,Burnley,outside,0.0,academy,0.0,stay,CFG
+503977,Taylor Harwood-Bellis,Manchester City,City Football Group,2023,2023,Southampton,outside,0.0,academy,0.0,stay,CFG
+503980,Joe Gelhardt,Leeds United,Red Bull GmbH,2022,2022,Sunderland,outside,0.0,bought_fee,1.0,stay,RedBull
+504851,Seiya Nakano,RB Omiya Ardija,Red Bull GmbH,2024,2024,a. cl. Numazu,outside,0.0,bought_undisclosed,,loan_again,RedBull
+505652,Slobodan Tedic,Manchester City,City Football Group,2022,2022,Barnsley,outside,0.0,bought_fee,3.0,stay,CFG
+505652,Slobodan Tedic,Manchester City,City Football Group,2023,2023,Charlton,outside,0.0,bought_fee,3.0,released,CFG
+505687,Renzo Rolfo,Montevideo City Torque,City Football Group,2018,2018,Estudiantes,outside,0.0,free,0.0,stay,CFG
+505687,Renzo Rolfo,Montevideo City Torque,City Football Group,2019,2019,Central Español,outside,0.0,free,0.0,released,CFG
+509916,Tom Barlow,New York Red Bulls,Red Bull GmbH,2019,2019,NYRB II,outside,0.0,academy,0.0,stay,RedBull
+518361,Matheus Peixoto,Red Bull Bragantino,Red Bull GmbH,2018,2018,Sport Recife,outside,0.0,bought_undisclosed,,stay,RedBull
+518361,Matheus Peixoto,Red Bull Bragantino,Red Bull GmbH,2020,2020,Juventude,outside,0.0,bought_undisclosed,,loan_again,RedBull
+518361,Matheus Peixoto,Red Bull Bragantino,Red Bull GmbH,2020,2020,Ponte Preta,outside,0.0,bought_undisclosed,,loan_again,RedBull
+521234,Maximiliano Villa,Girona,City Football Group,2019,2020,Ponferradina,outside,0.0,bought_undisclosed,,loan_again,CFG
+522784,Taty Castellanos,Montevideo City Torque,City Football Group,2018,2018,New York City,sister,0.0,bought_fee,0.15,sold,CFG
+524520,Rodrigo Angelotti,Red Bull Bragantino II,Red Bull GmbH,2019,2019,Red Bull,outside,0.0,academy,0.0,stay,RedBull
+524520,Rodrigo Angelotti,Red Bull Bragantino II,Red Bull GmbH,2020,2020,Red Bull,outside,0.0,academy,0.0,sold,RedBull
+531634,Alexander Briedl,FC Liefering,Red Bull GmbH,2020,2020,USK Anif,outside,0.0,academy,0.0,sold,RedBull
+531957,Cody Drameh,Leeds United,Red Bull GmbH,2021,2021,Cardiff,outside,0.0,academy,0.0,stay,RedBull
+531957,Cody Drameh,Leeds United,Red Bull GmbH,2022,2022,Luton,outside,0.0,academy,0.0,stay,RedBull
+531957,Cody Drameh,Leeds United,Red Bull GmbH,2023,2023,Birmingham,outside,0.0,academy,0.0,stay,RedBull
+532178,Sam Greenwood,Leeds United,Red Bull GmbH,2023,2023,Middlesbrough,outside,0.0,academy,0.0,stay,RedBull
+532902,Italo,Red Bull Bragantino,Red Bull GmbH,2018,2018,São Caetano,outside,0.0,free,0.0,released,RedBull
+533110,Álex Pachón,Girona,City Football Group,2019,2019,FC Andorra,outside,0.0,bought_undisclosed,,loan_again,CFG
+533913,Jordan Stevens,Leeds United,Red Bull GmbH,2020,2020,Bradford,outside,0.0,unknown,,loan_again,RedBull
+533913,Jordan Stevens,Leeds United,Red Bull GmbH,2020,2020,Swindon Town,outside,0.0,unknown,,loan_again,RedBull
+534698,Robbie Gotts,Leeds United,Red Bull GmbH,2020,2020,Salford,outside,0.0,academy,0.0,loan_again,RedBull
+534698,Robbie Gotts,Leeds United,Red Bull GmbH,2020,2020,Lincoln City,outside,0.0,academy,0.0,loan_again,RedBull
+534700,Jamie Shackleton,Leeds United,Red Bull GmbH,2022,2022,Millwall,outside,0.0,academy,0.0,stay,RedBull
+536506,Mathys Tourraine,Paris FC,Red Bull GmbH,2025,2025,Rodez AF,outside,0.0,bought_undisclosed,,loan_again,RedBull
+538978,Pedrinho,Red Bull Bragantino,Red Bull GmbH,2021,2022,América-MG,outside,0.0,bought_undisclosed,,sold,RedBull
+542796,Mathias Jørgensen,New York Red Bulls,Red Bull GmbH,2018,2019,NYRB II,outside,0.0,bought_fee,2.0,stay,RedBull
+542796,Mathias Jørgensen,New York Red Bulls,Red Bull GmbH,2021,2021,NYRB II,outside,0.0,bought_fee,2.0,released,RedBull
+543838,Anwar Ali,Mumbai City FC,City Football Group,2018,2018,Indian Arrows,outside,0.0,bought_fee,0.038,stay,CFG
+544464,Willean Lepo,Bahia,City Football Group,2020,2020,Novorizontino,outside,0.0,bought_undisclosed,,released,CFG
+550178,Bruno Tubarão,Red Bull Bragantino,Red Bull GmbH,2022,2022,Vasco da Gama,outside,0.0,bought_undisclosed,,released,RedBull
+550580,Shuto Machino,Yokohama F. Marinos,City Football Group,2018,2019,Gir. Kitakyushu,outside,0.0,free,0.0,released,CFG
+550630,Kazuaki Saso,RB Omiya Ardija,Red Bull GmbH,2019,2020,Nagano Parceiro,outside,0.0,unknown,,stay,RedBull
+550632,Taiga Nishiyama,Yokohama F. Marinos,City Football Group,2018,2021,ReinMeer Aomori,outside,0.0,academy,0.0,released,CFG
+555018,Lucas Araújo,Bahia,City Football Group,2021,2022,Sampaio-MA,outside,0.0,free,0.0,released,CFG
+555629,Robinho,Red Bull Bragantino,Red Bull GmbH,2020,2020,CRB,outside,0.0,bought_fee,0.22,loan_again,RedBull
+555629,Robinho,Red Bull Bragantino,Red Bull GmbH,2020,2021,Paysandu,outside,0.0,bought_fee,0.22,loan_again,RedBull
+555629,Robinho,Red Bull Bragantino,Red Bull GmbH,2021,2022,Náutico,outside,0.0,bought_fee,0.22,released,RedBull
+561099,Valpuia,Mumbai City FC,City Football Group,2022,2022,Punjab FC,outside,0.0,free,0.0,stay,CFG
+561214,Thonny Anderson,Red Bull Bragantino,Red Bull GmbH,2020,2021,EC Bahia,outside,0.0,bought_fee,2.85,loan_again,RedBull
+561214,Thonny Anderson,Red Bull Bragantino,Red Bull GmbH,2021,2022,Coritiba FC,outside,0.0,bought_fee,2.85,loan_again,RedBull
+561214,Thonny Anderson,Red Bull Bragantino,Red Bull GmbH,2022,2023,ABC FC,outside,0.0,bought_fee,2.85,loan_again,RedBull
+561214,Thonny Anderson,Red Bull Bragantino,Red Bull GmbH,2022,2022,Ferroviária,outside,0.0,bought_fee,2.85,loan_again,RedBull
+561214,Thonny Anderson,Red Bull Bragantino,Red Bull GmbH,2023,2024,Ituano,outside,0.0,bought_fee,2.85,released,RedBull
+564451,Youba Diarra,Red Bull Salzburg,Red Bull GmbH,2018,2018,TSV Hartberg,outside,0.0,bought_undisclosed,,stay,RedBull
+564451,Youba Diarra,Red Bull Salzburg,Red Bull GmbH,2019,2019,St. Pauli,outside,0.0,bought_undisclosed,,stay,RedBull
+564451,Youba Diarra,Red Bull Salzburg,Red Bull GmbH,2020,2021,New York,sister,0.0,bought_undisclosed,,loan_again,RedBull
+566002,Tomoya Osawa,RB Omiya Ardija,Red Bull GmbH,2021,2022,Ehime FC,outside,0.0,academy,0.0,stay,RedBull
+566002,Tomoya Osawa,RB Omiya Ardija,Red Bull GmbH,2024,2025,Zweig. Kanazawa,outside,0.0,academy,0.0,sold,RedBull
+570569,Eitaro Matsuda,Yokohama F. Marinos,City Football Group,2019,2020,SC Sagamihara,outside,0.0,academy,0.0,loan_again,CFG
+570569,Eitaro Matsuda,Yokohama F. Marinos,City Football Group,2020,2021,Omiya Ardija,outside,0.0,academy,0.0,loan_again,CFG
+570569,Eitaro Matsuda,Yokohama F. Marinos,City Football Group,2021,2024,Albirex Niigata,outside,0.0,academy,0.0,loan_again,CFG
+570569,Eitaro Matsuda,Yokohama F. Marinos,City Football Group,2024,2025,Sagan Tosu,outside,0.0,academy,0.0,sold,CFG
+574765,Praxedes,Red Bull Bragantino,Red Bull GmbH,2023,2024,Vasco da Gama,outside,0.0,bought_fee,6.0,loan_again,RedBull
+574765,Praxedes,Red Bull Bragantino,Red Bull GmbH,2024,2024,Athletico-PR,outside,0.0,bought_fee,6.0,stay,RedBull
+574769,Alejandro Santana Viniegra,Red Bull Bragantino II,Red Bull GmbH,2022,2023,Ituano,outside,0.0,bought_undisclosed,,loan_again,RedBull
+574769,Alejandro Santana Viniegra,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Red Bull,outside,0.0,bought_undisclosed,,loan_again,RedBull
+574769,Alejandro Santana Viniegra,Red Bull Bragantino II,Red Bull GmbH,2023,2024,CRB,outside,0.0,bought_undisclosed,,sold,RedBull
+576024,Julián Alvarez,Manchester City,City Football Group,2021,2022,River Plate,outside,0.0,bought_fee,21.4,stay,CFG
+576121,Josh Wilson-Esbrand,Manchester City,City Football Group,2022,2022,Coventry,outside,0.0,academy,0.0,stay,CFG
+576121,Josh Wilson-Esbrand,Manchester City,City Football Group,2023,2023,Stade Reims,outside,0.0,academy,0.0,loan_again,CFG
+577258,Agustín Álvarez,Montevideo City Torque,City Football Group,2024,2025,La Calera,outside,0.0,bought_fee,0.49,loan_again,CFG
+577407,Ignacio Laquintana,Red Bull Bragantino,Red Bull GmbH,2024,2024,Santos,outside,0.0,bought_fee,0.69,stay,RedBull
+578413,Marco Antônio,Bahia,City Football Group,2020,2021,Botafogo,outside,0.0,bought_fee,0.12,stay,CFG
+578413,Marco Antônio,Bahia,City Football Group,2022,2023,Atlético-GO,outside,0.0,bought_fee,0.12,loan_again,CFG
+578413,Marco Antônio,Bahia,City Football Group,2023,2023,Chapecoense,outside,0.0,bought_fee,0.12,stay,CFG
+580572,Weverton,Red Bull Bragantino,Red Bull GmbH,2021,2022,Vasco da Gama,outside,0.0,bought_fee,1.05,loan_again,RedBull
+580572,Weverton,Red Bull Bragantino,Red Bull GmbH,2022,2022,Internacional,outside,0.0,bought_fee,1.05,loan_again,RedBull
+580572,Weverton,Red Bull Bragantino,Red Bull GmbH,2022,2023,Ponte Preta,outside,0.0,bought_fee,1.05,sold,RedBull
+580572,Weverton,Red Bull Bragantino,Red Bull GmbH,2023,2023,Goiás,outside,0.0,bought_fee,1.05,sold,RedBull
+583199,James McAtee,Manchester City,City Football Group,2023,2023,Sheff Utd,outside,0.0,academy,0.0,stay,CFG
+586080,Marcelo Deverlan,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Red Bull,outside,0.0,free,0.0,released,RedBull
+588690,Norimichi Yamamoto,Yokohama F. Marinos,City Football Group,2020,2020,Júbilo Iwata,outside,0.0,free,0.0,sold,CFG
+590647,Shoi Yoshinaga,RB Omiya Ardija,Red Bull GmbH,2020,2021,Thespaku. Gunma,outside,0.0,unknown,,stay,RedBull
+590647,Shoi Yoshinaga,RB Omiya Ardija,Red Bull GmbH,2022,2023,Ehime FC,outside,0.0,unknown,,released,RedBull
+595168,Chrigor Moraes,Red Bull Bragantino,Red Bull GmbH,2021,2021,América-MG,outside,0.0,bought_undisclosed,,loan_again,RedBull
+595168,Chrigor Moraes,Red Bull Bragantino,Red Bull GmbH,2021,2022,Ituano,outside,0.0,bought_undisclosed,,released,RedBull
+595168,Chrigor Moraes,Red Bull Bragantino,Red Bull GmbH,2021,2021,Novorizontino,outside,0.0,bought_undisclosed,,loan_again,RedBull
+595168,Chrigor Moraes,Red Bull Bragantino,Red Bull GmbH,2022,2022,Inter Limeira,outside,0.0,bought_undisclosed,,released,RedBull
+596446,Leif Davis,Leeds United,Red Bull GmbH,2021,2021,Bournemouth,outside,0.0,bought_undisclosed,,stay,RedBull
+597659,Charlie Cresswell,Leeds United,Red Bull GmbH,2022,2022,Millwall,outside,0.0,academy,0.0,stay,RedBull
+598975,Matheus Teixeira,Bahia,City Football Group,2022,2023,Oita Trinita,outside,0.0,academy,0.0,loan_again,CFG
+598975,Matheus Teixeira,Bahia,City Football Group,2023,2024,Criciúma,outside,0.0,academy,0.0,released,CFG
+600362,Gabriel Morales,Montevideo City Torque,City Football Group,2018,2019,Cerrito,outside,0.0,academy,0.0,sold,CFG
+603953,Raphael Hofer,Red Bull Salzburg,Red Bull GmbH,2023,2023,Blau Weiss Linz,outside,0.0,bought_undisclosed,,loan_again,RedBull
+603953,Raphael Hofer,Red Bull Salzburg,Red Bull GmbH,2023,2024,FC Liefering,farm,0.0,bought_undisclosed,,loan_again,RedBull
+605394,Jesper Tolinsson,Lommel,City Football Group,2023,2023,Norrköping,outside,0.0,bought_fee,2.0,stay,CFG
+610628,Justin Haak,New York City FC,City Football Group,2020,2020,Hartford,outside,0.0,academy,0.0,stay,CFG
+610628,Justin Haak,New York City FC,City Football Group,2021,2021,Hartford,outside,0.0,academy,0.0,stay,CFG
+610629,Gabriel Segal,New York City FC,City Football Group,2023,2023,Hapoel Tel Aviv,outside,0.0,free,0.0,sold,CFG
+614258,Levi Colwill,Chelsea,BlueCo,2022,2022,Brighton,outside,0.0,academy,0.0,stay,BlueCo
+614328,Eric Ramires,Bahia,City Football Group,2019,2019,Basel,outside,0.0,academy,0.0,stay,CFG
+614328,Eric Ramires,Bahia,City Football Group,2020,2021,RB Bragantino,outside,0.2,academy,0.0,sold,CFG
+615026,Jean-Christophe Koffi,New York Red Bulls,Red Bull GmbH,2018,2019,NYRB II,outside,0.0,academy,0.0,released,RedBull
+622025,Nicolás Digiano,Montevideo City Torque,City Football Group,2020,2021,Villa Española,outside,0.0,bought_undisclosed,,released,CFG
+622380,Cesare Casadei,Chelsea,BlueCo,2022,2022,Reading,outside,0.0,bought_fee,14.86,stay,BlueCo
+622380,Cesare Casadei,Chelsea,BlueCo,2023,2023,Leicester,outside,0.0,bought_fee,14.86,stay,BlueCo
+624291,Ignácio,Bahia,City Football Group,2020,2020,CSA,outside,0.0,bought_undisclosed,,stay,CFG
+625569,Nicolás Acevedo,New York City FC,City Football Group,2022,2024,EC Bahia,outside,0.0,bought_fee,2.58,sold,CFG
+628835,Dany Jean,Strasbourg,BlueCo,2024,2024,Rodez AF,outside,0.0,academy,0.0,sold,BlueCo
+629845,Naorem Tondomba Singh,Mumbai City FC,City Football Group,2020,2020,Sudeva Delhi,outside,0.0,bought_undisclosed,,stay,CFG
+629845,Naorem Tondomba Singh,Mumbai City FC,City Football Group,2022,2022,NEROCA FC,outside,0.0,bought_undisclosed,,stay,CFG
+629845,Naorem Tondomba Singh,Mumbai City FC,City Football Group,2023,2023,Delhi FC,outside,0.0,bought_undisclosed,,stay,CFG
+630000,Huidrom Naocha Singh,Mumbai City FC,City Football Group,2021,2021,SC East Bengal,outside,0.0,free,0.0,stay,CFG
+630000,Huidrom Naocha Singh,Mumbai City FC,City Football Group,2022,2022,Punjab FC,outside,0.0,free,0.0,stay,CFG
+630000,Huidrom Naocha Singh,Mumbai City FC,City Football Group,2023,2023,Kerala Blasters,outside,0.0,free,0.0,stay,CFG
+633190,Federico Crescenti,Red Bull Salzburg,Red Bull GmbH,2024,2024,FC Vaduz,outside,0.0,bought_undisclosed,,loan_again,RedBull
+637318,Abdi Mohamed,New York City FC,City Football Group,2018,2019,Memphis 901,outside,0.0,other,,released,CFG
+644798,Sean Nealis,New York Red Bulls,Red Bull GmbH,2018,2019,NYRB II,outside,0.0,other,,stay,RedBull
+645572,Hardik Bhatt,Mumbai City FC,City Football Group,2024,2024,Sreenidi,outside,0.0,free,0.0,stay,CFG
+647540,Douglas Borel,Bahia,City Football Group,2022,2023,Chapecoense,outside,0.0,academy,0.0,loan_again,CFG
+647540,Douglas Borel,Bahia,City Football Group,2023,2024,Goiás,outside,0.0,academy,0.0,released,CFG
+647540,Douglas Borel,Bahia,City Football Group,2023,2024,Portuguesa,outside,0.0,academy,0.0,released,CFG
+648900,Balázs Tóth,FC Liefering,Red Bull GmbH,2023,2023,Kazincbarcika,outside,0.0,academy,0.0,sold,RedBull
+649055,Gabriel Novaes,Red Bull Bragantino,Red Bull GmbH,2022,2023,Goiás,outside,0.0,bought_fee,0.9,loan_again,RedBull
+649055,Gabriel Novaes,Red Bull Bragantino,Red Bull GmbH,2023,2024,Ponte Preta,outside,0.0,bought_fee,0.9,loan_again,RedBull
+649055,Gabriel Novaes,Red Bull Bragantino,Red Bull GmbH,2024,2025,Criciúma,outside,0.0,bought_fee,0.9,loan_again,RedBull
+649055,Gabriel Novaes,Red Bull Bragantino,Red Bull GmbH,2025,2025,Amazonas,outside,0.0,bought_fee,0.9,stay,RedBull
+649245,Fuma Shirasaka,Yokohama F. Marinos,City Football Group,2020,2022,Kagoshima Utd.,outside,0.0,free,0.0,stay,CFG
+649452,Issa Kaboré,Manchester City,City Football Group,2023,2023,Luton,outside,0.0,bought_fee,4.5,stay,CFG
+649452,Issa Kaboré,Manchester City,City Football Group,2024,2024,Benfica,outside,0.0,bought_fee,4.5,loan_again,CFG
+650517,Dênis Júnior,Bahia,City Football Group,2021,2022,Confiança,outside,0.0,free,0.0,loan_again,CFG
+650517,Dênis Júnior,Bahia,City Football Group,2022,2024,Vila Nova FC,outside,0.0,free,0.0,loan_again,CFG
+650517,Dênis Júnior,Bahia,City Football Group,2024,2025,Ferroviária,outside,0.0,free,0.0,sold,CFG
+650944,Amankwah Forson,Red Bull Salzburg,Red Bull GmbH,2022,2022,SCR Altach,outside,0.0,bought_undisclosed,,stay,RedBull
+650965,Nicolò Turco,Red Bull Salzburg,Red Bull GmbH,2023,2024,FC Liefering,farm,0.0,bought_fee,2.75,loan_again,RedBull
+651200,Daniel Owusu,Red Bull Salzburg,Red Bull GmbH,2021,2022,FC Liefering,farm,0.0,bought_undisclosed,,loan_again,RedBull
+651200,Daniel Owusu,Red Bull Salzburg,Red Bull GmbH,2023,2023,SKU Amstetten,outside,0.0,bought_undisclosed,,released,RedBull
+651477,César Haydar,Red Bull Bragantino,Red Bull GmbH,2024,2024,Kawasaki Front.,outside,0.0,bought_fee,2.12,sold,RedBull
+651588,Jake LaCava,New York Red Bulls,Red Bull GmbH,2021,2022,TB Rowdies,outside,0.0,academy,0.0,released,RedBull
+655006,Diego Moreira,Chelsea,BlueCo,2023,2023,Lyon,outside,2.8,free,0.0,stay,BlueCo
+655420,Jordan Kadiri,Lommel,City Football Group,2021,2022,Östersund,outside,0.0,bought_fee,1.2,stay,CFG
+655420,Jordan Kadiri,Lommel,City Football Group,2021,2021,Strømsgodset,outside,0.0,bought_fee,1.2,loan_again,CFG
+655560,Dalong Xia,Shenzhen Peng City,City Football Group,2023,2024,GD GZ-Power,outside,0.0,free,0.0,released,CFG
+656316,Gabriel Slonina,Chelsea,BlueCo,2022,2022,Chicago,outside,0.0,bought_fee,9.09,stay,BlueCo
+656316,Gabriel Slonina,Chelsea,BlueCo,2024,2024,Barnsley,outside,0.0,bought_fee,9.09,stay,BlueCo
+658712,Muzapar Muhta,Shenzhen Peng City,City Football Group,2024,2025,WZ FC,outside,0.0,free,0.0,released,CFG
+658943,Ko Ikeda,Yokohama F. Marinos,City Football Group,2020,2020,SC Sagamihara,outside,0.0,academy,0.0,loan_again,CFG
+658943,Ko Ikeda,Yokohama F. Marinos,City Football Group,2020,2021,Kamatam. Sanuki,outside,0.0,academy,0.0,stay,CFG
+658943,Ko Ikeda,Yokohama F. Marinos,City Football Group,2022,2022,Maru. Okazaki,outside,0.0,academy,0.0,released,CFG
+659459,Carney Chukwuemeka,Chelsea,BlueCo,2024,2025,Dortmund,outside,2.4,bought_fee,18.0,sold,BlueCo
+659517,Noa Cervantes,Troyes,City Football Group,2024,2024,LB Châteauroux,outside,0.0,bought_undisclosed,,loan_again,CFG
+661208,Leo Hjelde,Leeds United,Red Bull GmbH,2022,2022,Rotherham,outside,0.0,bought_undisclosed,,stay,RedBull
+662327,Diego Rosa,Manchester City,City Football Group,2022,2022,Vizela,outside,0.0,bought_fee,6.0,sold,CFG
+662327,Diego Rosa,Bahia,City Football Group,2023,2024,Lommel SK,sister,0.0,bought_fee,2.0,loan_again,CFG
+662327,Diego Rosa,Bahia,City Football Group,2024,2025,Internacional,outside,0.0,bought_fee,2.0,released,CFG
+663255,Pepê,Red Bull Bragantino II,Red Bull GmbH,2020,2022,Red Bull,outside,0.0,free,,loan_again,RedBull
+663255,Pepê,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Resende,outside,0.0,free,,stay,RedBull
+663264,Darko Gyabi,Leeds United,Red Bull GmbH,2023,2023,Plymouth,outside,0.0,bought_fee,5.8,stay,RedBull
+663264,Darko Gyabi,Leeds United,Red Bull GmbH,2024,2024,Plymouth,outside,0.0,bought_fee,5.8,stay,RedBull
+666613,Samson Tijani,Red Bull Salzburg,Red Bull GmbH,2021,2021,FC Liefering,farm,0.0,bought_fee,1.0,stay,RedBull
+666613,Samson Tijani,Red Bull Salzburg,Red Bull GmbH,2024,2024,Fredrikstad FK,outside,0.0,bought_fee,1.0,stay,RedBull
+668234,Bruninho,Red Bull Bragantino II,Red Bull GmbH,2020,2020,Red Bull,outside,0.0,unknown,,stay,RedBull
+668276,Hugo Novoa,RB Leipzig,Red Bull GmbH,2023,2023,Utrecht,outside,0.0,academy,0.0,loan_again,RedBull
+668607,Soya Takada,RB Omiya Ardija,Red Bull GmbH,2022,2024,Tokushima Vort.,outside,0.0,academy,0.0,sold,RedBull
+671590,Daouda Guindo,Red Bull Salzburg,Red Bull GmbH,2022,2022,FC St. Gallen,outside,0.0,bought_undisclosed,,stay,RedBull
+671591,Dorgeles Nene,Red Bull Salzburg,Red Bull GmbH,2020,2021,FC Liefering,farm,0.0,bought_undisclosed,,loan_again,RedBull
+671950,Lucas Rodríguez,Montevideo City Torque,City Football Group,2021,2022,Atlas,outside,0.0,free,0.0,stay,CFG
+673830,Luis Phelipe,Red Bull Salzburg,Red Bull GmbH,2019,2019,FC Liefering,farm,0.0,bought_undisclosed,,stay,RedBull
+673830,Luis Phelipe,Red Bull Salzburg,Red Bull GmbH,2021,2021,FC Lugano,outside,0.0,bought_undisclosed,,released,RedBull
+677512,Talles Magno,New York City FC,City Football Group,2024,2025,Corinthians,outside,0.0,bought_fee,7.27,stay,CFG
+678502,Guilherme Lopes,Red Bull Bragantino II,Red Bull GmbH,2020,2020,Red Bull,outside,0.0,bought_undisclosed,,stay,RedBull
+678502,Guilherme Lopes,Red Bull Bragantino II,Red Bull GmbH,2022,2022,CRB,outside,0.0,bought_undisclosed,,sold,RedBull
+684074,Keisuke Nishimura,RB Omiya Ardija,Red Bull GmbH,2022,2023,Monte. Yamagata,outside,0.0,free,0.0,sold,RedBull
+684544,Lucho Vásquez,Red Bull Salzburg,Red Bull GmbH,2021,2022,FC Liefering,farm,0.0,bought_undisclosed,,loan_again,RedBull
+692462,Ben Klefisch,RB Leipzig,Red Bull GmbH,2022,2022,Viktoria Köln,outside,0.0,academy,0.0,released,RedBull
+694318,Enrik Ostrc,Troyes,City Football Group,2020,2021,NK Olimpija,outside,0.0,bought_fee,0.6,loan_again,CFG
+694606,Thiago Andrade,New York City FC,City Football Group,2022,2023,Athletico-PR,outside,0.0,bought_fee,1.6,loan_again,CFG
+694606,Thiago Andrade,New York City FC,City Football Group,2023,2024,SZ Peng City,sister,0.0,bought_fee,1.6,released,CFG
+696603,Omar Sowe,New York Red Bulls,Red Bull GmbH,2021,2022,Breidablik,outside,0.0,academy,0.0,released,RedBull
+697848,Welliton,Red Bull Bragantino II,Red Bull GmbH,2022,2023,ABC FC,outside,0.0,bought_undisclosed,,loan_again,RedBull
+697848,Welliton,Red Bull Bragantino II,Red Bull GmbH,2023,2023,Primavera,outside,0.0,bought_undisclosed,,sold,RedBull
+707447,Emiliano Martínez,Red Bull Bragantino,Red Bull GmbH,2022,2022,Midtjylland,outside,0.0,bought_fee,3.4,sold,RedBull
+707767,Berg,Red Bull Bragantino II,Red Bull GmbH,2019,2020,Joinville-SC,outside,0.0,unknown,,loan_again,RedBull
+707767,Berg,Red Bull Bragantino II,Red Bull GmbH,2020,2020,Metropolitano,outside,0.0,unknown,,stay,RedBull
+713787,Jhoanner Chávez,Bahia,City Football Group,2022,2023,Independiente,outside,0.0,bought_fee,3.25,loan_again,CFG
+715476,Shaolin He,Shenzhen Peng City,City Football Group,2024,2025,DN United,outside,0.008,academy,0.0,released,CFG
+721666,Zalán Vancsa,Lommel,City Football Group,2024,2024,KAA Gent,outside,0.0,bought_fee,3.0,loan_again,CFG
+721746,Nassim Chadli,Troyes,City Football Group,2022,2022,Lommel SK,sister,0.0,bought_undisclosed,,sold,CFG
+722457,Fabrício,Red Bull Bragantino II,Red Bull GmbH,2021,2021,Red Bull,outside,0.0,free,0.0,stay,RedBull
+726353,Keigo Sakakibara,Yokohama F. Marinos,City Football Group,2021,2022,ReinMeer Aomori,outside,0.0,free,0.0,stay,CFG
+730126,Mykola Kukharevych,Troyes,City Football Group,2021,2022,OH Leuven,outside,0.0,bought_fee,0.3,loan_again,CFG
+730126,Mykola Kukharevych,Troyes,City Football Group,2022,2022,Hibernian FC,outside,0.0,bought_fee,0.3,stay,CFG
+730985,Gonzalo Fornari,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Anápolis,outside,0.0,bought_undisclosed,,released,RedBull
+733410,Lawrence Agyekum,Red Bull Salzburg,Red Bull GmbH,2021,2022,FC Liefering,farm,0.0,bought_undisclosed,,stay,RedBull
+737892,Renzo Orihuela,Montevideo City Torque,City Football Group,2019,2021,Nacional,outside,0.0,bought_fee,1.5,stay,CFG
+737892,Renzo Orihuela,Montevideo City Torque,City Football Group,2023,2024,Bolívar,outside,0.0,bought_fee,1.5,loan_again,CFG
+740059,Matheus Saldanha,Bahia,City Football Group,2020,2021,JEF Utd. Chiba,outside,0.0,academy,0.0,sold,CFG
+741021,Matheus Bahia,Bahia,City Football Group,2023,2025,Ceará SC,outside,0.0,academy,0.0,sold,CFG
+741105,Natanael Guzmán,Montevideo City Torque,City Football Group,2022,2022,Plaza Colonia,outside,0.0,bought_undisclosed,,released,CFG
+741238,Omari Hutchinson,Chelsea,BlueCo,2023,2023,Ipswich,outside,1.0,academy,0.0,stay,BlueCo
+742297,Caden Clark,RB Leipzig,Red Bull GmbH,2021,2021,New York,sister,0.0,bought_fee,1.82,loan_again,RedBull
+742297,Caden Clark,RB Leipzig,Red Bull GmbH,2021,2022,New York,sister,0.0,bought_fee,1.82,stay,RedBull
+742297,Caden Clark,RB Leipzig,Red Bull GmbH,2023,2023,Vendsyssel FF,outside,0.0,bought_fee,1.82,sold,RedBull
+742488,Juan Mina,New York Red Bulls,Red Bull GmbH,2024,2024,Estrela Amadora,outside,0.0,bought_fee,0.73,stay,RedBull
+743600,Andrey Santos,Chelsea,BlueCo,2023,2023,Nott'm Forest,outside,0.0,bought_fee,12.5,loan_again,BlueCo
+743600,Andrey Santos,Chelsea,BlueCo,2023,2024,R. Strasbourg,sister,0.0,bought_fee,12.5,stay,BlueCo
+743994,Ryonosuke Kabayama,Yokohama F. Marinos,City Football Group,2021,2021,Monte. Yamagata,outside,0.0,free,0.0,stay,CFG
+743994,Ryonosuke Kabayama,Yokohama F. Marinos,City Football Group,2022,2022,Monte. Yamagata,outside,0.0,free,0.0,sold,CFG
+743995,Shunsuke Hirai,Yokohama F. Marinos,City Football Group,2021,2022,ReinMeer Aomori,outside,0.0,free,0.0,loan_again,CFG
+743995,Shunsuke Hirai,Yokohama F. Marinos,City Football Group,2022,2023,Reilac Shiga,outside,0.0,free,0.0,released,CFG
+743996,Tomoki Tagawa,Yokohama F. Marinos,City Football Group,2022,2025,Kataller Toyama,outside,0.0,free,0.0,loan_again,CFG
+746833,Caleb Wiley,Chelsea,BlueCo,2024,2024,R. Strasbourg,sister,0.0,bought_fee,10.1,loan_again,BlueCo
+746833,Caleb Wiley,Chelsea,BlueCo,2024,2025,Watford,outside,0.0,bought_fee,10.1,stay,BlueCo
+748958,Patrick Koffi,Paris FC,Red Bull GmbH,2021,2021,US Créteil-L,outside,0.0,unknown,,stay,RedBull
+750886,Alexis Tibidi,Troyes,City Football Group,2023,2023,N.E.C.,outside,0.0,bought_fee,2.6,loan_again,CFG
+755457,Tiago Palacios,Montevideo City Torque,City Football Group,2020,2021,Platense,outside,0.0,bought_fee,0.612,stay,CFG
+786986,Takumi Tsukui,Yokohama F. Marinos,City Football Group,2020,2022,ReinMeer Aomori,outside,0.0,academy,0.0,loan_again,CFG
+786986,Takumi Tsukui,Yokohama F. Marinos,City Football Group,2022,2023,a. cl. Numazu,outside,0.0,academy,0.0,sold,CFG
+787232,David Datro Fofana,Chelsea,BlueCo,2023,2023,Union Berlin,outside,0.0,bought_fee,12.0,loan_again,BlueCo
+787232,David Datro Fofana,Chelsea,BlueCo,2023,2023,Burnley,outside,0.0,bought_fee,12.0,loan_again,BlueCo
+787232,David Datro Fofana,Chelsea,BlueCo,2024,2024,Göztepe,outside,0.0,bought_fee,12.0,stay,BlueCo
+787232,David Datro Fofana,Chelsea,BlueCo,2025,2025,Karagümrük,outside,0.0,bought_fee,12.0,loan_again,BlueCo
+789061,Mateo Aramburu,Montevideo City Torque,City Football Group,2024,2025,Huracán,outside,0.0,free,,sold,CFG
+789856,Caio Roque,Bahia,City Football Group,2023,2024,Londrina-PR,outside,0.0,free,0.0,loan_again,CFG
+789856,Caio Roque,Bahia,City Football Group,2024,2025,Volta Redonda,outside,0.0,free,0.0,released,CFG
+802046,Arnau Ortiz,Girona,City Football Group,2023,2023,Eldense,outside,0.0,academy,0.0,loan_again,CFG
+808348,Mamadou Sangaré,Red Bull Salzburg,Red Bull GmbH,2022,2022,Zulte Waregem,outside,0.0,bought_undisclosed,,loan_again,RedBull
+811949,Jhonathan,Red Bull Bragantino II,Red Bull GmbH,2021,2022,Fortaleza B,outside,0.0,bought_undisclosed,,sold,RedBull
+811949,Jhonathan,Red Bull Bragantino II,Red Bull GmbH,2021,2021,Red Bull,outside,0.0,bought_undisclosed,,loan_again,RedBull
+814268,Cauê,Lommel,City Football Group,2024,2024,Gil Vicente,outside,0.0,bought_undisclosed,,loan_again,CFG
+815671,Braian,Red Bull Bragantino II,Red Bull GmbH,2020,2020,Paulista-SP,outside,0.0,unknown,,sold,RedBull
+820800,João Victor,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Azuriz,outside,0.0,unknown,,stay,RedBull
+821192,Keita Ueda,Yokohama F. Marinos,City Football Group,2020,2023,Tochigi SC,outside,0.0,academy,0.0,stay,CFG
+821192,Keita Ueda,Yokohama F. Marinos,City Football Group,2024,2024,SC Sagamihara,outside,0.0,academy,0.0,sold,CFG
+821193,Riku Terakado,Yokohama F. Marinos,City Football Group,2020,2023,Reno. Yamaguchi,outside,0.0,academy,0.0,stay,CFG
+836776,Yusuke Nishida,Yokohama F. Marinos,City Football Group,2022,2024,Nagano Parceiro,outside,0.0,academy,0.0,released,CFG
+839034,Everton,Red Bull Bragantino II,Red Bull GmbH,2024,2024,Vila Nova FC,outside,0.0,unknown,,released,RedBull
+842036,Takuto Minami,Yokohama F. Marinos,City Football Group,2021,2023,Iwate Grulla M.,outside,0.0,free,0.0,released,CFG
+843499,Caetano,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Red Bull,outside,0.0,bought_undisclosed,,stay,RedBull
+843499,Caetano,Red Bull Bragantino II,Red Bull GmbH,2024,2025,Boavista,outside,0.0,bought_undisclosed,,loan_again,RedBull
+843499,Caetano,Red Bull Bragantino II,Red Bull GmbH,2024,2024,São Bernardo,outside,0.0,bought_undisclosed,,loan_again,RedBull
+843499,Caetano,Red Bull Bragantino II,Red Bull GmbH,2025,2025,Blumenau-SC,outside,0.0,bought_undisclosed,,loan_again,RedBull
+845872,Milos Lukovic,Strasbourg,BlueCo,2025,2025,UD Las Palmas,outside,0.0,bought_fee,4.7,loan_again,BlueCo
+847278,Karim Konaté,Red Bull Salzburg,Red Bull GmbH,2022,2022,FC Liefering,farm,0.0,bought_fee,3.5,stay,RedBull
+852775,Talla Ndao,Yokohama F. Marinos,City Football Group,2020,2021,Machida Zelvia,outside,0.0,free,0.0,stay,CFG
+852775,Talla Ndao,Yokohama F. Marinos,City Football Group,2022,2022,Maru. Okazaki,outside,0.0,free,0.0,released,CFG
+857352,Sebastián Guerrero,Montevideo City Torque,City Football Group,2023,2024,Defensor SC,outside,0.0,academy,0.0,released,CFG
+858324,Djordje Gordic,Lommel,City Football Group,2024,2024,NK Radomlje,outside,0.0,bought_fee,1.9,loan_again,CFG
+858324,Djordje Gordic,Lommel,City Football Group,2024,2024,FK TSC,outside,0.0,bought_fee,1.9,loan_again,CFG
+859396,Metinho,Troyes,City Football Group,2023,2024,Sparta R.,outside,0.0,bought_fee,5.0,loan_again,CFG
+864983,Gabriel Chocobar,Montevideo City Torque,City Football Group,2021,2021,Liverpool FC,outside,0.0,free,0.0,stay,CFG
+864983,Gabriel Chocobar,Montevideo City Torque,City Football Group,2023,2024,Club Oriental,outside,0.0,free,0.0,released,CFG
+868898,Wagner,Red Bull Bragantino II,Red Bull GmbH,2020,2020,Caldense,outside,0.0,bought_undisclosed,,stay,RedBull
+868970,Shunya Suzuki,RB Omiya Ardija,Red Bull GmbH,2024,2025,Kochi Utd.,outside,0.0,free,0.0,loan_again,RedBull
+881066,Cesinha,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Retrô,outside,0.0,bought_undisclosed,,stay,RedBull
+884244,AJ Marcucci,New York Red Bulls,Red Bull GmbH,2024,2024,IF Gnistan,outside,0.0,academy,0.0,stay,RedBull
+886963,Ziyouyi Zhang,Shenzhen Peng City,City Football Group,2021,2022,DG Guanlian,outside,0.0,unknown,,loan_again,CFG
+886963,Ziyouyi Zhang,Shenzhen Peng City,City Football Group,2022,2022,IM Caoshangfei,outside,0.0,unknown,,released,CFG
+900196,Iago Teles,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Botafogo-PB,outside,0.0,unknown,,released,RedBull
+901873,Maicol Borba,Montevideo City Torque,City Football Group,2021,2022,Central Español,outside,0.0,bought_undisclosed,,loan_again,CFG
+901873,Maicol Borba,Montevideo City Torque,City Football Group,2022,2023,IA Potencia,outside,0.0,bought_undisclosed,,loan_again,CFG
+901873,Maicol Borba,Montevideo City Torque,City Football Group,2023,2024,Cerrito,outside,0.0,bought_undisclosed,,released,CFG
+902135,Cristiano,Red Bull Bragantino II,Red Bull GmbH,2021,2021,Água Santa-SP,outside,0.0,academy,0.0,stay,RedBull
+902507,Werik Popó,Red Bull Bragantino,Red Bull GmbH,2023,2023,Suwon Bluewings,outside,0.0,bought_fee,0.2,loan_again,RedBull
+902507,Werik Popó,Red Bull Bragantino,Red Bull GmbH,2023,2024,Juventude,outside,0.0,bought_fee,0.2,loan_again,RedBull
+904534,Octavio Perdomo,Montevideo City Torque,City Football Group,2021,2022,Central Español,outside,0.0,unknown,,stay,CFG
+905691,Arthur Sales,Lommel,City Football Group,2022,2023,EC Bahia,outside,0.0,bought_fee,3.0,stay,CFG
+910905,Mamadou Sarr,Chelsea,BlueCo,2025,2025,R. Strasbourg,sister,0.0,bought_fee,14.0,stay,BlueCo
+911736,Sverre Nypan,Manchester City,City Football Group,2025,2025,Middlesbrough,outside,0.0,bought_fee,15.0,stay,CFG
+913463,Yuhi Murakami,Yokohama F. Marinos,City Football Group,2024,2024,Tokushima Vort.,outside,0.0,free,0.0,loan_again,CFG
+913463,Yuhi Murakami,Yokohama F. Marinos,City Football Group,2024,2025,Ehime FC,outside,0.0,free,0.0,released,CFG
+914539,Yoan Koré,Paris FC,Red Bull GmbH,2024,2024,Clermont Foot,outside,0.0,academy,0.0,stay,RedBull
+914539,Yoan Koré,Paris FC,Red Bull GmbH,2025,2025,Betis Deportivo,outside,0.0,academy,0.0,loan_again,RedBull
+915896,Oliver Lukic,Red Bull Salzburg,Red Bull GmbH,2024,2025,FC Liefering,farm,0.0,bought_undisclosed,,stay,RedBull
+921863,Douglas Mendes,Red Bull Salzburg,Red Bull GmbH,2023,2023,FC Liefering,farm,0.0,bought_fee,2.0,loan_again,RedBull
+923915,Antal Yaakobishvili,Girona,City Football Group,2025,2025,FC Andorra,outside,0.0,academy,0.0,loan_again,CFG
+930998,Yannick Eduardo,RB Leipzig,Red Bull GmbH,2024,2024,De Graafschap,outside,0.0,academy,0.0,loan_again,RedBull
+930998,Yannick Eduardo,RB Leipzig,Red Bull GmbH,2025,2025,FC Dordrecht,outside,0.1,academy,0.0,sold,RedBull
+931044,Seilenthang Lotjem,Mumbai City FC,City Football Group,2024,2024,Sreenidi,outside,0.0,free,0.0,stay,CFG
+931044,Seilenthang Lotjem,Mumbai City FC,City Football Group,2025,2025,Namdhari FC,outside,0.0,free,0.0,stay,CFG
+931841,Amar Fatah,Troyes,City Football Group,2025,2025,Dundee United,outside,0.0,bought_fee,4.7,stay,CFG
+933619,Matías Cabrera,Montevideo City Torque,City Football Group,2021,2022,Athletico U20,outside,0.0,academy,0.0,stay,CFG
+933619,Matías Cabrera,Montevideo City Torque,City Football Group,2023,2023,Tacuarembó,outside,0.0,academy,0.0,stay,CFG
+934519,Elione Fernandes Neto,Red Bull Salzburg,Red Bull GmbH,2023,2025,FC Liefering,farm,0.0,bought_fee,3.0,sold,RedBull
+936307,Raisei Abe,RB Omiya Ardija,Red Bull GmbH,2025,2025,Yoko. Musashino,outside,0.0,academy,0.0,loan_again,RedBull
+936327,Masato Nuki,RB Omiya Ardija,Red Bull GmbH,2024,2025,ReinMeer Aomori,outside,0.0,academy,0.0,released,RedBull
+936567,Francesco Di Bartolo,Palermo,City Football Group,2025,2025,Sondrio,outside,0.0,bought_undisclosed,,stay,CFG
+936641,Gyamar Nikum,Mumbai City FC,City Football Group,2023,2023,Inter Kashi,outside,0.0,bought_undisclosed,,stay,CFG
+938158,Marc Guiu,Chelsea,BlueCo,2025,2025,Sunderland,outside,0.0,bought_fee,6.0,stay,BlueCo
+941177,Robert Ramsak,RB Leipzig,Red Bull GmbH,2025,2025,E. Braunschweig,outside,0.0,academy,0.0,loan_again,RedBull
+947079,Luciano,Red Bull Bragantino II,Red Bull GmbH,2023,2023,Athletic,outside,0.0,bought_undisclosed,,sold,RedBull
+949113,Pape Demba Diop,Strasbourg,BlueCo,2025,2025,1.FC Nuremberg,outside,0.0,bought_fee,7.5,loan_again,BlueCo
+956765,Omer Abdukerim,Shenzhen Peng City,City Football Group,2023,2024,SJZ Gongfu,outside,0.0,free,0.0,released,CFG
+961350,Santiago Marcel,Montevideo City Torque,City Football Group,2022,2023,CA Fénix,outside,0.0,free,0.0,loan_again,CFG
+961350,Santiago Marcel,Montevideo City Torque,City Football Group,2023,2024,Colón FC,outside,0.0,free,0.0,released,CFG
+968136,Manafu Wakabayashi,RB Omiya Ardija,Red Bull GmbH,2024,2025,Iwate Grulla M.,outside,0.0,free,0.0,loan_again,RedBull
+968136,Manafu Wakabayashi,RB Omiya Ardija,Red Bull GmbH,2025,2025,Yoko. Musashino,outside,0.0,free,0.0,stay,RedBull
+971837,Agustín Pons,Montevideo City Torque,City Football Group,2021,2023,Albion FC,outside,0.0,academy,0.0,released,CFG
+972470,Santiago Milano,Montevideo City Torque,City Football Group,2022,2023,Bella Vista,outside,0.0,academy,0.0,stay,CFG
+973500,Henrique Halls,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Red Bull,outside,0.0,unknown,,stay,RedBull
+973500,Henrique Halls,Red Bull Bragantino II,Red Bull GmbH,2024,2025,Tubarão-SC,outside,0.0,unknown,,sold,RedBull
+973707,Miqueias,Bahia,City Football Group,2022,2023,Criciúma,outside,0.0,academy,0.0,loan_again,CFG
+973707,Miqueias,Bahia,City Football Group,2023,2024,Ituano,outside,0.0,academy,0.0,loan_again,CFG
+973707,Miqueias,Bahia,City Football Group,2024,2025,América-MG,outside,0.0,academy,0.0,released,CFG
+974593,Jonathan Jiménez,New York City FC,City Football Group,2021,2022,NYCFC II,outside,0.0,free,0.0,stay,CFG
+974594,Samuel Owusu,New York City FC,City Football Group,2021,2022,NYCFC II,outside,0.0,free,,stay,CFG
+980463,Marcos Victor,Bahia,City Football Group,2024,2025,Ceará SC,outside,0.0,bought_fee,0.7,loan_again,CFG
+980463,Marcos Victor,Bahia,City Football Group,2024,2024,Athletico-PR,outside,0.0,bought_fee,0.7,loan_again,CFG
+980463,Marcos Victor,Bahia,City Football Group,2025,2025,Santa Clara,outside,0.0,bought_fee,0.7,stay,CFG
+987776,Everton Moraes,Bahia,City Football Group,2023,2024,Londrina-PR,outside,0.0,academy,0.0,released,CFG
+994536,Claudio Echeverri,Manchester City,City Football Group,2023,2024,River Plate,outside,0.0,bought_fee,18.5,stay,CFG
+994536,Claudio Echeverri,Manchester City,City Football Group,2025,2025,Leverkusen,outside,0.0,bought_fee,18.5,loan_again,CFG
+1005640,Arthur Sousa,Red Bull Bragantino,Red Bull GmbH,2025,2025,Houston 2,outside,0.0,free,0.0,stay,RedBull
+1006916,Jonathan Norbye,RB Leipzig,Red Bull GmbH,2025,2025,Arm. Bielefeld,outside,0.1,academy,0.0,loan_again,RedBull
+1008583,Luis Gustavo,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Red Bull,outside,0.0,unknown,,stay,RedBull
+1010855,Aboubacar Ali,Strasbourg,BlueCo,2024,2024,Nîmes Olympique,outside,0.0,academy,0.0,loan_again,BlueCo
+1011200,Junior Mwanga,Strasbourg,BlueCo,2025,2025,FC Nantes,outside,0.0,bought_fee,10.0,stay,BlueCo
+1026584,Fumiya Takayanagi,RB Omiya Ardija,Red Bull GmbH,2024,2024,Gainare Tottori,outside,0.0,free,0.0,loan_again,RedBull
+1026584,Fumiya Takayanagi,RB Omiya Ardija,Red Bull GmbH,2024,2025,Gir. Kitakyushu,outside,0.0,free,0.0,loan_again,RedBull
+1035880,Takuto Kimura,Yokohama F. Marinos,City Football Group,2023,2024,Ventforet Kofu,outside,0.0,free,0.0,stay,CFG
+1035880,Takuto Kimura,Yokohama F. Marinos,City Football Group,2023,2023,Ehime FC,outside,0.0,free,0.0,loan_again,CFG
+1054449,Julián Pou,Montevideo City Torque,City Football Group,2024,2025,Colón FC,outside,0.0,academy,0.0,released,CFG
+1072796,Dija,Red Bull Bragantino II,Red Bull GmbH,2024,2025,Ituano,outside,0.0,academy,0.0,loan_again,RedBull
+1072796,Dija,Red Bull Bragantino II,Red Bull GmbH,2025,2025,Santa Catarina,outside,0.0,academy,0.0,loan_again,RedBull
+1072796,Dija,Red Bull Bragantino II,Red Bull GmbH,2025,2025,Caxias-RS,outside,0.0,academy,0.0,loan_again,RedBull
+1075590,Rayane Messi,Strasbourg,BlueCo,2025,2025,Pau FC,outside,0.0,academy,0.0,loan_again,BlueCo
+1081212,Brown,Red Bull Bragantino II,Red Bull GmbH,2022,2022,Caldense,outside,0.0,unknown,,stay,RedBull
+1082603,André Cardoso,Red Bull Bragantino,Red Bull GmbH,2024,2025,Tombense,outside,0.0,academy,0.0,loan_again,RedBull
+1082637,Jota,Bahia,City Football Group,2025,2025,Criciúma,outside,0.0,academy,0.0,sold,CFG
+1082832,Ryan Carlos,Bahia,City Football Group,2024,2024,CRB,outside,0.0,academy,0.0,loan_again,CFG
+1084074,Talisson,Red Bull Bragantino,Red Bull GmbH,2024,2024,Ceará SC,outside,0.0,bought_undisclosed,,loan_again,RedBull
+1084074,Talisson,Red Bull Bragantino,Red Bull GmbH,2025,2025,Avaí FC,outside,0.0,bought_undisclosed,,sold,RedBull
+1089004,Soumaïla Diabaté,Red Bull Salzburg,Red Bull GmbH,2022,2024,FC Liefering,farm,0.0,bought_undisclosed,,loan_again,RedBull
+1099652,Patrick Ouotro,Strasbourg,BlueCo,2024,2024,FC Martigues,outside,0.0,academy,0.0,loan_again,BlueCo
+1105972,Francesco Cutrona,Palermo,City Football Group,2025,2025,V. Francavilla,outside,0.0,academy,0.0,sold,CFG
+1118587,Franco Rossi,Montevideo City Torque,City Football Group,2022,2024,Tacuarembó,outside,0.0,academy,0.0,released,CFG
+1129650,Yifan Ge,Shenzhen Peng City,City Football Group,2024,2025,DN United,outside,0.008,academy,0.0,loan_again,CFG
+1136892,Tobías Correa,Montevideo City Torque,City Football Group,2024,2025,Rampla Jrs,outside,0.0,academy,0.0,released,CFG
+1145504,Aarón Anselmino,Chelsea,BlueCo,2024,2024,Boca Juniors,outside,0.0,bought_fee,16.5,stay,BlueCo
+1145504,Aarón Anselmino,Chelsea,BlueCo,2025,2025,Dortmund,outside,0.0,bought_fee,16.5,loan_again,BlueCo
+1153389,Manfredi Nespola,Palermo,City Football Group,2025,2025,Arzignano,outside,0.0,academy,0.0,loan_again,CFG
+1192402,Théo Mununga,Lommel,City Football Group,2025,2025,FC Eindhoven,outside,0.0,free,0.0,stay,CFG

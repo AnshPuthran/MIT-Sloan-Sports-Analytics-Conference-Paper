@@ -1,0 +1,63 @@
+loans: 6763  sister: 80  outcomes: {'stay': 3001, 'sold': 614, 'released': 687, 'loan_again': 2461}
+
+== Held-out performance (mean over 40 player-grouped splits) ==
+                                         logloss     auc     acc
+model                  variant                                  
+gradient boosting      with sister flag   1.1110  0.6576  0.4876
+                       without            1.1113  0.6570  0.4870
+multinomial logit (L2) with sister flag   1.1227  0.6484  0.4806
+                       without            1.1224  0.6483  0.4801
+prior (no features)    -                  1.1787  0.5000  0.4422
+random forest          with sister flag   1.1193  0.6528  0.4811
+                       without            1.1219  0.6513  0.4799
+
+== Gain from adding the sister flag (log loss; positive = better with flag) ==
+                 model  logloss_gain  gain_ci_low  gain_ci_high  share_splits_flag_helps  auc_gain
+multinomial logit (L2)       -0.0003      -0.0006        0.0000                    0.500    0.0002
+         random forest        0.0026       0.0022        0.0031                    0.975    0.0015
+     gradient boosting        0.0003      -0.0000        0.0007                    0.650    0.0006
+
+Gradient boosting permutation importance (held-out log-loss increase):
+duration                                    0.0447
+loan_start                                  0.0182
+log_acq_fee                                 0.0083
+acq_route_other                             0.0057
+acq_route_academy                           0.0050
+group_CFG                                   0.0042
+log_loan_fee                                0.0038
+acq_route_free                              0.0035
+group_Kroenke Sports & Entertainment        0.0035
+group_Pozzo Family                          0.0031
+group_Eagle Football Holdings               0.0024
+group_A-Cap                                 0.0024
+fee_unknown                                 0.0023
+group_Hobra                                 0.0020
+group_Tony Bloom                            0.0017
+group_INEOS                                 0.0014
+group_BlueCo                                0.0014
+acq_route_bought_undisclosed                0.0013
+group_Public Investment Fund                0.0009
+group_The Friedkin Group                    0.0008
+group_Evangelos Marinakis Football Group    0.0007
+group_RedBull                               0.0006
+group_RedBird Capital Partners              0.0006
+group_Mansour Group                         0.0006
+group_DSM Football World                    0.0004
+group_United World Group                    0.0004
+sister                                      0.0004
+group_Blitzer Global Football Holdings      0.0002
+group_QSI                                   0.0002
+group_Gérard López                          0.0002
+group_Amber Capital                         0.0001
+group_Joe Mansueto                          0.0001
+group_Black Knight Football Group           0.0001
+group_Grupo Pachuca                         0.0001
+group_NewCity Capital                       0.0001
+group_ALK Capital                           0.0000
+acq_route_bought_fee                        0.0000
+group_Core Sports Capital                   0.0000
+group_King Power                           -0.0000
+group_Atlético Madrid                      -0.0001
+group_V Sports                             -0.0002
+
+Sister loans available to learn from: 80  (1.2% of the sample)

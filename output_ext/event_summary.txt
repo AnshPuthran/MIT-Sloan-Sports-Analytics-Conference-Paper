@@ -1,0 +1,31 @@
+== Event study sample ==
+treated pairs (excl. academy/farm): 235   never-treated comparison pairs: 6433
+treated pairs with at least one pre-entry season in the panel: 223
+moves in treated pairs: pre 74  post 454
+pairs with at least one move (identify the pair-FE model): treated 95, comparison 1265
+
+== Event-time coefficients (IRR vs season -1) ==
+event_time   IRR  ci_low  ci_high     p
+    m4plus 0.351   0.159    0.773 0.009
+        m3 0.613   0.175    2.147 0.444
+        m2 0.955   0.387    2.356 0.920
+        p0 5.702   2.937   11.070 0.000
+        p1 7.475   3.764   14.845 0.000
+        p2 6.168   2.757   13.797 0.000
+        p3 4.149   2.031    8.478 0.000
+    p4plus 4.098   1.900    8.839 0.000
+
+Post-entry IRR (single dummy): 12.23  95% CI [7.69, 19.44]  p = 0.000
+Placebo (random fake entry season per treated pair, 185 draws): median 2.94, 2.5-97.5% [2.17, 4.69]; placebo p = 0.000
+
+Raw moves in treated pairs by event time:
+        pair_seasons  moves  pairs  moves_per_pair_season
+ebin                                                     
+m4plus          3408   44.0    216                  0.013
+m3               216    7.0    216                  0.032
+m2               219   11.0    219                  0.050
+p0               235   70.0    235                  0.298
+p1               222  102.0    222                  0.459
+p2               195   72.0    195                  0.369
+p3               154   38.0    154                  0.247
+p4plus           495  172.0    111                  0.347

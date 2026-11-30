@@ -1,0 +1,6 @@
+raw rows: 12182
+dropped future-season rows (start > 2026): 7
+source Intra-MCO flag = Yes: 834; of which farm/academy side: 446; strict internal rows: 388
+fee missing (all rows): 19.9%
+club-side rows: 12175; unique moves: 11802 (dropped 373 mirrored arrivals)
+mirrored rows: arrivals 373, departures 373 (should be equal)

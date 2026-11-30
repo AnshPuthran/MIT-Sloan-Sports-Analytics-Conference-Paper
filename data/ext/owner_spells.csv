@@ -1,0 +1,120 @@
+club_id,club,owner,owner_short,nation,spell_start,spell_end
+281,Manchester City,City Football Group,CFG,England,2008,9999
+40058,New York City FC,City Football Group,CFG,United States,2013,9999
+25580,Melbourne City,City Football Group,CFG,Australia,2014,9999
+3828,Yokohama F. Marinos,City Football Group,CFG,Japan,2014,2026
+12321,Girona,City Football Group,CFG,Spain,2017,9999
+37535,Montevideo City Torque,City Football Group,CFG,Uruguay,2017,9999
+45274,Mumbai City FC,City Football Group,CFG,India,2019,2025
+51120,Shenzhen Peng City,City Football Group,CFG,China,2019,9999
+1095,Troyes,City Football Group,CFG,France,2020,9999
+5026,Lommel,City Football Group,CFG,Belgium,2020,9999
+458,Palermo,City Football Group,CFG,Italy,2022,9999
+10010,Bahia,City Football Group,CFG,Brazil,2023,9999
+409,Red Bull Salzburg,Red Bull GmbH,RedBull,Austria,2005,9999
+623,New York Red Bulls,Red Bull GmbH,RedBull,United States,2006,9999
+22713,Red Bull Bragantino II,Red Bull GmbH,RedBull,Brazil,2007,2024
+28962,Red Bull Ghana,Red Bull GmbH,RedBull,Ghana,2008,2014
+23826,RB Leipzig,Red Bull GmbH,RedBull,Germany,2009,9999
+37024,FC Liefering,Red Bull GmbH,RedBull,Austria,2012,9999
+8793,Red Bull Bragantino,Red Bull GmbH,RedBull,Brazil,2019,9999
+7452,RB Omiya Ardija,Red Bull GmbH,RedBull,Japan,2024,9999
+399,Leeds United,Red Bull GmbH,RedBull,England,2024,9999
+10004,Paris FC,Red Bull GmbH,RedBull,France,2024,9999
+583,Paris Saint-Germain,Qatar Sports Investments,QSI,France,2011,9999
+1075,SC Braga,Qatar Sports Investments,QSI,Portugal,2022,9999
+1245,KAS Eupen,Qatar Sports Investments,QSI,Belgium,2025,9999
+417,OGC Nice,NewCity Capital (Chien Lee),NewCity Capital,France,2016,2019
+349,Barnsley,NewCity Capital (Chien Lee),NewCity Capital,England,2017,2022
+938,FC Thun,NewCity Capital (Chien Lee),NewCity Capital,Switzerland,2019,9999
+1159,AS Nancy Lorraine,NewCity Capital (Chien Lee),NewCity Capital,France,2020,9999
+2861,KV Oostende,NewCity Capital (Chien Lee),NewCity Capital,Belgium,2020,2024
+3426,Esbjerg fB,NewCity Capital (Chien Lee),NewCity Capital,Denmark,2021,2024
+404,Den Bosch,NewCity Capital (Chien Lee),NewCity Capital,Netherlands,2021,2024
+2,Kaiserslautern,NewCity Capital (Chien Lee),NewCity Capital,Germany,2022,9999
+1750,GKS Tychy,NewCity Capital (Chien Lee),NewCity Capital,Poland,2023,9999
+873,Crystal Palace,Blitzer Global Football Holdings (David Blitzer),Blitzer Global Football Holdings,England,2015,9999
+11596,AD Alcorcón,Blitzer Global Football Holdings (David Blitzer),Blitzer Global Football Holdings,Spain,2019,9999
+1465,Estoril,Blitzer Global Football Holdings (David Blitzer),Blitzer Global Football Holdings,Portugal,2019,9999
+1073,SK Beveren,Blitzer Global Football Holdings (David Blitzer),Blitzer Global Football Holdings,Belgium,2020,9999
+1268,ADO Den Haag,Blitzer Global Football Holdings (David Blitzer),Blitzer Global Football Holdings,Netherlands,2021,9999
+206,Brøndby IF,Blitzer Global Football Holdings (David Blitzer),Blitzer Global Football Holdings,Denmark,2022,9999
+683,Olympiacos,Evangelos Marinakis Football Group (Evangelos Marinakis),Evangelos Marinakis Football Group,Greece,2010,9999
+703,Nottingham Forest,Evangelos Marinakis Football Group (Evangelos Marinakis),Evangelos Marinakis Football Group,England,2017,9999
+2425,Rio Ave,Evangelos Marinakis Football Group (Evangelos Marinakis),Evangelos Marinakis Football Group,Portugal,2023,9999
+527,Lausanne-Sport,INEOS,INEOS,Switzerland,2017,9999
+417,OGC Nice,INEOS,INEOS,France,2019,9999
+985,Manchester United,INEOS,INEOS,England,2024,9999
+989,Bournemouth,Black Knight Football Group,Black Knight Football Group,England,2022,9999
+1158,Lorient,Black Knight Football Group,Black Knight Football Group,France,2023,9999
+118373,Auckland FC,Black Knight Football Group,Black Knight Football Group,New Zealand,2024,9999
+979,Moreirense,Black Knight Football Group,Black Knight Football Group,Portugal,2025,9999
+1041,Lyon,Kynisca (Michele Kang),Kynisca,France,2026,9999
+631,Chelsea,BlueCo,BlueCo,England,2022,9999
+667,Strasbourg,BlueCo,BlueCo,France,2023,9999
+1247,Colorado Rapids,Kroenke Sports & Entertainment,Kroenke Sports & Entertainment,United States,2004,9999
+11,Arsenal,Kroenke Sports & Entertainment,Kroenke Sports & Entertainment,England,2007,9999
+1237,Brighton & Hove Albion,Tony Bloom,Tony Bloom,England,2009,9999
+3948,Royale Union Saint-Gilloise,Tony Bloom,Tony Bloom,Belgium,2018,9999
+43,Heart of Midlothian,Tony Bloom,Tony Bloom,Scotland,2025,9999
+7006,Melbourne Victory,Tony Bloom,Tony Bloom,Australia,2025,9999
+405,Aston Villa,V Sports,V Sports,England,2018,9999
+2420,Vitória Guimarães,V Sports,V Sports,Portugal,2023,9999
+12405,Real Unión,V Sports,V Sports,Spain,2024,9999
+30204,FC Annecy,V Sports,V Sports,France,2026,9999
+368,Sevilla,A-Cap (formerly 777 Partners),A-Cap,Spain,2018,9999
+252,Genoa,A-Cap (formerly 777 Partners),A-Cap,Italy,2021,2025
+1154,Red Star Paris,A-Cap (formerly 777 Partners),A-Cap,France,2022,9999
+3057,Standard Liège,A-Cap (formerly 777 Partners),A-Cap,Belgium,2022,2025
+978,Vasco da Gama,A-Cap (formerly 777 Partners),A-Cap,Brazil,2022,2025
+44,Hertha BSC,A-Cap (formerly 777 Partners),A-Cap,Germany,2023,9999
+873,Crystal Palace,Eagle Football Holdings (John Textor),Eagle Football Holdings,England,2021,2025
+1041,Lyon,Eagle Football Holdings (John Textor),Eagle Football Holdings,France,2022,2026
+537,Botafogo,Eagle Football Holdings (John Textor),Eagle Football Holdings,Brazil,2022,2026
+2973,RWD Molenbeek,Eagle Football Holdings (John Textor),Eagle Football Holdings,Belgium,2022,2026
+1132,Burnley,ALK Capital,ALK Capital,England,2020,9999
+714,Espanyol,ALK Capital,ALK Capital,Spain,2025,9999
+2350,Millonarios,Amber Capital,Amber Capital,Colombia,2015,9999
+826,Lens,Amber Capital,Amber Capital,France,2016,9999
+142,Real Zaragoza,Amber Capital,Amber Capital,Spain,2022,9999
+2778,Nordsjælland,Mansour Group,Mansour Group,Denmark,2021,9999
+114977,San Diego FC,Mansour Group,Mansour Group,United States,2023,9999
+941,Viktoria Pilsen,DSM Football World,DSM Football World,Czech Republic,2023,9999
+4467,TSV Hartberg,DSM Football World,DSM Football World,Austria,2024,9999
+649,Haladás Szombathely,DSM Football World,DSM Football World,Hungary,2025,9999
+3524,Clermont Foot,Core Sports Capital,Core Sports Capital,France,2019,9999
+541,Austria Lustenau,Core Sports Capital,Core Sports Capital,Austria,2020,9999
+2155,FC Biel,Core Sports Capital,Core Sports Capital,Switzerland,2023,9999
+432,Chicago Fire,Joe Mansueto,Joe Mansueto,United States,2019,9999
+2790,Lugano,Joe Mansueto,Joe Mansueto,Switzerland,2021,9999
+45278,ATK,Atlético Madrid,Atlético Madrid,India,2014,2017
+40188,Atlético San Luis,Atlético Madrid,Atlético Madrid,Mexico,2017,9999
+79097,Atlético Ottawa,Atlético Madrid,Atlético Madrid,Canada,2020,9999
+533,TSG Hoffenheim,Hobra (Dietmar Hopp),Hobra,Germany,1990,9999
+7788,Académico de Viseu,Hobra (Dietmar Hopp),Hobra,Portugal,2021,9999
+1082,Lille OSC,Gérard López,Gérard López,France,2017,2020
+2503,Boavista,Gérard López,Gérard López,Portugal,2020,2026
+29228,Royal Excel Mouscron,Gérard López,Gérard López,Belgium,2020,2022
+40,Bordeaux,Gérard López,Gérard López,France,2021,2026
+12,AS Roma,The Friedkin Group,The Friedkin Group,Italy,2020,9999
+895,AS Cannes,The Friedkin Group,The Friedkin Group,France,2023,9999
+29,Everton,The Friedkin Group,The Friedkin Group,England,2024,9999
+415,Toulouse,RedBird Capital Partners,RedBird Capital Partners,France,2020,9999
+31,Liverpool,RedBird Capital Partners,RedBird Capital Partners,England,2021,9999
+5,AC Milan,RedBird Capital Partners,RedBird Capital Partners,Italy,2022,9999
+4035,Pachuca,Grupo Pachuca,Grupo Pachuca,Mexico,1995,9999
+4941,León,Grupo Pachuca,Grupo Pachuca,Mexico,2010,9999
+7020,Everton de Viña del Mar,Grupo Pachuca,Grupo Pachuca,Chile,2016,9999
+2497,Real Oviedo,Grupo Pachuca,Grupo Pachuca,Spain,2022,9999
+410,Udinese,Pozzo Family,Pozzo Family,Italy,1986,9999
+1010,Watford,Pozzo Family,Pozzo Family,England,2012,9999
+762,Newcastle United,Public Investment Fund (PIF),Public Investment Fund,England,2021,9999
+1114,Al-Hilal,Public Investment Fund (PIF),Public Investment Fund,Saudi Arabia,2023,9999
+18544,Al-Nassr,Public Investment Fund (PIF),Public Investment Fund,Saudi Arabia,2023,9999
+22722,Al-Ahli,Public Investment Fund (PIF),Public Investment Fund,Saudi Arabia,2023,9999
+13505,Al-Ittihad,Public Investment Fund (PIF),Public Investment Fund,Saudi Arabia,2023,9999
+1003,Leicester City,King Power,King Power,England,2010,9999
+2727,OH Leuven,King Power,King Power,Belgium,2017,9999
+350,Sheffield United,United World Group,United World Group,England,2013,9999
+41274,Beerschot,United World Group,United World Group,Belgium,2018,9999
+1175,Châteauroux,United World Group,United World Group,France,2021,9999

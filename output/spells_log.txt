@@ -1,0 +1,9 @@
+spells: 3837; sold: 2605; markup-eligible (both fees > 0): 355
+markup-eligible by sale type:
+mco                  sale_internal
+BlueCo               False             39
+                     True               4
+City Football Group  False            155
+                     True               6
+Red Bull GmbH        False            143
+                     True               8

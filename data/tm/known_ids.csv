@@ -1,0 +1,2369 @@
+name,id
+Manchester City,281.0
+New York City FC,40058.0
+Melbourne City,25580.0
+Yokohama F. Marinos,3828.0
+Girona,12321.0
+Montevideo City Torque,37535.0
+Mumbai City FC,45274.0
+Shenzhen Peng City,51120.0
+Troyes,1095.0
+Lommel,5026.0
+Palermo,458.0
+Bahia,10010.0
+Red Bull Salzburg,409.0
+New York Red Bulls,623.0
+Red Bull Bragantino II,22713.0
+Red Bull Ghana,28962.0
+RB Leipzig,23826.0
+FC Liefering,37024.0
+Red Bull Bragantino,8793.0
+RB Omiya Ardija,7452.0
+Leeds United,399.0
+Paris FC,10004.0
+Chelsea,631.0
+Strasbourg,667.0
+West Ham,379.0
+Everton,29.0
+Leeds,399.0
+Newcastle,762.0
+Rangers,124.0
+Stockport,1098.0
+Milan,5.0
+Saarbrücken,1.0
+Blackburn,164.0
+Wrexham,1112.0
+Birmingham,337.0
+West Brom,984.0
+Crystal Palace,873.0
+Notts County,1045.0
+Bristol Rovers,2455.0
+Norwich,1123.0
+Watford,1010.0
+Blackpool,1181.0
+Bournemouth,989.0
+Man City U18,6930.0
+Sheff Utd,350.0
+Northampton,1302.0
+Macclesfield,2436.0
+Tranmere,1074.0
+Bolton,355.0
+Swindon Town,352.0
+Bristol City,698.0
+Marseille,244.0
+St. Johnstone,2578.0
+Dinamo Tbilisi,663.0
+Dunfermline A.,1270.0
+Burnley,1132.0
+Wolves,543.0
+Miami Fusion,1145.0
+PSG,583.0
+Preston,466.0
+DL Shide,3178.0
+Celtic,371.0
+Saint-Étienne,618.0
+R Charleroi SC,172.0
+Farum BK,896.0
+Copenhagen,190.0
+Akademisk BK,362.0
+FC Nantes,995.0
+Leicester,1003.0
+South Melbourne,6981.0
+Grimsby Town,1034.0
+Port Vale,1211.0
+Cardiff,603.0
+Royal Antwerp,1096.0
+VfL Bochum,80.0
+Barnsley,349.0
+Independiente,1234.0
+G. Bordeaux,40.0
+Lyon,1041.0
+Aston Villa,405.0
+Le Havre AC,738.0
+FC Volendam,724.0
+Man City Res.,9265.0
+Mansfield Town,3820.0
+Nott'm Forest,703.0
+Oldham Athletic,1078.0
+FC Sochaux,750.0
+Al-Qadsiyah,4630.0
+Bury,2413.0
+Wigan,1071.0
+Derby,22.0
+Sunderland,289.0
+Feyenoord,234.0
+Lens,826.0
+Rosenborg BK,195.0
+Real Madrid,418.0
+Bayern Munich,27.0
+Arsenal,11.0
+Rochdale,1088.0
+Hartlepool,2577.0
+Santos Laguna,1403.0
+Dortmund,16.0
+Portsmouth,1020.0
+1.FC K'lautern,2.0
+Reading,1032.0
+Walsall,899.0
+Longford Town,4287.0
+Middlesbrough,641.0
+Coventry,990.0
+Al-Rayyan,3229.0
+Atlético,13.0
+Fulham,931.0
+Willem II,403.0
+PSV,383.0
+Lincoln City,1198.0
+Fenerbahçe,36.0
+Málaga CF,1084.0
+Carlisle United,1220.0
+BV Veendam,1284.0
+Hannover 96,42.0
+Leek Town FC,3879.0
+Vålerenga,76.0
+Radcliffe,9643.0
+Heerenveen,306.0
+Southampton,180.0
+MYPA,2688.0
+Espanyol,714.0
+Al-Sadd,656.0
+Sheff Wed,1035.0
+Liverpool,31.0
+Hertha BSC,44.0
+Standard Liège,3057.0
+Rennes,273.0
+Valencia,1049.0
+Shrewsbury,3054.0
+AC Ajaccio,1147.0
+Ajax,610.0
+Lazio,398.0
+Colchester Utd.,1060.0
+Hull City,3008.0
+Charlton,358.0
+Sandefjord,6399.0
+Zulte Waregem,3508.0
+Newry City,6068.0
+New York,623.0
+Without Club,515.0
+GNK Dinamo,419.0
+Reggina,1386.0
+Shakhtar D.,660.0
+Fiorentina,430.0
+Basel,26.0
+FC Sion,321.0
+Real Sociedad,681.0
+Cruzeiro,609.0
+Brighton,1237.0
+Scunthorpe Utd.,2964.0
+Doncaster,2454.0
+Parma,130.0
+Millwall,1028.0
+CSKA Moscow,2410.0
+Hamburg,41.0
+1.FC Nuremberg,4.0
+Morecambe FC,3697.0
+MK Dons,991.0
+Burton Albion,2963.0
+Tottenham,148.0
+Torino,416.0
+Plymouth,2262.0
+Inter,46.0
+Barcelona,131.0
+Sporting,336.0
+Chesterfield,1219.0
+Galatasaray,141.0
+Yeovil Town,972.0
+Ankaragücü,868.0
+Brommapojkarna,1092.0
+Santos,221.0
+Wolfsburg,82.0
+SC Accra,682.0
+AC Milan,5.0
+UCD,6069.0
+Strømsgodset,2817.0
+Levante,3368.0
+Partizan,669.0
+Poli. Timisoara,7074.0
+Roma,12.0
+Man Utd,985.0
+Ipswich,677.0
+Aberdeen FC,370.0
+Frankfurt,24.0
+N.E.C.,467.0
+QPR,1039.0
+Real Betis,150.0
+Internacional,6600.0
+Brentford,1148.0
+Panetolikos,6418.0
+Huddersfield,1110.0
+Benfica,294.0
+Swansea,2288.0
+Hibernian FC,903.0
+FC Twente,317.0
+Rayo Vallecano,367.0
+Pescara,2921.0
+Brescia,19.0
+FC Lorient,1158.0
+Sevilla FC,368.0
+Stoke City,512.0
+TPS,2275.0
+Anzhi,2700.0
+Aarhus GF,678.0
+Juventus,506.0
+Olympiacos,683.0
+Porto,720.0
+Racing Club,1444.0
+New York City,40058.0
+Right to Dream,40902.0
+St. Mirren,465.0
+Zenit S-Pb,964.0
+FC Schalke 04,33.0
+Córdoba CF,993.0
+Lille,1082.0
+Bursaspor,20.0
+Ponferradina,4032.0
+Central Coast,6954.0
+Brisbane Roar,7831.0
+Genk,1184.0
+Monaco,162.0
+UD Almería,3302.0
+Celta,940.0
+AEK Athens,2441.0
+NAC Breda,132.0
+Palmeiras,1023.0
+Atl. Nacional,8172.0
+CD Maldonado,18075.0
+Ufa,28095.0
+Atl. Venezuela,30504.0
+Gimnàstic,5648.0
+Man City U23,9265.0
+SD Eibar,1533.0
+Hellas Verona,276.0
+Dep. La Coruña,897.0
+Alavés,1108.0
+Athletic Club,621.0
+Vasco da Gama,978.0
+Austria Vienna,14.0
+Red Star,159.0
+Villarreal,1050.0
+Antalyaspor,589.0
+Basaksehir,6890.0
+Al-Wasl,16214.0
+Flamengo,614.0
+Hajduk Split,447.0
+PEC Zwolle,1269.0
+Kawasaki Front.,9598.0
+Stuttgart,79.0
+FC Groningen,202.0
+Sydney FC,8054.0
+Toulouse,415.0
+SD Huesca,5358.0
+Columbus Crew,813.0
+Cukaricki,6621.0
+Gamba Osaka,596.0
+Heart of Midl.,43.0
+Sporting Gijón,2448.0
+Leipzig,23826.0
+Anderlecht,58.0
+KV Oostende,2861.0
+Waasland-Beveren,28643.0
+Real Valladolid,366.0
+Mouscron,29228.0
+Portimonense,7378.0
+Granada CF,16795.0
+F. Düsseldorf,38.0
+CA Talleres,3938.0
+Grêmio U20,12690.0
+Coritiba FC,776.0
+KV Mechelen,354.0
+Getafe,3709.0
+Utrecht,200.0
+Lommel SK,5026.0
+FC Dinamo,312.0
+Rio Ave,2425.0
+KV Kortrijk,601.0
+River Plate,209.0
+Adana Demirspor,3840.0
+Braga,1075.0
+Estoril,1465.0
+Vélez Sarsfield,1029.0
+Arm. Bielefeld,10.0
+Man City U21,9265.0
+Vizela,6912.0
+São Paulo,585.0
+Mönchengladbach,18.0
+EC Bahia,10010.0
+Athletico-PR,679.0
+Macarthur,71085.0
+Stade Reims,1421.0
+Luton,1031.0
+Al-Ahli,18487.0
+Al-Nassr,18544.0
+Colorado,1247.0
+UD Las Palmas,472.0
+Al-Hilal,1114.0
+Werder Bremen,86.0
+Como,1047.0
+Leverkusen,15.0
+Napoli,6195.0
+Radomiak,7154.0
+Nice,417.0
+Al-Qadsiah,26069.0
+Augsburg,167.0
+Montreal,4078.0
+UP Langreo,16646.0
+RailHawks,11228.0
+SJ Earthquakes,218.0
+Salt Lake,6643.0
+New England,626.0
+Chivas USA,6642.0
+Vancouver,6321.0
+Friars,36507.0
+Oregon State,9754.0
+St. Mary's Col.,10406.0
+USD Toreros,4525.0
+Man City,281.0
+Silverbacks,4274.0
+Union Berlin,89.0
+Kansas City,4284.0
+Dallas,8816.0
+Indep. Medellín,10093.0
+Stabæk,1274.0
+San Antonio,32567.0
+Wilmington,16902.0
+Gjøvik-Lyn,10940.0
+Cachorros UANL,12739.0
+LD Alajuelense,6478.0
+River Plate II,14837.0
+Philadelphia,25467.0
+Corinthians,199.0
+W Connection,5582.0
+Boca Juniors,189.0
+Chicago,432.0
+Rayo OKC,51786.0
+Portland,4291.0
+Toronto,11141.0
+Cincinnati,51772.0
+TB Rowdies,23565.0
+Sport Recife,8718.0
+CD Numancia,2296.0
+UNH Wildcats,51977.0
+Cardinals,9821.0
+UConn Huskies,9773.0
+X. Musketeers,46113.0
+Akron Zips,5231.0
+León,4941.0
+Chorrillo FC,18952.0
+Atlanta,51663.0
+Miami FC,42814.0
+Paços Ferreira,2995.0
+Estudiantes SL,13650.0
+Barcelona SC,3523.0
+Orlando,45604.0
+D.C. United,2440.0
+IFK Göteborg,801.0
+Bethlehem Steel,51762.0
+Malmö,496.0
+G. Ajaccio,3558.0
+San Antonio FC,52910.0
+Virginia Cavs,9842.0
+Wright State U,39589.0
+Libertad,9875.0
+NYCFC Academy,56704.0
+Pittsburgh,4290.0
+Anorthosis,3899.0
+Sacramento FC,40835.0
+Landskrona,2294.0
+Orange County,31068.0
+Univ. Craiova,40812.0
+HNK Rijeka,144.0
+CA Torque,37535.0
+Long Island RR,9749.0
+Golden Eagles,60062.0
+KSC Lokeren,498.0
+Benfica B,10330.0
+Louisville City,46316.0
+Phoenix Rising,33414.0
+Seattle,9636.0
+Houston,9168.0
+Vissel Kobe,3958.0
+UE Olot,38456.0
+Levski Sofia,156.0
+Forge FC,68029.0
+Memphis 901,69166.0
+Liverpool FC,10663.0
+Minnesota,56089.0
+Norrköping,2844.0
+UIC Flames,22835.0
+Notre Dame,9778.0
+Buckeyes,9753.0
+Hartford,67984.0
+Atl. Pantoja,34756.0
+Greenville,69055.0
+Tacoma Defiance,46720.0
+Miami,69261.0
+Nashville,63966.0
+Vejle BK,443.0
+PSV U21,9715.0
+Yale Bulldogs,9787.0
+Milwaukee P.,56529.0
+Maryland,516.0
+New Mexico Utd.,70056.0
+Indy Eleven,39148.0
+Austin,72309.0
+Bold FC,68495.0
+Oakland Roots,69044.0
+Yokohama F. M.,3828.0
+North Carolina,9777.0
+Wake Forest,9783.0
+PrincetonTigers,39821.0
+Dayton Flyers,9718.0
+PAOK,1091.0
+LAFC,51828.0
+RGV FC Toros,51694.0
+Tormenta FC,58894.0
+Charlotte,78435.0
+NYCFC II,95334.0
+NK Domzale,6248.0
+1.FC Köln II,438.0
+Scarlet Knights,9841.0
+FP Ravens,34017.0
+Mvd City Torque,37535.0
+RCD Mallorca,237.0
+Columbus,813.0
+FCI Levadia,5771.0
+Whitecaps 2,46721.0
+MLS Pool,25643.0
+FC Den Bosch,404.0
+Al-Raed,22381.0
+NK Istra,999.0
+Molde FK,687.0
+Spartak,15276.0
+Lipscomb Univ.,38375.0
+UMBC Retrievers,29250.0
+Hapoel Tel Aviv,1017.0
+LA Galaxy,1061.0
+Rhode Island FC,103722.0
+Cincinnati 2,95332.0
+SZ Peng City,51120.0
+VT Catamounts,5737.0
+UCLA Bruins,3227.0
+N. Wildcats,46114.0
+Botafogo,537.0
+San Diego,114977.0
+St. Pauli,35.0
+OH Leuven,2727.0
+Aalborg BK,1053.0
+Elche CF,1531.0
+Ferencváros,279.0
+Blue Devils,9824.0
+GSU Eagles,39723.0
+Rosario Central,1418.0
+E. Braunschweig,23.0
+Raków,9644.0
+Huntsville City,103649.0
+Yelimay,31007.0
+Rio Branco-SP,22878.0
+Altona Magic,8156.0
+FFA C. of Excel,3743.0
+Al-Jazira,2524.0
+Knights,651.0
+Adelaide United,875.0
+Hume City FC,15511.0
+Sydney United,6045.0
+Oakleigh Cannon,11427.0
+Newcastle,5551.0
+Richmond SC,11019.0
+Perth Glory,970.0
+Melb. Victory,7006.0
+Nova Iguaçu-RJ,16108.0
+Luqueño,7656.0
+Green Gully SC,11342.0
+M. City U21,34133.0
+Police Utd.,21285.0
+FA Pahang,15824.0
+Jeju United,19684.0
+Heidelberg Utd.,3080.0
+Sriwijaya FC,28329.0
+Lechia Gdansk,4000.0
+Zeljeznicar,2573.0
+Gold Coast Utd.,15889.0
+Dand. Thunder,22555.0
+Nike Academy,46863.0
+Perth Glory U21,26209.0
+Unknown,75.0
+Daejeon Citizen,6499.0
+FC Emmen,1283.0
+SH Shenxin,17238.0
+Seongnam FC,3610.0
+Alashkert FC,37914.0
+Roda JC,192.0
+D. Porto Tolle,37463.0
+Western Sydney,36100.0
+Dempo SC,14088.0
+Bayswater City,37991.0
+Eastern,15974.0
+AZ Alkmaar,1090.0
+Torpedo Moskau,1186.0
+Nagoya Grampus,1066.0
+Muangthong Utd.,21283.0
+LionsXII,34978.0
+Miami United,46181.0
+Cork City,27774.0
+Danubio FC,1306.0
+West Sydney II,38638.0
+Jeonbuk Hyundai,6502.0
+Shonan Bellmare,8457.0
+Haladás,649.0
+Tractor Sazi,12935.0
+Shamrock Rovers,3258.0
+Avondale FC,32385.0
+Wellington,8445.0
+HZ Greentown,17276.0
+Esbjerg fB,3426.0
+Adelaide U21,27119.0
+CA Temperley,14542.0
+Manisaspor,1267.0
+Cape Town City,2303.0
+B. Spartans,50900.0
+Kerala Blasters,45277.0
+Incheon Utd.,2996.0
+Pakhtakor,3718.0
+St. George FA,53743.0
+Daegu FC,6504.0
+Darmstadt 98,105.0
+Tottenham U23,9254.0
+Club Brugge,2282.0
+Al-Batin,28597.0
+Cracovia,5689.0
+Wanderers,2403.0
+Tiburones Rojos,5138.0
+Western United,71084.0
+Kaizer Chiefs,568.0
+ATK,45278.0
+Panathinaikos,265.0
+Unión Santa Fe,7097.0
+Argentinos Jrs.,1030.0
+Sutton Utd,3052.0
+Xanthi,128.0
+RKC Waalwijk,235.0
+CSKA-Sofia,208.0
+Mumbai City,45274.0
+LA Galaxy II,33285.0
+Botev Plovdiv,2531.0
+Udinese,410.0
+Sydney FC II,19820.0
+AJ Auxerre,290.0
+CCM Academy,26206.0
+Dundee United,1519.0
+Angers SCO,1420.0
+KVC Westerlo,968.0
+Adelaide City,11335.0
+FC St. Gallen,257.0
+Lecce U19,5618.0
+FK Beograd,34288.0
+Enisey,3714.0
+Atromitos,3060.0
+M. Tel Aviv,119.0
+Buriram Utd.,25449.0
+O'Higgins,11470.0
+Uthai Thani,55265.0
+Auckland FC,118373.0
+Mohun Bagan SG,83266.0
+Sanf. Hiroshima,2697.0
+Celtic B,9043.0
+Avispa Fukuoka,9597.0
+Bröndby IF,206.0
+Adelaide Comets,39303.0
+Melb. Vic. U21,19718.0
+Fortaleza,10870.0
+Castellón,2502.0
+M. City U23,135665.0
+Vegalta Sendai,6395.0
+Kyung Hee Univ.,18915.0
+Waseda Univ.,23534.0
+Teikyo HS,24064.0
+Maruoka HS,71110.0
+Ritsumeikan Uni,25247.0
+Mito HollyHock,21975.0
+F. Marinos U18,24137.0
+C'dole Sapporo,16032.0
+FC Gifu,13600.0
+Tokyo Verdy,3734.0
+Tokushima Vort.,17832.0
+EC Vitória,2125.0
+Atlético-MG,330.0
+Paraná,309.0
+High School (J),82276.0
+Bukyeong HS,71022.0
+Cerezo Osaka,1022.0
+Chukyo Univ.,24205.0
+Grulla Morioka,16005.0
+Albirex Niigata,8344.0
+Sagan Tosu,22177.0
+Omiya Ardija,7452.0
+Boca Unidos,13549.0
+Zweig. Kanazawa,24321.0
+FC Osaka,29172.0
+Monte. Yamagata,16190.0
+Ventforet Kofu,10999.0
+Thespa Kusatsu,22178.0
+Shimizu S-Pulse,1062.0
+Aoyama Gakuin U,23984.0
+Tsukuba Univ.,10711.0
+Kashiwa Reysol,6632.0
+Aris Saloniki,605.0
+Matsumoto Yama.,25765.0
+Ehime FC,20682.0
+Tochigi SC,22179.0
+Albirex N. (S),23472.0
+Machida Zelvia,23568.0
+Gainare Tottori,20805.0
+Yokohama FC,943.0
+RKU,50393.0
+Santa Cruz-PE,1785.0
+FC Tokyo,6631.0
+Gir. Kitakyushu,23575.0
+JEF Utd. Chiba,672.0
+Sagawa Shiga,23577.0
+SC Sagamihara,23548.0
+Kokushikan Univ,23985.0
+Senshu Univ.,24096.0
+Oita Trinita,3935.0
+Kokoku HS,42871.0
+Juntendo Univ.,23897.0
+Ulsan Hyundai,3535.0
+Kyoto Sanga,593.0
+Hig. Fukuoka HS,23800.0
+Reno. Yamaguchi,28730.0
+FC Botosani,8818.0
+Kanto G. Univ.,50160.0
+Yokohama SCC,34177.0
+Nagano Parceiro,25738.0
+1860 Munich,72.0
+Nipp. Sp. Sc. U,24752.0
+GO Audax,16083.0
+V-V. Nagasaki,23581.0
+Urawa Reds,828.0
+Júbilo Iwata,937.0
+H. C. Sapporo,16032.0
+Fujieda MYFC,25716.0
+Josei HS,49657.0
+Riseisha HS,64282.0
+Liaoning FC,1079.0
+Spartak 2,40280.0
+FC Seoul,6500.0
+Fluminense,2462.0
+FC Ryukyu,23569.0
+Kataller Toyama,22173.0
+Sivasspor,2381.0
+Panionios,169.0
+Goiás,3197.0
+ZESCO United FC,14579.0
+ReinMeer Aomori,37315.0
+Blaublitz Akita,23580.0
+Kashima Antlers,2241.0
+Pogon Szczecin,324.0
+Montpellier,969.0
+Kamatam. Sanuki,28522.0
+Honda FC,23570.0
+Niigata Uni H&W,55782.0
+Kagoshima Utd.,42629.0
+WH Yangtze,6450.0
+Iwate Grulla M.,16005.0
+Meiji Uni,24041.0
+Maru. Okazaki,42636.0
+Nankatsu SC,76176.0
+Esperanza SC,58872.0
+Geylang,1226.0
+Reilac Shiga,23573.0
+a. cl. Numazu,42628.0
+N.I.F.S. Kanoya,34909.0
+Al-Duhail SC,26091.0
+Keio Univ.,30067.0
+RKU Kashiwa HS,25664.0
+Servette FC,61.0
+Sint-Truiden,475.0
+Rionegro Águila,20590.0
+Nihon Uni,25499.0
+Al-Nasr,5432.0
+Jeju SK,19684.0
+Fagiano Okayama,22171.0
+Maccabi Haifa,1064.0
+Académico Viseu,7788.0
+Toin Univ.,36718.0
+Kumamoto Ozu HS,37693.0
+Chubu Univ.,135066.0
+Iwaki FC,53668.0
+Qatar SC,965.0
+Roasso Kumamoto,22175.0
+LC Sailors,4131.0
+Teg. Miyazaki,50673.0
+Wolves FC,2931.0
+SH Port,27190.0
+Hosei Univ.,23896.0
+Toyo Univ.,41027.0
+Fukushima Utd.,28753.0
+RM Castilla,6767.0
+Bilbao Athletic,6688.0
+Atl. Madrileño,3679.0
+CD Dénia,12822.0
+CD Alcoyano,11259.0
+Hércules CF,7971.0
+Real Murcia,171.0
+Sant Andreu,12697.0
+Alzira,16775.0
+Llagostera B,41942.0
+Recr. Huelva,2867.0
+Atlético Ceuta,8568.0
+Zamora CF,10907.0
+CE L'Hospitalet,9477.0
+CE Sabadell,11422.0
+Xerez CD,134.0
+Terrassa FC,1881.0
+Huracán,33600.0
+SU Dives,30421.0
+RCD Espanyol B,10773.0
+Barcelona B,2464.0
+FC Cartagena,7077.0
+CD Tenerife,648.0
+Riudellots CF,44581.0
+Sevilla Atl.,8519.0
+Albacete,1532.0
+Independiente,30082.0
+Sp. Mahonés,24446.0
+Badalona,6638.0
+RCD Mallorca B,8494.0
+UE Llagostera,26132.0
+Girona FC B,38006.0
+CD Mirandés,13222.0
+Platanias,21957.0
+Omonia,829.0
+Elche Ilicitano,12317.0
+Betis B,2865.0
+Racing,630.0
+CD Lugo,11000.0
+AEK Larnaca,2156.0
+CA Osasuna,331.0
+Villarreal CF B,11972.0
+La Unión CF,50033.0
+Lleida Esportiu,33593.0
+AE Prat,34549.0
+Palamós CF,10744.0
+Delhi Dynamos,45080.0
+Atl. Baleares,18687.0
+Atl. Kolkata,45278.0
+Real Zaragoza,142.0
+Real Madrid C,2868.0
+R. Valladolid B,7078.0
+Marbella,12361.0
+CD Guijuelo,11615.0
+Granada B,21550.0
+Wisla Kraków,422.0
+CF Gavà,3010.0
+Lorca FC,34559.0
+Peralada,18446.0
+CD Leganés,1244.0
+GZ Hengfeng,36628.0
+SC Bastia,595.0
+Al-Ahli SC,3612.0
+QD Huanghai,38987.0
+UCAM Murcia,34148.0
+FC Metz,347.0
+CF Peralada,18446.0
+Extremadura,29095.0
+Cádiz CF,2687.0
+FC Andorra,10718.0
+Al-Arabi SC,1230.0
+Las Palmas Atl.,11610.0
+Real Oviedo,2497.0
+KSV Roeselare,2977.0
+UD Logroñés,24420.0
+Club Tijuana,13353.0
+Atalanta,800.0
+Celta Vigo B,8733.0
+Bolívar,6878.0
+UE Costa Brava,26132.0
+Asteras Tripoli,6676.0
+Dynamo Kyiv,338.0
+KMSK Deinze,2321.0
+San Fernando CD,12181.0
+SC Dnipro-1,60551.0
+Eldense,12567.0
+Barça Atlètic,2464.0
+Sparta Praha,197.0
+Ajax U21,8817.0
+Slask Wroclaw,759.0
+Racing Ferrol,1176.0
+Penafiel,3327.0
+San Luis,40188.0
+Benfica U23,68780.0
+ETO FC,6055.0
+UE Cornellà,16196.0
+Burgos CF,1536.0
+Al-Ittihad,8023.0
+Girona FC U18,123357.0
+Alverca,2521.0
+R. Majadahonda,13702.0
+Colón FC,18124.0
+Platense,24229.0
+Bella Vista U19,22632.0
+AA Durazno FC,14551.0
+Huracán,34318.0
+Toluca U20,25781.0
+Boston River,18074.0
+La Luz,20762.0
+Rentistas,10632.0
+Sud América,1806.0
+Cerrito,18077.0
+Liverpool U19,20354.0
+Racing Club,14758.0
+Correcaminos II,32599.0
+Tanque Sisley,18078.0
+Villa Teresa,28665.0
+River Plate B,16965.0
+Galícia-BA,33313.0
+CA Cerro,14806.0
+Nacional,866.0
+Defensor B,34212.0
+CA Fénix U19,27779.0
+Basáñez,18079.0
+CA Torque U19,48420.0
+Canadian,39782.0
+Juventud,21817.0
+Atlético-PR B,16656.0
+FBC Melgar,2734.0
+Villa Española,3858.0
+Club Oriental,45741.0
+Central Español,10960.0
+CA Fénix,3829.0
+IA Potencia,51150.0
+Coritiba B,15130.0
+Juventud,17428.0
+Cobán Imperial,6800.0
+Vit. Guimarães,2420.0
+CA Artigas,51223.0
+Uruguay FC,41308.0
+Deportes Tolima,10503.0
+Nacional B,17020.0
+Ferro,4557.0
+Cerro Largo,20189.0
+Rampla Jrs,14598.0
+Alianza FC,22902.0
+Saprissa,4720.0
+Atl. Rafaela,10233.0
+LDU Portoviejo,19310.0
+CA Peñarol U19,20054.0
+Peñarol B,34927.0
+LDU Quito,9855.0
+Rocha FC,18129.0
+Los Caimanes,37578.0
+River Plate,2419.0
+Plaza Colonia,6044.0
+Defensor SC,2619.0
+Tacuarembó,17494.0
+Suchitepéquez,18844.0
+Wanderers,2723.0
+Jaguares FC,39252.0
+Avaí B,17660.0
+Fénix,18087.0
+Miramar,7477.0
+U. de Chile,1037.0
+Boca Juniors II,14831.0
+Tigres FC,17915.0
+Gutiérrez SC,61439.0
+Guastatoya,45174.0
+CA Progreso,17595.0
+Manta FC,18099.0
+Cipolletti,19870.0
+ABC FC,7209.0
+Comerciantes,47107.0
+Defensa II,25358.0
+Arsenal Kyiv,9007.0
+Estudiantes,26408.0
+Luparense,31267.0
+Albion FC,42149.0
+PE Sant Jordi,74097.0
+FC Juárez,49283.0
+CD Olimpia,2720.0
+Tampico Madero,12728.0
+Nueva Chicago,10534.0
+Magallanes,13394.0
+Estudiantes LP,288.0
+Cañuelas,14391.0
+UNAM Pumas,7633.0
+Quilmes,1826.0
+Platense,928.0
+Peñarol,861.0
+Zulia FC,19396.0
+Torque U19,48420.0
+CA Atenas,18122.0
+Delfín SC,19304.0
+AC Barnechea,32073.0
+U. Concepción,5622.0
+Al-Wahda,161.0
+River Plate,75199.0
+Torque B,96355.0
+Colon,1070.0
+Los Andes,5208.0
+Huracán,2063.0
+Athletico U20,15038.0
+Atlas,8590.0
+Estudiantes II,15887.0
+Cádiz B,11669.0
+Banfield,830.0
+Sundowns,6356.0
+Bella Vista,10679.0
+San Martín (T),12709.0
+Necaxa,1146.0
+Nacional U19,16560.0
+Inter Palmira,17467.0
+Independiente,19309.0
+Arsenal Sarandí,4673.0
+Defensa,2402.0
+Talleres RE,14519.0
+Alianza Lima,184.0
+CABJ U20,15098.0
+U. Católica,3277.0
+CA Progreso U19,46476.0
+The Strongest,5570.0
+Correcaminos,13354.0
+La Calera,20514.0
+Tlaxcala,42781.0
+Nacional,7098.0
+Sarmiento Junin,12454.0
+Rangers Talca,18720.0
+Union Española,4321.0
+Salto F.C.,4746.0
+Colo-Colo,2433.0
+Akron Tolyatti,71985.0
+Newell's,1286.0
+San Miguel,19634.0
+Atl. Tucumán,14554.0
+Panserraikos,3385.0
+Salford,34888.0
+Farense,4294.0
+Sport. Cristal,1450.0
+Táchira,13297.0
+Mumbai FC,23522.0
+Vestsjaelland,20100.0
+Chamois Niort,1161.0
+Salgaocar FC,27140.0
+Algeciras CF,3705.0
+Shillong Lajong,29572.0
+Pohang Steelers,311.0
+United SC,27737.0
+GC Zürich U21,5502.0
+Mlada Boleslav,5546.0
+Guimarães B,15136.0
+Almirante Brown,12672.0
+United Sikkim,32366.0
+East Bengal,14099.0
+Eagles FC,45710.0
+FC Green Valley,70508.0
+Bharat,46521.0
+Varzim B,49866.0
+Os Turn,36238.0
+Rapid Bucharest,455.0
+Ind. Rivadavia,12179.0
+Royal Wahingdoh,45272.0
+Bengaluru FC,41030.0
+Eginiakos,35415.0
+US Créteil-L,2067.0
+Bharat FC,46521.0
+SC de Goa,18044.0
+Guwahati FC,70505.0
+Real Avilés,20844.0
+Dundee FC,511.0
+DSK Shivajians,42411.0
+Al-Wakrah SC,13509.0
+Minerva Punjab,57496.0
+San Marcos,23162.0
+CFR Cluj,7769.0
+AIFF Elite,52284.0
+Rio Claro,1442.0
+Pune City,45275.0
+Vélez II,14842.0
+Aizawl FC,37891.0
+Red Bull,22767.0
+NEROCA FC,59054.0
+Londrina-PR,1693.0
+Kitchee,15979.0
+Santo André,7478.0
+Tubarão-SC,23838.0
+Uni. Católica,17584.0
+Punjabi U.,72815.0
+Persela,34723.0
+Southern Samity,60412.0
+Chennaiyin FC,45299.0
+ATK Mohun Bagan,83266.0
+FC Goa,45321.0
+Botafogo-SP,9030.0
+Vitória Setúbal,1085.0
+Desportivo Aves,3336.0
+FK Buxoro,20151.0
+Jamshedpur FC,60816.0
+Ozone FC,57962.0
+NorthEast Utd.,45276.0
+East Bengal FC,14099.0
+Indian Arrows,29564.0
+Mumbai City U18,70688.0
+Juventude,10492.0
+Bengaluru II,69528.0
+Alvarenga,55156.0
+Persipura,14111.0
+Hyderabad FC,76364.0
+FC Pune City,45275.0
+Real Kashmir,67176.0
+Al-Fayha,50531.0
+Al-Ittihad,13505.0
+SM Caen,1162.0
+Rabotnicki,4641.0
+Punjab FC,57496.0
+Mumbai City II,69575.0
+Bengaluru U.,77643.0
+Benevento,4171.0
+SC East Bengal,14099.0
+Sudeva Delhi,70452.0
+Mohammedan,37893.0
+SO Cholet,3525.0
+NK Rudes,11083.0
+Leixões,3345.0
+Odisha FC,45080.0
+Al-Shahania SC,34694.0
+Gokulam FC,63432.0
+Madureira,4907.0
+Vila Nova FC,5677.0
+Rajasthan Utd.,84412.0
+Punjab FC,85902.0
+RF Young Champs,75244.0
+Puskás AFC,37169.0
+Al-Fotuwa SC,42995.0
+ACSM Poli Iasi,33966.0
+Inter Kashi,110631.0
+Delhi FC,84398.0
+Kilmarnock FC,2553.0
+OFI Crete,653.0
+Calicut FC,122119.0
+Sreenidi,83894.0
+União Santarém,74155.0
+FC KTP,7315.0
+PeñaBalsamaiso,91585.0
+Namdhari FC,101750.0
+Persijap,14108.0
+Persik,14106.0
+Oriente P.,6985.0
+Brinje,31193.0
+SalPa,23198.0
+BJ Enterprises,29301.0
+GZ H. Zhicheng,36628.0
+QD FC Res.,43603.0
+CD Qbao,43629.0
+SZ Renren,50671.0
+SC Longfor,42968.0
+SH Shenhua Res.,29144.0
+SD Taishan Res.,29143.0
+Chongqing FA,36876.0
+Hebei,65750.0
+SD Taishan U19,47872.0
+SH Sunfun,56193.0
+JX Liansheng,36881.0
+SC Jiannanchun,71172.0
+KM Z.H. Shipman,70656.0
+CD Rongcheng,65791.0
+Jihlava B,8788.0
+ZJ Huasa,54294.0
+HF Guiguan,56206.0
+JS Yancheng,39266.0
+YC Helanshan,42430.0
+HN Boying,50968.0
+Changchun Res.,29132.0
+Cova Piedade,25817.0
+CC Yatai,4768.0
+SD Luneng,3182.0
+SZ Peng C. Res.,68235.0
+LS Dingli,73392.0
+YB Beiguo,59225.0
+SC Longfor Res.,54276.0
+ZJ Yiteng,29171.0
+SH Port Res.,38867.0
+JS Suning,22219.0
+GuaZ FC Res.,35188.0
+JS Suning Res.,29418.0
+GD Sou. Tigers,38865.0
+BD Yingli ETS,36629.0
+QD Jonoon,8536.0
+SZ Bogang,61745.0
+GD Lianghetang,54134.0
+XA Wolves,72872.0
+CQ Linxuan,71178.0
+SC Minzu,80248.0
+FK Indjija,11044.0
+MZ Hakka,38929.0
+SX W. Beyond,72878.0
+SZ Dongwu,39268.0
+ZB Cuju,36654.0
+TJ Jinmen Tiger,3187.0
+NJ City,72879.0
+Bentleigh,24300.0
+ZJ FC Res.,29252.0
+ZJ FC,17276.0
+HB FC Res.,43602.0
+CQ Liangjiang,1326.0
+HLJ Ice City,45500.0
+JX Beidamen,36881.0
+DL Pro,33304.0
+LN SY Urban,50973.0
+CP Villarrobledo,13438.0
+GuiZ FC,36628.0
+QD FC,38987.0
+GZ City,18916.0
+SH Genbao,54136.0
+SJZ Gongfu,85480.0
+FZ Hengxing,72877.0
+DL Duxing,98080.0
+QZ Yassin,85921.0
+DG Guanlian,54134.0
+TA Tiankuang,94345.0
+ZB Qisheng,71181.0
+TJ Fusheng,88643.0
+HB FC,36630.0
+Zibo Cuju,36654.0
+GuaZ. FC U21,93910.0
+NT Zhiyun,46487.0
+KS FC,54294.0
+SH Shenhua,3183.0
+IM Caoshangfei,43328.0
+GX PG Haliao,71180.0
+SH MHI Lions,94361.0
+QD W.Coast Res.,85368.0
+QD Red Lions,53326.0
+GX Lanhang,90486.0
+SH JD Huilong,41626.0
+HN FC,9982.0
+SH Shenhua U21,107868.0
+Al-Kholood,91427.0
+CZ Mighty Lions,35272.0
+LN Tieren,50973.0
+Hatta Club,17195.0
+FS Nanshi,54134.0
+HN Billows,28377.0
+GD GZ-Power,107713.0
+QXN Xufengtang,107593.0
+DN United,45500.0
+QD West Coast,70662.0
+Muaither SC,34232.0
+WH Three Towns,70657.0
+BJ Guoan U21,93911.0
+Sturm Graz,122.0
+SZ Peng C. U21,119835.0
+SZ Peng C. U19,88694.0
+JX Lushan,36881.0
+GX Pingguo,71180.0
+QD Hainiu,8536.0
+CQ Tongliangl.,99249.0
+LZ Longyuan At.,50971.0
+WZ FC,78681.0
+WX Wugo,85923.0
+DL Yingbo,98080.0
+AIK,272.0
+SD Luneng SC,85492.0
+Karagümrük,6646.0
+LN Tieren U19,88676.0
+YB Longding,73135.0
+SZ Juniors,108131.0
+SZ Peng C. U20,119835.0
+SX Union,108084.0
+SD Ejea,18693.0
+Al-Karma,103329.0
+YN Yukun,93753.0
+SD Taishan,3182.0
+XM Feilu,108134.0
+Malmö FF U19,7917.0
+Stade Lavallois,1080.0
+Guingamp,855.0
+AS Nancy,1159.0
+Sacré Cœur,31624.0
+Eskisehirspor,825.0
+Troyes U19,12750.0
+ESTAC Troyes B,10846.0
+US Boulogne,7042.0
+FC Istres,2580.0
+GSI Pontivy,3912.0
+US Avranches,26871.0
+FC Nantes B,10850.0
+Stade Brestois,3911.0
+Rubin Kazan,2698.0
+US Orléans,10868.0
+Ergotelis,5220.0
+Amiens SC,1416.0
+Rodez AF,11273.0
+Nîmes Olympique,1160.0
+LB Châteauroux,1175.0
+Olymp. Lyon B,12764.0
+Grenoble,1290.0
+Thonon Évian,14171.0
+Gefle,4414.0
+LOSC Lille B,12765.0
+Levadiakos,2672.0
+Balikesirspor,20698.0
+Tours FC,3161.0
+Valenciennes FC,1423.0
+AS Béziers,10867.0
+M. Petah Tikva,3785.0
+Sporting CP U23,67909.0
+APOEL Nicosia,2784.0
+Tondela,7179.0
+R. Strasbourg,667.0
+Red Star FC,1154.0
+Le Mans FC,1164.0
+USL Dunkerque,9202.0
+Clermont Foot,3524.0
+Oxford United,988.0
+Dijon,2969.0
+Stade Reims B,11204.0
+Saint-Étienne B,8515.0
+FC Porto B,10331.0
+Salzburg,409.0
+Tractor,12935.0
+Gil Vicente,2424.0
+NK Olimpija,4772.0
+Beerschot VA,41274.0
+Varzim,4297.0
+Cercle Brugge,520.0
+FC Bayern II,28.0
+Pau FC,3166.0
+Moreirense,979.0
+Rukh Lviv,48726.0
+Boavista,2503.0
+Liverpool U23,9252.0
+Nîmes B,18015.0
+Vilafranquense,7119.0
+Vendsyssel FF,19657.0
+Slavia Sofia,675.0
+Hatayspor,7775.0
+Paris SG U19,6326.0
+Al-Fateh,27221.0
+RFC Seraing,2715.0
+Honvéd,709.0
+FC Versailles,13466.0
+FK TSC,3137.0
+Konyaspor,2293.0
+Kocaelispor,120.0
+QRM,7124.0
+Al-Gharafa,6297.0
+Helmond Sport,500.0
+Sparta R.,468.0
+FC Martigues,1165.0
+Kasimpasa,10484.0
+Concarneau,21688.0
+Genoa,252.0
+Juve Next Gen,41101.0
+LASK,413.0
+Excel. Virton,1199.0
+Betis Deportivo,2865.0
+RFC Lüttich,3159.0
+Young Boys,452.0
+Paris 13 Atl.,62382.0
+FC Sheriff,2481.0
+Union Touarga,79389.0
+1.FC Magdeburg,187.0
+KAA Gent,157.0
+Freiburg,60.0
+Samsunspor,152.0
+Kifisia,30120.0
+Kanchanaburi FC,94138.0
+Casa Pia,3268.0
+US Chantilly,20518.0
+Zira FC,46710.0
+Lecce,1005.0
+Raja Casablanca,2068.0
+FC Villefranche,18633.0
+Patro Eisden,3225.0
+Roda JC U21,20302.0
+Gestel,41374.0
+Dessel Sport,1910.0
+Club Bruges U19,6640.0
+Lommel U19,10522.0
+Valkenswaard,45957.0
+KFCO Beerschot,41274.0
+Leopoldsburg,10299.0
+ASV Geel,9681.0
+St.Truiden U21,54525.0
+KV Mechelen U21,44424.0
+KVK Tienen,3315.0
+Thes Sport,49143.0
+Bocholt VV,6344.0
+Lierse SK U19,3484.0
+SK Londerzeel,10473.0
+Excelsior,798.0
+Anderlecht U21,30857.0
+Lommel Reserve,55263.0
+RC Hades,44374.0
+KFC Oosterzonen,28107.0
+Esperanza Pelt,33004.0
+KSV Temse,7773.0
+Rupel Boom,9804.0
+Sport. Hasselt,3789.0
+KRC Genk U21,46736.0
+FC Brügge U21,43560.0
+Pandurii,8715.0
+Telstar,1434.0
+SC Cambuur,133.0
+FCV Dender EH,9010.0
+FC Eindhoven,3892.0
+Ontinyent,15447.0
+Javor-Matis,8819.0
+Union SG,3948.0
+Lommel SK U21,55263.0
+Quick Boys,7110.0
+KSK Lierse Kem.,28107.0
+Mouloudia,22941.0
+RWDM,54189.0
+Legia II,6628.0
+NK Bravo,26985.0
+Superstars,62345.0
+RFS,33783.0
+MVV Maastricht,384.0
+SVZW U21,43293.0
+Unterhaching,66.0
+Breidablik,3737.0
+Riteriai,32832.0
+Fremad Amager,5716.0
+KAS Eupen,1245.0
+Chungnam Asan,78388.0
+R Knokke FC,18940.0
+Berchem Sport,3171.0
+Flamengo U17,97588.0
+Östersund,9614.0
+ES Sétif,18272.0
+G. Bordeaux B,10872.0
+Sparta U17,35642.0
+Zonhoven United,33066.0
+Witgoor Dessel,12960.0
+HHC Hardenberg,11312.0
+KA Akureyri,1839.0
+SSU Poli,39835.0
+MTK Budapest,634.0
+Novorizontino,37474.0
+Ilves U20,46621.0
+Mladost,6622.0
+B. Podgorica,4391.0
+Brighton U21,39336.0
+Jong Genk,46736.0
+FK Podgorica,50983.0
+Podbrezova,20063.0
+CR Belouizdad,13365.0
+AKA Salzb. U18,11263.0
+Feyenoord U21,24366.0
+Envigado,7136.0
+Heracles Almelo,1304.0
+Udinese U19,10959.0
+Celta U19,15509.0
+Bohemians,9211.0
+Francs Borains,2974.0
+FC Wezel Sport,8426.0
+AS Trencin,7918.0
+Odd,1058.0
+RSCA Futures,30857.0
+Club Brugge U18,66530.0
+Water FC,49198.0
+Club NXT,43560.0
+NK Radomlje,21460.0
+Lommel SK U23,55263.0
+Viktoria Plzeň,941.0
+Go Ahead Eagles,1435.0
+Jong Westel,52545.0
+Eendr. Termien,33065.0
+UTA Arad,952.0
+KRC Genk U18,66531.0
+De Graafschap,642.0
+Young Reds,59639.0
+Partick Thistle,2760.0
+Göztepe,1467.0
+Criciúma,7178.0
+Debrecen,84.0
+CF Pachuca U21,110447.0
+Fortuna Sittard,385.0
+Sirius,7945.0
+Minnesota 2,95337.0
+GIF Sundsvall,2843.0
+Inter Zapresic,918.0
+GZ Evergrande,10948.0
+Palermo U19,11493.0
+AS Livorno,1210.0
+Teramo,1415.0
+Siracusa,8373.0
+Matera,18950.0
+Mainz,39.0
+Sampdoria,1038.0
+FC Empoli,749.0
+Padova,3037.0
+Paganese,19164.0
+Carrarese,4159.0
+Chievo Verona,862.0
+Ponte Preta,1134.0
+Ascoli,408.0
+Carpi,4102.0
+AS Gubbio,4326.0
+Ternana,1103.0
+Modena,1385.0
+Trapani,4331.0
+Piast Gliwice,6112.0
+Venezia,607.0
+Wisla Plock,2118.0
+Sassuolo,6574.0
+Pordenone,21331.0
+Cesena U19,20106.0
+Crotone,4083.0
+Vicenza,2655.0
+Cesena,1429.0
+Sicula Leonzio,54498.0
+Bologna,1025.0
+SPAL,2722.0
+Prato,2250.0
+Monopoli,33734.0
+Alessandria,2721.0
+Ternana U.,1103.0
+UC AlbinoLeffe,4541.0
+Wydad AC,6603.0
+AJ Fano,5615.0
+AC Pisa,4172.0
+Cittadella,4084.0
+Pro Piacenza,38290.0
+Sharjah FC,13613.0
+Marsala,41352.0
+Este,27462.0
+Darfo Boario,13517.0
+Cuneo,4150.0
+Imolese,4324.0
+Pro Vercelli,26789.0
+Olbia,9826.0
+Cosenza,4031.0
+Bari,332.0
+Pro Patria,4146.0
+Parmonval,61064.0
+Savio,38635.0
+Spezia Calcio,3522.0
+Sassuolo U20,19114.0
+Altamura,22408.0
+Sampdoria U19,12001.0
+Atalanta U19,11998.0
+Lucchese,1253.0
+Fiorentina U19,8505.0
+Verona U19,16996.0
+Arezzo,4255.0
+Torino U19,12130.0
+Vibonese,8077.0
+Roma U19,11997.0
+Frosinone,8970.0
+Marina Ragusa,50752.0
+Palazzolo,58509.0
+Denizlispor,833.0
+Robur Siena,1387.0
+Monza,2919.0
+Virtus Entella,20519.0
+Catanzaro,4097.0
+Seregno,4167.0
+Città S.Agata,61987.0
+Pontedera,14888.0
+Campobasso,18642.0
+Resuttana,83313.0
+Bisceglie,22275.0
+Fermana,4033.0
+Salernitana,380.0
+Catania,1627.0
+Juventus U23,41101.0
+Pisa,4172.0
+Grosseto,4333.0
+Taranto,4093.0
+Casale,4147.0
+Avellino,2331.0
+Südtirol,4554.0
+Randers FC,5724.0
+Vojvodina,448.0
+Piacenza,1408.0
+Juve Stabia,5587.0
+Perugia,839.0
+Gelbison,30326.0
+Foggia,704.0
+Recanatese,27624.0
+Viterbese,22294.0
+Sangiuliano,74951.0
+LR Vicenza,2655.0
+Häcken,1109.0
+Latina Calcio,22045.0
+Sanremese,10390.0
+Monterosi,45894.0
+Trabzonspor,449.0
+Flaminia,23051.0
+Dukla Prague,450.0
+Cavese,6266.0
+Reggiana,5621.0
+Cremonese,2239.0
+Cagliari,1390.0
+Atalanta U23,41110.0
+Arzignano,46619.0
+Sondrio,46708.0
+V. Francavilla,49939.0
+Guidonia,45894.0
+1.FC Köln,3.0
+Mantova,2581.0
+Sarrabus Ogl.,36137.0
+Pianese,34499.0
+PERSIB,14105.0
+Motor Lublin,3527.0
+Forte Virtus,90721.0
+Paraense-PA,66637.0
+São Carlos,21719.0
+Ferroviária,15882.0
+Bragantino,8793.0
+Noroeste,15047.0
+Macaé,4906.0
+Atlético-PR,679.0
+Busan IPark,2582.0
+CRB,11449.0
+Santos B,14701.0
+Ceará SC,2029.0
+Paysandu,6347.0
+Marcílio Dias,4759.0
+América-MG,2863.0
+São Bento (SP),8433.0
+AD Bahia-BA,28707.0
+Caldense,22736.0
+Mirassol-SP,3876.0
+Bahia U20,17818.0
+Bahia B,17817.0
+Al-Wehda,17209.0
+Y. Malatyaspor,19789.0
+Al-Shabab,9840.0
+Náutico,2646.0
+CSA,18545.0
+ASSU-RN,84063.0
+Confiança,3280.0
+Botafogo-PB,17964.0
+Sampaio-MA,3319.0
+Midtjylland,865.0
+Marítimo,1301.0
+Remo,10997.0
+Vitória FC U23,68797.0
+Lanús,333.0
+Inter B,15466.0
+Grêmio B,14704.0
+SZ FC,1320.0
+Pelotas,27288.0
+Grêmio,210.0
+Naestved BK,5091.0
+Cerro Porteño,1214.0
+RB Bragantino,8793.0
+Chapecoense,17776.0
+São Caetano,291.0
+Atlético-MG B,16655.0
+Tombense,3234.0
+Oeste,21829.0
+Arouca,8024.0
+Guarani,1755.0
+Cuiabá-MT,28022.0
+Genclerbirligi,820.0
+Ituano,4773.0
+Atlético-GO,15172.0
+Avaí FC,2035.0
+XV Piracicaba,55335.0
+Azuriz,85931.0
+Operário-PR,27214.0
+Juventus-SC,10117.0
+Vorskla Poltava,2740.0
+São Bernardo,16439.0
+Al-Faisaly,28848.0
+Ludogorets,31614.0
+Pafos,45457.0
+Água Santa-SP,45176.0
+Estrela U23,101419.0
+AEL Limassol,786.0
+Tacuary FBC,6880.0
+Indep. Santa Fe,11648.0
+Aparecidense,25209.0
+Estrela Amadora,2431.0
+Portuguesa,10247.0
+Spartak Moscow,232.0
+Ordabasy,16779.0
+Volta Redonda,4176.0
+Chornomorets,6992.0
+Al-Ain,2150.0
+Santa Clara,2423.0
+NEOM SC,34911.0
+Kaysar,19294.0
+Eyüpspor,7160.0
+Athletic,64918.0
+América,3631.0
+St. Pölten,2662.0
+Yucatán,18662.0
+A. Lustenau,541.0
+Vorwärts Steyr,1521.0
+Grazer AK,316.0
+FC Puch,2009.0
+Rad,902.0
+SV Salzburg A.,6227.0
+Admira Wacker,503.0
+SV Ried,266.0
+FC Austria/VSV,155.0
+SV Wörgl,548.0
+Braunau,4448.0
+CAPS United FC,11469.0
+Rapid Vienna,170.0
+Eendracht Aalst,1111.0
+Újpest,708.0
+AC Venezia 1907,607.0
+Bad Bleiberg,2277.0
+Untersiebenbrunn,1378.0
+Dynamo Dresden,129.0
+Wilhelmshaven,96.0
+WSG Wattens,2446.0
+DSV Leoben,307.0
+CD Victoria,2445.0
+ASKÖ Irschen,2447.0
+Parra. Power,2500.0
+Platense,11090.0
+KR Reykjavík,3237.0
+Salzburg Youth,20161.0
+FC Tirol,2444.0
+SV Mattersburg,856.0
+SV Weiden 14/75,35328.0
+Videoton FC,11107.0
+LASK II,7437.0
+Weißkirchen,4476.0
+OFK Beograd,53.0
+Marathón,4523.0
+FC Kärnten,155.0
+Wattens-Wacker,2444.0
+BJ Guoan,3176.0
+FC St. Veit,4405.0
+Zeleznik Belgr.,636.0
+Floridsdorfer AC,7443.0
+PSV SW Salzburg,2461.0
+Wiener Sportklub,676.0
+BSV Bad Bleiberg,2277.0
+W. Mannheim,85.0
+NK Ljubljana,4770.0
+Wacker Tirol,2444.0
+Nasara FC,5240.0
+BSV Juniors,2277.0
+União São João,734.0
+FC Pasching,935.0
+SC Interwetten,1378.0
+SV Kapfenberg,2394.0
+J. Regensburg,109.0
+Vardar,77.0
+Suwon Bluewings,3301.0
+FC Lustenau,2231.0
+SK Brann,1100.0
+Thalgau,32102.0
+Chunnam Dragons,6503.0
+Metalist Kharkiv,6414.0
+Lierse SK,204.0
+NK Pomorac,1520.0
+Diyarbakirspor,845.0
+Slavia Prague,62.0
+RB Juniors,6227.0
+SCR Altach,3551.0
+AC Siena,1387.0
+All Boys,12100.0
+MSV Duisburg,52.0
+Hoffenheim,533.0
+FC Wacker,2444.0
+Lyn,175.0
+ES Sahel,250.0
+AE Larisa,4603.0
+FC Wiltz 71,3905.0
+FC Ingolstadt,4795.0
+MSK Zilina,1443.0
+Esperance,3342.0
+Wiener Neustadt,17444.0
+FC Zürich,260.0
+Desp. Brasil,17300.0
+Grasshoppers,504.0
+Austria Kärnten,11609.0
+Energie Cottbus,25.0
+Hansa Rostock,30.0
+Chelsea Res.,9250.0
+TSV Hartberg,4467.0
+Iraklis,47.0
+Baumit Jablonec,1322.0
+Stuttgart II,102.0
+Greuther Fürth,65.0
+Metropolitano,4250.0
+Blau Weiss Linz,2157.0
+Itagüí Ditaires,20590.0
+VfR Aalen,83.0
+Viking FK,239.0
+Sandnes Ulf,13025.0
+Westerlo U19,9631.0
+W. Burghausen,110.0
+Dinamo Moscow,121.0
+Vitesse,499.0
+Újpest FC,708.0
+VVV-Venlo,1426.0
+Figueirense FC,4064.0
+Adriatic Split,32057.0
+Midtjylland U19,9054.0
+Club Africain,819.0
+HNK Sibenik,223.0
+Grödig,10131.0
+First Vienna FC,2364.0
+VAFC U19,12744.0
+K. Erciyesspor,6894.0
+Karlsruher SC,48.0
+JMG Bamako,45714.0
+WAFA SC,46484.0
+RB Brasil U20,46485.0
+Heidenheim,2036.0
+Kafue Celtic FC,57764.0
+Yeelen,60309.0
+Krasnodar,16704.0
+FC Luzern,434.0
+SKN St. Pölten,2662.0
+Wolfsberger AC,4441.0
+U'haching U19,8207.0
+Sloboda Tuzla,5405.0
+RB Leipzig U19,26621.0
+Holstein Kiel,269.0
+Lyngby BK Youth,9712.0
+NK Domzale U17,59704.0
+Team Vaud U18,27999.0
+Collins Edwin,78335.0
+Guidars FC,51064.0
+AAF Popayán,75415.0
+FC Wil 1900,850.0
+SV Horn,10044.0
+NK Lokomotiva,11194.0
+ASEC Mimosas,3891.0
+FC Lugano,2790.0
+Real Sociedad B,9899.0
+Adanaspor,6.0
+Grazer AK 1902,316.0
+Akhmat Grozny,3725.0
+SC Paderborn,127.0
+Lausanne-Sport,527.0
+B. Dortmund II,17.0
+Juventus U19,11008.0
+IF Bromma U19,8955.0
+SKU Amstetten,12210.0
+FC Samtredia,2950.0
+WSG Tirol,2446.0
+SW Bregenz,936.0
+Viborg FF,1063.0
+Liverpool U21,9252.0
+Sogndal,2038.0
+Rahimo FC,48935.0
+FC Vaduz,163.0
+Fredrikstad FK,3837.0
+Hannover 96 II,1065.0
+KF Skënderbeu,12469.0
+Milan Futuro,41107.0
+Lyngby BK,369.0
+ADO Den Haag,1268.0
+Rapperswil-Jona,8463.0
+Dunajska Streda,4529.0
+Leverkusen U19,4713.0
+Legia Warszawa,255.0
+NS Mura,4059.0
+Hradec Kralove,1897.0
+Jagiellonia,2300.0
+Monagas SC,14596.0
+FC Koper U17,93415.0
+Boston Bulldogs,9879.0
+CU Irvine,33846.0
+Brooklyn,15799.0
+Cincinnati Riverhawks,9858.0
+TuRU Düsseldorf,857.0
+Derry City,920.0
+SLU Billikens,47199.0
+Stockton,86451.0
+UC Berkeley,39850.0
+Jeanne d'Arc,1840.0
+Dallas Burn,8816.0
+Tampa Bay,646.0
+Indios,12292.0
+Hampton Roads,4323.0
+Once Caldas,6984.0
+Mercer College,9845.0
+Furman Paladins,9745.0
+Des Moines,5065.0
+IMG Bradenton,9727.0
+Stormv. Telstar,1434.0
+Virginia Beach,4323.0
+Charleston,4115.0
+Vermont Voltage,16934.0
+SJ Jabloteh,5581.0
+Livingston FC,1241.0
+Leverkusen II,211.0
+FC Motagua,9708.0
+Drexel Dragons,9741.0
+Harbour View FC,1178.0
+Erzgebirge Aue,94.0
+Odd Grenland,1058.0
+US Sansovino,10523.0
+Philadel. KiXX,16895.0
+Pinhalense,75262.0
+Joe Public FC,2938.0
+Wizards,4284.0
+Pérez Zeledón,8601.0
+Red Storm,9762.0
+Rochester Rhinos,3372.0
+Seton Hall,3579.0
+Club Blooming,8056.0
+Islanders,9174.0
+Richmond,16931.0
+Huracan TA,14400.0
+Sparta Prague B,6483.0
+Man Utd U18,5242.0
+Old Dominion,38942.0
+IMG Academy,45262.0
+Darlington,1089.0
+Seattle Sounders,9636.0
+Kokkolan PV,8043.0
+Penn Quakers,11552.0
+Monmouth Hawks,39322.0
+Metalurg Z.,6994.0
+Wolfsburg U19,5343.0
+Carolina Dynamo,16909.0
+Clemson Tigers,2934.0
+CP Baltimore,4046.0
+Cleveland City,15803.0
+RI Rams,9780.0
+Winthrop Eagles,36951.0
+Newark,16923.0
+KSV Baunatal,1315.0
+Miami FC,9713.0
+Harrisburg City,16885.0
+FAS,14082.0
+Bryne,1057.0
+Veria,2079.0
+Broncos,9761.0
+Madison Dukes,32371.0
+UAG Tecos,4565.0
+Funda UAM,7466.0
+Italia,18520.0
+Wallidan,15989.0
+Mineros,17194.0
+Tromsø IL,1293.0
+Orange County,16893.0
+UC Irvine,12702.0
+Deportivo Quito,944.0
+NYRB Academy,25940.0
+Maccabi Netanya,5223.0
+Boston Eagles,23434.0
+Gamecocks,9781.0
+NC State,33705.0
+Penn State,48421.0
+Helsingborgs IF,699.0
+AC Oulu,7008.0
+FC NY,23558.0
+Hastings Coll.,33413.0
+Fordham Rams,32944.0
+HamKam,4309.0
+Lillestrøm,353.0
+Renaissance FC,37764.0
+Georgetown,9746.0
+CU Bluejays,9738.0
+BU Terriers,9725.0
+Toledo,16424.0
+Mjøndalen,11338.0
+Boston Rams,51265.0
+Coton Sport FC,4675.0
+Tijuana U20,32585.0
+Metalurgi R.,5155.0
+Bodø/Glimt,501.0
+Coastal,6647.0
+Rainbow FC,59572.0
+Orlando City SC,28171.0
+NY Cosmos,4835.0
+Whitecaps FC 2,46721.0
+Widzew Lodz,88.0
+NYRB II,39815.0
+San Lorenzo,1775.0
+SIUE Cougars,43307.0
+Michigan State,9752.0
+Bucknell Bison,51951.0
+HJK Helsinki,1008.0
+Orlando City B,51773.0
+Socrates FC,115096.0
+Michigan,31505.0
+Colgate Univ.,39627.0
+Iona Gaels,39862.0
+San Francisco,11698.0
+Rainbow FC,39833.0
+J'ville Armada,43305.0
+Hobro IK,5818.0
+SJK Seinäjoki,23777.0
+SF Deltas,53517.0
+Arizona United,33414.0
+Lech Poznań,238.0
+Badgers,21168.0
+Rider Broncs,40926.0
+San Miguelito,1708.0
+Valenciennes B,16663.0
+Tijuana II,32584.0
+Dep. La Guaira,26468.0
+Kairat-Akademia,38594.0
+FC Motown,59789.0
+Penn FC,16885.0
+Astra Giurgiu,13499.0
+Hafnarfjördur,1185.0
+Odense BK,173.0
+WV Mountaineers,9786.0
+Hofstra Pride,32139.0
+UC Davis,55888.0
+Indiana Hoosier,9747.0
+Loyola Greyh.,38183.0
+Hapoel Raanana,20857.0
+Portland 2,46719.0
+Syracuse,36097.0
+Connecticut Col,99558.0
+Dynamo Puerto,73062.0
+Al-Taawoun,28844.0
+Stanford Card.,9763.0
+Yaracuyanos U20,79203.0
+FGCU Eagles,38984.0
+Navy Midshipmen,47185.0
+PFC Lviv,18105.0
+El Gouna,20572.0
+Loudoun United,68031.0
+Leiknir,21860.0
+Istanbulspor,924.0
+St. Louis CITY,82686.0
+H. Beer Sheva,2976.0
+Quevilly Rouen,7124.0
+Deportivo Cali,9961.0
+FC Haka,1225.0
+St. Louis 2,95339.0
+Miedz Legnica,8936.0
+Montréal,4078.0
+IF Gnistan,23564.0
+Toluca,1804.0
+Lexington SC,103004.0
+Herediano,2677.0
+Chivas,6711.0
+Pereira,9811.0
+Plaza Amador,20960.0
+RBNY II,39815.0
+Cavalry FC,67000.0
+Legion FC,64480.0
+CF Benidorm,77874.0
+Brentford B,54704.0
+Corinthians B,14699.0
+Bragantino U20,19325.0
+Atl. Cliper,87728.0
+Tupynambás,66634.0
+Joinville-SC,3330.0
+Cruzeiro U20,16658.0
+Real Brasília,87734.0
+Paulista-SP,10857.0
+Portuguesa-RJ,52517.0
+Audax-RJ,35559.0
+Fortaleza B,17954.0
+Anápolis,17568.0
+CRB U20,89207.0
+Quindío,2351.0
+CRB B,17952.0
+Campinense-PB,1753.0
+Monte Azul,25671.0
+Anápolis,25243.0
+S. Bernardo U20,96918.0
+Afogados,73545.0
+Botafogo U23,104282.0
+Retrô,76156.0
+Resende,16220.0
+Inter Limeira,308.0
+EC São Bernardo,40195.0
+Comercial-SP,8652.0
+Primavera,25558.0
+Prudente-SP,36166.0
+Taquaritinga-SP,27804.0
+Capivariano,3297.0
+Sertãozinho,3296.0
+Santa Clara U23,110983.0
+Fluminense-PI,87817.0
+Boavista,11266.0
+Hegelmann,69752.0
+Caxias-RS,9141.0
+Blumenau-SC,66492.0
+Santa Catarina,36963.0
+Democrata GV,3364.0
+Hercílio Luz,40196.0
+Eyisam Lumumba,39321.0
+Real Tamale,9087.0
+Power FC,72903.0
+JC Bobo Dioulasso,30975.0
+Hearts of Oak,3601.0
+Wa All Stars,18743.0
+Ul. Soccer A.,69171.0
+D'International,39320.0
+Spartaks,28936.0
+Tema Youth,11913.0
+Amidaus Prof.,39829.0
+Aduana,28374.0
+Aigles FC,39318.0
+Liberty Prof.,13607.0
+Asante Kotoko,502.0
+Medeama,31855.0
+Vila Real,7118.0
+Radnik,33328.0
+Feyenoord Ghana,9082.0
+BA United,47108.0
+Tema Youth Yth,51429.0
+H. Rostock II,402.0
+Markranstädt,4017.0
+S. Leipzig U19,8721.0
+Hertha BSC U19,2827.0
+FSV Frankfurt,293.0
+TeBe Berlin,101.0
+SV Wehen II,1324.0
+Rot-Weiß Erfurt,111.0
+Babelsberg 03,90.0
+K. Offenbach,107.0
+E. Cottbus II,847.0
+TuS Koblenz,996.0
+Hamburger SV II,389.0
+Magdeburg U19,4863.0
+D. Dresden U19,9056.0
+RW Erfurt II,2286.0
+FSV Zwickau,275.0
+Carl Zeiss Jena,113.0
+KFC Uerdingen,95.0
+Edelw. Arnstedt,18430.0
+Chern. Burgas,4494.0
+Sonnenhof-Gr.,2589.0
+Hammer SpVg,1179.0
+Türkiyemspor,1427.0
+RB Leipzig II,24293.0
+Eintracht Trier,104.0
+Stuttgart U19,2517.0
+Hoffenheim II,983.0
+SF Lotte,668.0
+Wolfsburg II,143.0
+Karsiyaka,2330.0
+Spfr. Siegen,63.0
+Hertha BSC II,45.0
+Győri ETO FC,6055.0
+SV Elversberg,64.0
+VfL Osnabrück,81.0
+Viktoria Köln,1622.0
+Inter Leipzig,44917.0
+Beşiktaş,114.0
+Zenit II,6082.0
+Hallescher FC,440.0
+Wehen Wiesbaden,108.0
+Chemie Leipzig,9572.0
+SV Sandhausen,254.0
+Arsenal U23,9249.0
+ZFC Meuselwitz,2643.0
+LSV Südwest,41855.0
+Nuremberg II,473.0
+RB Leipzig U17,32942.0
+SC Paderborn II,6604.0
+SC Verl,93.0
+Sligo Rovers,8780.0
+A. Klagenfurt,28760.0
+FV Illertissen,1468.0
+FC Dordrecht,1455.0
+NK Aluminij,11033.0
+RB Omiya,7452.0
+Haugesund,2761.0
+A. Salzburg,11853.0
+FC Anif,5469.0
+St. Pölten U18,7560.0
+Anif,5469.0
+Leobendorf,10149.0
+Zwettl,11560.0
+SV Absam,12616.0
+Rapid Wien II,7001.0
+Pohang St. U18,88017.0
+FC Augsburg II,5379.0
+Pasching/LASK,935.0
+Kuchl II,61272.0
+Vöcklamarkt,771.0
+Vöcklamarkt II,28900.0
+FC Stadlau,4406.0
+Coimbra,27323.0
+Parndorf II,10222.0
+RB Ghana,28962.0
+Eugendorf,10132.0
+ASKÖ Oedt,24830.0
+Real Bamako,1956.0
+USK Anif,5469.0
+FAL U18,4420.0
+SC Neusiedl/See,9114.0
+DNŠ Zavrč,23253.0
+FC Admira II,4375.0
+SV Lafnitz,19536.0
+NK Zagreb,5107.0
+USC Kita,51065.0
+Neumarkt,2981.0
+Rostov,1083.0
+St. Pölten Jun.,18532.0
+FAC,7443.0
+Seekirchen,4463.0
+SV Schwechat,4462.0
+Gwangju FC,30925.0
+OS Abobo,72504.0
+AKA Tirol U18,4389.0
+NK Osijek,327.0
+Bürmoos,23631.0
+Darica GB,12380.0
+Wiener SC,676.0
+Traiskirchen,20113.0
+SV Schalding,9624.0
+FC Wacker II,18344.0
+Juniors OÖ,935.0
+Amiens SC B,16671.0
+Chemnitzer FC,21.0
+AKA Salzb. U16,42826.0
+Karvina,13726.0
+Saalfelden,10172.0
+AKA LASK U18,4420.0
+Sturm Graz II,4443.0
+FC Bayern U19,1462.0
+Kazincbarcika,24031.0
+Bischofshofen,4436.0
+Diósgyőr,9241.0
+Amateure OÖ,935.0
+Fehérvár,11107.0
+W. Bremen II,87.0
+FC Lugano II,18051.0
+Lecce U20,5618.0
+Parma U19,5243.0
+TWL Elektra,14505.0
+Verona U20,16996.0
+Ulsan HD,3535.0
+SV Stripfing,20296.0
+Leiria,2639.0
+Wals-Grünau,18627.0
+Young Violets,4383.0
+Rovers Academy,73151.0
+Winterthur U19,110597.0
+St. Johann,17556.0
+UFC Hallein,82588.0
+Hertha Wels,23158.0
+Nyíregyháza,6058.0
+Lecco,5514.0
+Independente-SP,34153.0
+Foz do Iguaçu,33226.0
+Penapolense,27475.0
+FK Gabala,22010.0
+CQ Lifan,1326.0
+Treze,11086.0
+Terek Grozny,3725.0
+Ponte Preta U20,16805.0
+Umm Salal SC,10920.0
+Duque de Caxias,15656.0
+Corinthians U20,14876.0
+Itumbiara-GO,12421.0
+Juventus-SP,8144.0
+Boa Esporte,17561.0
+Brasiliense-DF,3973.0
+Espírito Santo,56272.0
+Lemense-SP,28491.0
+Mogi Mirim,1784.0
+GD Tourizense,6156.0
+Marília-SP,3334.0
+Caldas Novas,40184.0
+SJ dos Campos,145739.0
+CRAC (GO),12602.0
+WH Zall,6450.0
+Estrela-ES,10426.0
+Central,21409.0
+Kazma SC,13959.0
+São Miguel EC,28133.0
+Linense,20132.0
+Batatais-SP,21727.0
+BJ BSU Res.,43595.0
+Diriangén FC,15748.0
+Moto Club-MA,12009.0
+Veranópolis,9231.0
+Marítimo B,10787.0
+Super Power FC,21627.0
+Mamoré,25216.0
+Barbarense-SP,1278.0
+São José-SP,26731.0
+Sporting Macau,46299.0
+Colorado,21839.0
+Imperatriz,23778.0
+Atibaia-SP,33171.0
+Araçatuba,9480.0
+Desp. Huíla,39419.0
+Itapirense-SP,31958.0
+Ratchaburi FC,35387.0
+Al-Qadisiyah,26069.0
+Sun Source,42809.0
+Moldava n/B,20829.0
+EC São José,7535.0
+Fréjus-St-Raph.,30200.0
+Irtysh,10540.0
+Juara,87808.0
+Port FC,27092.0
+Sergipe,7816.0
+Songkhla Utd.,6724.0
+Évian,14171.0
+Atl. Uberlandia,56960.0
+FELDA United,36847.0
+SJZ Ever Bright,35272.0
+Rondoniense,96876.0
+Teplicka nad V.,49112.0
+SE Gama,7014.0
+Santa Rita-AL,20831.0
+Inter de Lages,46403.0
+Uberlândia,8825.0
+América-RN,1751.0
+PAS Lamia,3999.0
+BEC Tero Sasana,6726.0
+Passo Fundo,22690.0
+Naft Al-Wassat,52240.0
+Gangwon FC,21459.0
+Tiradentes-CE,31578.0
+Vitoria-SP,23873.0
+Ypiranga-RS,16869.0
+Bandirmaspor,20760.0
+Al-Riffa SC,12561.0
+Isernia,6203.0
+Iporá EC,57652.0
+Palmeiras U20,14807.0
+Terengganu FC,15838.0
+ACS Poli,36590.0
+UR Trabalhadore,13687.0
+Bangu-RJ,4745.0
+XV de Jaú,26384.0
+Novo Hamburgo,8794.0
+DL Transcen.,42226.0
+Cabofriense,11932.0
+Votuporanguense,45257.0
+Caratese,26251.0
+CA Bragantino B,22713.0
+Maringá,33003.0
+Luverdense-MT,21599.0
+Khon Kaen Utd.,53667.0
+Guarani-SC,25213.0
+Inter U20,15083.0
+Osasco-SP,28025.0
+Portuguesa-SP,7057.0
+Unipomezia,53561.0
+Brasil Pelotas,10560.0
+São Luiz,27355.0
+Ansan Greeners,57434.0
+Goianésia (GO),31428.0
+São Paulo U20,14708.0
+Muang Loei Utd.,60372.0
+Goiânia,5752.0
+Junior FC,11854.0
+Bragantino B,22713.0
+Metalist,83678.0
+Fluminense U23,96207.0
+Loko Moscow,932.0
+Camboriú,22925.0
+Al-Khaleej,6070.0
+FK Sochi,41231.0
+Deportivo Pasto,10090.0
+Desportivo U20,42746.0
+Rio Red Storm,64818.0
+Famalicão,3329.0
+Cianorte,16837.0
+Tigre,11831.0
+Famalicão U23,75337.0
+Amazonas,87727.0
+Houston 2,95336.0
+FC Rapid 1923,455.0
+Torreense S23,109718.0
+Osasco Sporting,21829.0
+Al-Ettifaq,7732.0
+Radnicki Nis,7567.0
+Omiya U18,24129.0
+Thespaku. Gunma,22178.0
+Nara Club,34997.0
+Oklahoma City,38946.0
+Velez Mostar,628.0
+Górnik Zabrze,428.0
+FC Imabari,37689.0
+Zaglebie Lubin,168.0
+Yamanashi Gak.,81745.0
+Tokai Uni,59877.0
+Cheongju FC,39418.0
+Veertien Mie,39353.0
+RB Omiya U18,24129.0
+Thundering Herd,38901.0
+Kochi Utd.,55744.0
+Vanr. Hachinohe,35000.0
+Hannan Univ.,23895.0
+Kamigaku HS,101052.0
+FC Ryukyu U18,72217.0
+Yoko. Musashino,23582.0
+Thespa Gunma,22178.0
+Bali United,49425.0
+Sanno Univ.,57428.0
+Ryukyu Okinawa,23569.0
+Ruch Chorzow,318.0
+Morecambe U18,18197.0
+Leeds United U23,20116.0
+Leeds U18,10161.0
+Peterborough,1072.0
+Fleetwood,11177.0
+Barnet,2804.0
+Elfsborg,1101.0
+Bradford,1027.0
+Watford U23,37993.0
+Stevenage,3684.0
+Al-Kharaitiyat,19585.0
+Barrow,6168.0
+UD Ibiza,13241.0
+Rotherham,1194.0
+Leeds U21,20116.0
+FC Sète 34,3520.0
+Le Havre B,15439.0
+US Orléans U19,50670.0
+SC Toulon,494.0
+SC Lyon,17768.0
+Paris FC B,38673.0
+Paris FC U19,20290.0
+US Saint-Malo,30612.0
+FC Bagnols Pont,30964.0
+Tambov,41201.0
+Tuzlaspor,39805.0
+FC Fleury 91,17442.0
+Bourg-en-Bresse,2972.0
+Gaz Metan,8104.0
+Slaven Belupo,2362.0
+FC Annecy,30204.0
+Bastia-Borgo,61431.0
+Manisa FK,48913.0
+Sète B,81626.0
+C. Rizespor,126.0
+Stade Briochin,1777.0
+US Lusitanos,2978.0
+Rayo Cantabria,10980.0
+Racing CFF,3318.0
+St-C Hénon,116469.0
+West Ham U21,9267.0
+Gaziantep FK,2832.0
+StadeLO,5499.0
+FC Winterthur,242.0
+Al-Bataeh CSC,78312.0
+Abha,40039.0
+Cannes,895.0
+Chelsea U23,9250.0
+AC Horsens,2414.0
+Vidi FC,11107.0
+Chelsea U21,9250.0
+Kairat Almaty,10482.0
+R. Strasbourg B,7968.0
+Strasbourg U19,11199.0
+F91 Dudelange,853.0
+SönderjyskE,5817.0
+Kayserispor,3205.0
+IMT Belgrad,32113.0
+AS Nancy B,10840.0
+Torreense,2432.0
+AF Darou Salam,72315.0
+Nordsjaelland,2778.0
+Jablonec,1322.0
+Avs FS,110302.0
+SK Beveren,28643.0
+Alem. Aachen,8.0

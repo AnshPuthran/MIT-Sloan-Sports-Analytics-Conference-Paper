@@ -1,0 +1,14 @@
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{parskip}
+\setlength{\parskip}{11pt}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\normalfont\fontsize{16}{19}\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\fontsize{12}{14}\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalfont\fontsize{12}{14}\bfseries}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{14pt}{7pt}
+\titlespacing*{\subsection}{0pt}{10pt}{5pt}
+\usepackage{etoolbox}
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}{\fontsize{18}{22}\selectfont\bfseries \@title\par}\end{center}\vspace{4pt}}
+\makeatother

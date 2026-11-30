@@ -1,0 +1,34 @@
+clubs: 116  rows: 107127  unique moves: 101099  mirrored dropped: 6028
+sister moves (unique, loans+permanent+free): 485
+rows by owner:
+mco
+CFG                                   12
+RedBull                               10
+NewCity Capital                        9
+A-Cap                                  6
+Blitzer Global Football Holdings       6
+Public Investment Fund                 5
+Grupo Pachuca                          4
+Tony Bloom                             4
+Gérard López                           4
+V Sports                               4
+Black Knight Football Group            4
+Eagle Football Holdings                3
+DSM Football World                     3
+Core Sports Capital                    3
+United World Group                     3
+Amber Capital                          3
+The Friedkin Group                     3
+Atlético Madrid                        3
+RedBird Capital Partners               3
+QSI                                    3
+Evangelos Marinakis Football Group     3
+BlueCo                                 2
+Pozzo Family                           2
+Mansour Group                          2
+Kroenke Sports & Entertainment         2
+King Power                             2
+Joe Mansueto                           2
+ALK Capital                            2
+Hobra                                  2
+INEOS                                  2

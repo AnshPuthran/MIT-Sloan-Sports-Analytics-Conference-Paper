@@ -1,0 +1,22 @@
+== Clubs that left an MCO (k = season - exit season; 3 seasons before vs 3 after) ==
+                  club                         owner  entry  exit  ppg_pre  ppg_post  ppg_did  rank_pct_did  spend_m_pre  spend_m_post  spend_m_did
+        Red Bull Ghana                 Red Bull GmbH   2008  2014      NaN       NaN      NaN           NaN         0.00          0.00          NaN
+                   ATK               Atlético Madrid   2014  2017     1.54      1.37    -0.15         -0.26         0.10          0.07        -0.03
+             Lille OSC                  Gérard López   2017  2020     1.57      1.80     0.28          0.07        68.33         30.83       -39.22
+              Barnsley   NewCity Capital (Chien Lee)   2017  2022     1.14      1.62     0.58          0.52         3.52          0.30       -26.82
+  Royal Excel Mouscron                  Gérard López   2020  2022     1.07       NaN      NaN           NaN         0.20          0.00          NaN
+             Den Bosch   NewCity Capital (Chien Lee)   2021  2024     1.01      1.39     0.44          0.39         0.00          0.00         0.21
+           KV Oostende   NewCity Capital (Chien Lee)   2020  2024     1.05       NaN      NaN           NaN         2.67          0.00          NaN
+            Esbjerg fB   NewCity Capital (Chien Lee)   2021  2024     1.85      1.52    -0.48         -0.06         0.00          0.21        -0.09
+Red Bull Bragantino II                 Red Bull GmbH   2007  2024      NaN       NaN      NaN           NaN         0.00          0.00          NaN
+                 Genoa A-Cap (formerly 777 Partners)   2021  2025     1.46      1.08      NaN           NaN        32.55         10.70          NaN
+         Vasco da Gama A-Cap (formerly 777 Partners)   2022  2025     1.23      1.31      NaN           NaN        20.46         20.65          NaN
+        Standard Liège A-Cap (formerly 777 Partners)   2022  2025     1.35      1.33      NaN           NaN         4.02         10.10          NaN
+        Mumbai City FC           City Football Group   2019  2025     1.98      1.92      NaN           NaN         0.13          0.00          NaN
+
+== Average change after leaving, relative to matched never-MCO clubs ==
+                 outcome  clubs  mean_did  median_did  ci_low  ci_high  p_signflip  share_negative
+         points per game      5     0.136       0.282  -0.229    0.466       0.559             0.4
+league finish percentile      5     0.134       0.075  -0.110    0.379       0.373             0.4
+           spend (EUR m)      5   -13.191      -0.091 -28.904    0.053       0.316             0.8
+       net spend (EUR m)      5   -12.899      -0.500 -31.071   -0.032       0.189             0.8

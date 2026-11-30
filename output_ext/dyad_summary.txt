@@ -1,0 +1,57 @@
+== Dyad panel ==
+pairs=6670  pair-seasons=155791  moves=4541
+            pair_seasons   moves  pairs_with_move  moves_per_100_pair_seasons
+same_owner                                                                   
+0                 154630  4043.0             1300                        2.61
+1                   1161   498.0               79                       42.89
+
+Both clubs owned (any group) in that season:
+            pair_seasons  moves  moves_per_100_pair_seasons
+same_owner                                                 
+0                  24521  848.0                        3.46
+1                   1161  498.0                       42.89
+
+== PPML: incidence-rate ratio for same-owner pairs ==
+                      spec  n_obs  moves    IRR  ci_low  ci_high   p
+               M1 baseline 155791   4541 15.933  10.966   23.151 0.0
+M2 drop academy/farm pairs 155751   4495 16.850  11.126   25.519 0.0
+  M3 only years both owned  25682   1346 14.798  10.886   20.118 0.0
+    M4 drop Red Bull pairs 131233   3940 16.743  10.741   26.098 0.0
+         M5 drop CFG pairs 127704   3878 16.175  10.533   24.838 0.0
+            M6 2015 onward  70971   2471 14.676  10.567   20.384 0.0
+     M7 pair fixed effects  34123   4541 12.020   7.507   19.246 0.0
+
+Permutation of group labels across clubs (200 draws): observed IRR 15.93; null median 0.92, 95th pct 2.10; two-sided p = 0.000
+
+== Gradient boosting, held-out pairs (20 grouped splits) ==
+splits                 20.0000
+auc_with                0.8568
+auc_without             0.8487
+auc_gain                0.0081
+auc_gain_sd             0.0030
+logloss_with            0.0816
+logloss_without         0.0836
+perm_imp_same_owner     0.0119
+perm_imp_both_owned     0.0023
+perm_imp_same_country   0.1836
+perm_imp_log_lo         0.1195
+perm_imp_log_hi         0.0092
+perm_imp_start          0.0042
+
+Top pairs by moves:
+            name_a              name_b  moves  same_owner_seasons
+           Udinese             Watford   72.0                  14
+ Red Bull Salzburg        FC Liefering   46.0                  14
+           Pachuca                León   46.0                  16
+          AC Milan               Genoa   45.0                   0
+ Red Bull Salzburg          RB Leipzig   27.0                  17
+           AS Roma               Genoa   27.0                   0
+             Genoa             Palermo   26.0                   0
+        Olympiacos   Nottingham Forest   22.0                   9
+   Manchester City              Girona   20.0                   9
+          SC Braga             Rio Ave   19.0                   0
+           FC Thun             FC Biel   19.0                   0
+             Genoa              Lugano   19.0                   0
+New York Red Bulls     Colorado Rapids   18.0                   0
+      Leeds United      Leicester City   18.0                   0
+     Vasco da Gama Red Bull Bragantino   18.0                   0

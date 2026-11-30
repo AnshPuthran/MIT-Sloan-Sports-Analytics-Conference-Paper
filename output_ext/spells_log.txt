@@ -1,0 +1,57 @@
+spells: 34697; sold: 27147; markup-eligible (both fees > 0): 3166
+markup-eligible by sale type:
+mco                                 sale_internal
+A-Cap                               False            338
+                                    True               1
+ALK Capital                         False             88
+Amber Capital                       False             83
+                                    True               1
+Atlético Madrid                     False              3
+Black Knight Football Group         False             72
+                                    True               0
+Blitzer Global Football Holdings    False             96
+                                    True               0
+BlueCo                              False            132
+                                    True               4
+CFG                                 False            245
+                                    True               6
+Core Sports Capital                 False              4
+                                    True               0
+DSM Football World                  False             11
+Eagle Football Holdings             False             98
+                                    True               3
+Evangelos Marinakis Football Group  False            125
+                                    True               7
+Grupo Pachuca                       False             21
+                                    True               1
+Gérard López                        False            115
+                                    True               1
+Hobra                               False             56
+                                    True               1
+INEOS                               False             60
+                                    True               1
+Joe Mansueto                        False             14
+                                    True               0
+King Power                          False             63
+                                    True               0
+Kroenke Sports & Entertainment      False             78
+                                    True               1
+Mansour Group                       False             19
+                                    True               1
+NewCity Capital                     False            152
+                                    True               0
+Pozzo Family                        False            158
+                                    True              19
+Public Investment Fund              False            115
+                                    True               1
+QSI                                 False            118
+                                    True               0
+RedBird Capital Partners            False            215
+                                    True               0
+RedBull                             False            193
+                                    True               8
+The Friedkin Group                  False            190
+Tony Bloom                          False             82
+                                    True               1
+United World Group                  False             53
+V Sports                            False            112

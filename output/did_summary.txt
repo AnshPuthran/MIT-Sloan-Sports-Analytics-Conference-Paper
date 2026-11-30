@@ -1,0 +1,44 @@
+== Stacked DiD: change after entry, relative to matched never-MCO clubs ==
+                 outcome  clubs  mean_did  ci_low  ci_high  p_signflip  pre_gap_treated_minus_control  mean_treated_pre  mean_treated_post
+         points per game     48     0.174   0.086    0.264       0.000                         -0.014             1.389              1.517
+league finish percentile     48     0.152   0.088    0.222       0.000                         -0.015             0.548              0.620
+   league tier (1 = top)     48    -0.011  -0.139    0.120       0.865                         -0.068             1.495              1.511
+           spend (EUR m)     48     8.870   2.204   16.882       0.012                          1.101            13.165             26.253
+       net spend (EUR m)     48     9.931   3.239   17.993       0.007                         -2.162            -0.070              9.253
+                arrivals     48    -0.741  -2.495    0.811       0.410                          0.747            19.144             17.718
+
+== Placebo: fake 'entry' three seasons early (k -3..-1 vs -6..-4) ==
+                 outcome  clubs  placebo_did  ci_low  ci_high  p_signflip
+         points per game     42        0.025  -0.058    0.111       0.556
+league finish percentile     42        0.011  -0.055    0.076       0.744
+   league tier (1 = top)     43        0.133   0.044    0.222       0.005
+           spend (EUR m)     47       -1.357  -5.155    2.129       0.499
+       net spend (EUR m)     47       -2.280  -6.092    1.011       0.225
+                arrivals     47       -0.109  -1.734    1.555       0.906
+
+== Heterogeneity (mean DiD) ==
+                 outcome             split                 group  clubs  mean_did  ci_low  ci_high
+         points per game top_tier_at_entry                 False     23     0.064  -0.057    0.176
+         points per game top_tier_at_entry                  True     25     0.276   0.153    0.397
+         points per game               era entered 2015 or later     40     0.126   0.033    0.220
+         points per game               era   entered before 2015      8     0.413   0.216    0.622
+league finish percentile top_tier_at_entry                 False     23     0.142   0.041    0.261
+league finish percentile top_tier_at_entry                  True     25     0.161   0.085    0.235
+league finish percentile               era entered 2015 or later     40     0.126   0.056    0.202
+league finish percentile               era   entered before 2015      8     0.283   0.159    0.407
+   league tier (1 = top) top_tier_at_entry                 False     23    -0.105  -0.299    0.090
+   league tier (1 = top) top_tier_at_entry                  True     25     0.075  -0.078    0.248
+   league tier (1 = top)               era entered 2015 or later     40     0.028  -0.124    0.179
+   league tier (1 = top)               era   entered before 2015      8    -0.206  -0.325   -0.091
+           spend (EUR m) top_tier_at_entry                 False     23     4.286   0.301    9.454
+           spend (EUR m) top_tier_at_entry                  True     25    13.087   1.101   27.312
+           spend (EUR m)               era entered 2015 or later     40     4.380  -0.528   10.061
+           spend (EUR m)               era   entered before 2015      8    31.321   4.184   67.072
+       net spend (EUR m) top_tier_at_entry                 False     23     2.821  -0.278    7.189
+       net spend (EUR m) top_tier_at_entry                  True     25    16.471   4.407   30.355
+       net spend (EUR m)               era entered 2015 or later     40     6.757   1.458   13.178
+       net spend (EUR m)               era   entered before 2015      8    25.799  -1.753   61.096
+                arrivals top_tier_at_entry                 False     23    -0.384  -3.483    2.023
+                arrivals top_tier_at_entry                  True     25    -1.069  -2.894    0.775
+                arrivals               era entered 2015 or later     40    -0.914  -2.929    0.798
+                arrivals               era   entered before 2015      8     0.125  -2.449    3.647

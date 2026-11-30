@@ -1,0 +1,66 @@
+completed loans found: 973
+after dropping returns in 2026 (censored): 926
+loan_type
+outside    879
+sister      28
+farm        19
+
+main sample (sister vs outside): 907  sister=28
+
+Counts:
+outcome    loan_again  released  sold  stay
+loan_type                                  
+outside           269       164   109   337
+sister             12         5     5     6
+
+Shares:
+outcome    loan_again  released   sold   stay
+loan_type                                    
+outside         0.306     0.187  0.124  0.383
+sister          0.429     0.179  0.179  0.214
+
+Unadjusted:
+   outcome  share_sister  share_outside  fisher_OR  fisher_p
+      stay         0.214          0.383      0.439     0.077
+      sold         0.179          0.124      1.536     0.383
+  released         0.179          0.187      0.948     1.000
+loan_again         0.429          0.306      1.701     0.212
+
+Adjusted odds ratios, sister vs outside loan (SE clustered by player):
+                                              spec  outcome     n  n_sister    OR  ci_low  ci_high     p           error
+                                              main     stay 907.0      28.0 0.477   0.198    1.146 0.098             NaN
+                                              main     sold 907.0      28.0 1.750   0.613    4.994 0.296             NaN
+                                              main released 907.0      28.0 1.627   0.513    5.154 0.408             NaN
+                        first loan per player-club     stay 623.0      20.0 0.632   0.235    1.704 0.365             NaN
+                        first loan per player-club     sold 623.0      20.0 1.666   0.503    5.517 0.403             NaN
+                        first loan per player-club released 623.0      20.0 1.998   0.426    9.368 0.380             NaN
+                       excl. academy-route players     stay 675.0      26.0 0.518   0.209    1.288 0.157             NaN
+                       excl. academy-route players     sold 675.0      26.0 2.022   0.681    5.999 0.205             NaN
+                       excl. academy-route players released 675.0      26.0 1.436   0.389    5.304 0.587             NaN
+                                    excl. Red Bull     stay 597.0      19.0 0.523   0.198    1.381 0.191             NaN
+                                    excl. Red Bull     sold 597.0      19.0 1.232   0.275    5.528 0.785             NaN
+                                    excl. Red Bull released 597.0      19.0 1.986   0.512    7.709 0.321             NaN
+                                         excl. CFG     stay 371.0      12.0 0.610   0.153    2.431 0.484             NaN
+                                         excl. CFG     sold 371.0      12.0 2.741   0.503   14.954 0.244             NaN
+                                         excl. CFG released   NaN       NaN   NaN     NaN      NaN   NaN Singular matrix
+                                      excl. BlueCo     stay 846.0      25.0 0.394   0.141    1.099 0.075             NaN
+                                      excl. BlueCo     sold 846.0      25.0 1.778   0.615    5.137 0.288             NaN
+                                      excl. BlueCo released 846.0      25.0 1.637   0.516    5.188 0.403             NaN
+excl. loan_again (condition on a resolved outcome)     stay 626.0      16.0 0.324   0.099    1.069 0.064             NaN
+excl. loan_again (condition on a resolved outcome)     sold 626.0      16.0 2.038   0.685    6.062 0.200             NaN
+excl. loan_again (condition on a resolved outcome) released 626.0      16.0 1.876   0.521    6.759 0.336             NaN
+                                           club FE     stay 907.0      28.0 0.356   0.136    0.931 0.035             NaN
+                                           club FE     sold 907.0      28.0 2.754   0.810    9.364 0.105             NaN
+                                           club FE released 907.0      28.0 2.263   0.657    7.799 0.196             NaN
+
+Multinomial (reference = stay), sister coefficient:
+            RRR_vs_stay      p
+sold              2.781  0.118
+released          2.628  0.144
+loan_again        1.732  0.300
+
+Selection diagnostics (who gets sister loans?):
+           share_academy_route  share_bought_fee  median_acq_fee_m  share_loan_fee_paid
+loan_type                                                                              
+outside                  0.262             0.215              0.00                0.035
+sister                   0.071             0.750              1.82                0.000

@@ -1,0 +1,14 @@
+{
+  "raw_rows": 12182,
+  "future_rows_dropped": 7,
+  "rows_after_drop": 12175,
+  "unique_moves": 11802,
+  "fee_missing_share_rows": 0.199,
+  "seasons_covered": [
+    1991,
+    2026
+  ],
+  "clubs": 24,
+  "sister_unique_moves_strict": 208,
+  "farm_or_academy_flagged_rows": 446
+}

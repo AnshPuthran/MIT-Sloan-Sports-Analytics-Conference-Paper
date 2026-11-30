@@ -1,0 +1,117 @@
+club,tm_id,title,score,ok
+Manchester City,281,Manchester City,1.0,True
+New York City FC,40058,New York City FC,1.0,True
+Melbourne City,25580,Melbourne City FC,1.0,True
+Yokohama F. Marinos,3828,Yokohama F. Marinos,1.0,True
+Girona,12321,Girona FC,1.0,True
+Montevideo City Torque,37535,Montevideo City Torque,1.0,True
+Mumbai City FC,45274,Mumbai City FC,1.0,True
+Shenzhen Peng City,51120,Shenzhen Peng City,1.0,True
+Troyes,1095,ESTAC Troyes,0.71,True
+Lommel,5026,Lommel SK,1.0,True
+Palermo,458,Palermo FC,1.0,True
+Bahia,10010,Esporte Clube Bahia,0.45,True
+Red Bull Salzburg,409,Red Bull Salzburg,1.0,True
+New York Red Bulls,623,Red Bull New York,0.48,True
+Red Bull Bragantino II,22713,RB Bragantino B,0.75,True
+Red Bull Ghana,28962,Red Bull Ghana (- 2014),0.86,True
+RB Leipzig,23826,RB Leipzig,1.0,True
+FC Liefering,37024,FC Liefering,1.0,True
+Red Bull Bragantino,8793,Red Bull Bragantino,1.0,True
+RB Omiya Ardija,7452,RB Omiya Ardija,1.0,True
+Leeds United,399,Leeds United,1.0,True
+Paris FC,10004,Paris FC,1.0,True
+Paris Saint-Germain,583,Paris Saint-Germain,1.0,True
+SC Braga,1075,SC Braga,1.0,True
+KAS Eupen,1245,KAS Eupen,1.0,True
+OGC Nice,417,OGC Nice,1.0,True
+Barnsley,349,Barnsley FC,1.0,True
+FC Thun,938,FC Thun,1.0,True
+AS Nancy Lorraine,1159,AS Nancy-Lorraine,1.0,True
+KV Oostende,2861,KV Oostende (-2024),0.8,True
+Esbjerg fB,3426,Esbjerg fB,1.0,True
+Den Bosch,404,FC Den Bosch,1.0,True
+Kaiserslautern,2,1.FC Kaiserslautern,0.97,True
+GKS Tychy,1750,GKS Tychy,1.0,True
+Crystal Palace,873,Crystal Palace,1.0,True
+AD Alcorcón,11596,AD Alcorcón,1.0,True
+Estoril,1465,GD Estoril Praia,0.67,True
+SK Beveren,1073,KSK Beveren (-2010),0.67,True
+ADO Den Haag,1268,ADO Den Haag,1.0,True
+Brøndby IF,206,Bröndby IF,0.94,True
+Olympiacos,683,Olympiacos Piraeus,0.74,True
+Nottingham Forest,703,Nottingham Forest,1.0,True
+Rio Ave,2425,Rio Ave FC,1.0,True
+Lausanne-Sport,527,FC Lausanne-Sport,1.0,True
+Manchester United,985,Manchester United,1.0,True
+Bournemouth,989,AFC Bournemouth,1.0,True
+Lorient,1158,FC Lorient,1.0,True
+Auckland FC,118373,Auckland FC,1.0,True
+Moreirense,979,Moreirense FC,1.0,True
+Lyon,1041,Olympique Lyon,0.47,True
+Chelsea,631,Chelsea FC,1.0,True
+Strasbourg,667,RC Strasbourg Alsace,0.77,True
+Colorado Rapids,1247,Colorado Rapids,1.0,True
+Arsenal,11,Arsenal FC,1.0,True
+Brighton & Hove Albion,1237,Brighton &amp; Hove Albion,0.92,True
+Royale Union Saint-Gilloise,3948,Union Saint-Gilloise,0.86,True
+Heart of Midlothian,43,Heart of Midlothian FC,1.0,True
+Melbourne Victory,7006,Melbourne Victory,1.0,True
+Aston Villa,405,Aston Villa,1.0,True
+Vitória Guimarães,2420,Vitória Guimarães SC,1.0,True
+Real Unión,12405,Real Unión Club,1.0,True
+FC Annecy,30204,FC Annecy,1.0,True
+Sevilla,368,Sevilla FC,1.0,True
+Genoa,252,Genoa CFC,0.77,True
+Red Star Paris,1154,Red Star FC,0.74,True
+Standard Liège,3057,Standard Liège,1.0,True
+Vasco da Gama,978,Clube de Regatas Vasco da Gama,0.61,True
+Hertha BSC,44,Hertha BSC,1.0,True
+Botafogo,537,Botafogo de Futebol e Regatas,0.48,True
+RWD Molenbeek,2973,RWD Molenbeek (- 2002),0.86,True
+Burnley,1132,Burnley FC,1.0,True
+Espanyol,714,RCD Espanyol Barcelona,0.57,True
+Millonarios,2350,Millonarios FC,1.0,True
+Lens,826,RC Lens,1.0,True
+Real Zaragoza,142,Real Zaragoza,1.0,True
+Nordsjælland,2778,FC Nordsjælland,1.0,True
+San Diego FC,114977,San Diego FC,1.0,True
+Viktoria Pilsen,941,FC Viktoria Plzen,0.89,True
+TSV Hartberg,4467,TSV Hartberg,1.0,True
+Haladás Szombathely,649,Szombathelyi Haladás,0.59,True
+Clermont Foot,3524,Clermont Foot 63,0.92,True
+Austria Lustenau,541,SC Austria Lustenau,1.0,True
+FC Biel,2155,FC Biel-Bienne 1896,0.44,True
+Chicago Fire,432,Chicago Fire FC,1.0,True
+Lugano,2790,FC Lugano,1.0,True
+ATK,45278,ATK,1.0,True
+Atlético San Luis,40188,Atlético de San Luis,0.94,True
+Atlético Ottawa,79097,Atlético Ottawa,1.0,True
+TSG Hoffenheim,533,TSG 1899 Hoffenheim,0.87,True
+Académico de Viseu,7788,Académico Viseu FC,0.93,True
+Lille OSC,1082,LOSC Lille,0.59,True
+Boavista,2503,Boavista FC,1.0,True
+Royal Excel Mouscron,29228,Royal Excel Mouscron (-2022),0.9,True
+Bordeaux,40,FC Girondins Bordeaux,0.64,True
+AS Roma,12,AS Roma,1.0,True
+AS Cannes,895,AS Cannes,1.0,True
+Everton,29,Everton FC,1.0,True
+Toulouse,415,FC Toulouse,1.0,True
+Liverpool,31,Liverpool FC,1.0,True
+AC Milan,5,AC Milan,1.0,True
+Pachuca,4035,CF Pachuca,1.0,True
+León,4941,Club León FC,1.0,True
+Everton de Viña del Mar,7020,CD Everton,0.54,True
+Real Oviedo,2497,Real Oviedo,1.0,True
+Udinese,410,Udinese Calcio,0.7,True
+Watford,1010,Watford FC,1.0,True
+Newcastle United,762,Newcastle United,1.0,True
+Al-Hilal,1114,Al-Hilal SFC,0.82,True
+Al-Nassr,18544,Al-Nassr FC,1.0,True
+Al-Ahli,22722,Al-Ahli (Amman),0.71,True
+Al-Ittihad,13505,Al-Ittihad SC,1.0,True
+Leicester City,1003,Leicester City,1.0,True
+OH Leuven,2727,Oud-Heverlee Leuven,0.64,True
+Sheffield United,350,Sheffield United,1.0,True
+Beerschot,41274,Beerschot VA,0.9,True
+Châteauroux,1175,LB Châteauroux,0.92,True

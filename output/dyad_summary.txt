@@ -1,0 +1,57 @@
+== Dyad panel ==
+pairs=276  pair-seasons=3010  moves=289
+            pair_seasons  moves  pairs_with_move  moves_per_100_pair_seasons
+same_owner                                                                  
+0                   2347   59.0               23                        2.51
+1                    663  230.0               33                       34.69
+
+Both clubs owned (any group) in that season:
+            pair_seasons  moves  moves_per_100_pair_seasons
+same_owner                                                 
+0                    778   11.0                        1.41
+1                    663  230.0                       34.69
+
+== PPML: incidence-rate ratio for same-owner pairs ==
+                      spec  n_obs  moves    IRR  ci_low  ci_high     p
+               M1 baseline   3010    289 26.254  10.032   68.709 0.000
+M2 drop academy/farm pairs   2984    193 32.338   9.295  112.510 0.000
+  M3 only years both owned   1441    241 26.024   9.731   69.599 0.000
+    M4 drop Red Bull pairs    967    100 26.441   1.919  364.277 0.014
+         M5 drop CFG pairs    676    181 22.297   2.413  206.026 0.006
+            M6 2015 onward   2584    256 29.949   9.256   96.908 0.000
+     M7 pair fixed effects    622    289 13.687   2.252   83.201 0.004
+
+Permutation of group labels across clubs (500 draws): observed IRR 26.25; null median 0.90, 95th pct 2.87; two-sided p = 0.000
+
+== Gradient boosting, held-out pairs (20 grouped splits) ==
+splits                 20.0000
+auc_with                0.8513
+auc_without             0.7799
+auc_gain                0.0714
+auc_gain_sd             0.0305
+logloss_with            0.1538
+logloss_without         0.1718
+perm_imp_same_owner     0.1801
+perm_imp_both_owned    -0.0029
+perm_imp_same_country   0.0622
+perm_imp_log_lo         0.1124
+perm_imp_log_hi         0.0072
+perm_imp_start          0.0220
+
+Top pairs by moves:
+             name_a                 name_b  moves  same_owner_seasons
+  Red Bull Salzburg           FC Liefering   93.0                  14
+  Red Bull Salzburg             RB Leipzig   27.0                  17
+    Manchester City                 Girona   20.0                   9
+            Chelsea             Strasbourg   12.0                   3
+  Red Bull Salzburg     New York Red Bulls   10.0                  20
+    Manchester City                 Troyes    9.0                   6
+Red Bull Bragantino                  Bahia    7.0                   0
+ New York Red Bulls             RB Leipzig    7.0                  17
+             Troyes                 Lommel    6.0                   6
+    Manchester City         Melbourne City    5.0                  12
+            Chelsea             RB Leipzig    4.0                   0
+       Leeds United                Chelsea    4.0                   0
+             Lommel Montevideo City Torque    4.0                   6
+  Red Bull Salzburg    Red Bull Bragantino    4.0                   7
+    Manchester City                Chelsea    4.0                   0

@@ -1,0 +1,83 @@
+== A. Markup (sale fee / acquisition fee), sales with both fees > 0 ==
+Sister-club sales in the markup sample:
+          player                   club sale_season       sale_to  acq_fee_m  sale_fee_m    markup
+  Amadou Haidara      Red Bull Salzburg       18/19       Leipzig       0.80      19.000 23.750000
+      Naby Keïta      Red Bull Salzburg       16/17       Leipzig       1.50      29.750 19.833333
+  Benjamin Sesko      Red Bull Salzburg       23/24       Leipzig       2.50      31.650 12.660000
+ Dayot Upamecano      Red Bull Salzburg       16/17       Leipzig       2.20      18.500  8.409091
+  Yangel Herrera        Manchester City       23/24        Girona       1.00       5.000  5.000000
+  Valentín Barco             Strasbourg       26/27       Chelsea      10.00      40.000  4.000000
+           Sávio                 Troyes       24/25      Man City       6.50      25.000  3.846154
+Taty Castellanos Montevideo City Torque       18/19 New York City       0.15       0.425  2.833333
+  Thiago Martins    Yokohama F. Marinos       21/22 New York City       1.80       3.640  2.022222
+ Emmanuel Emegha             Strasbourg       26/27       Chelsea      13.00      25.000  1.923077
+    Mamadou Sarr             Strasbourg       25/26       Chelsea      10.00      14.000  1.400000
+   Dermane Karim                 Lommel       26/27        Troyes       2.10       2.500  1.190476
+ Nicolás Acevedo       New York City FC       24/25      EC Bahia       2.58       2.850  1.104651
+  Douglas Mendes    Red Bull Bragantino       23/24      Salzburg       2.00       2.000  1.000000
+  Mathis Amougou                Chelsea       25/26 R. Strasbourg      15.00      14.500  0.966667
+   Emil Forsberg             RB Leipzig       23/24      New York       3.70       3.000  0.810811
+        Fernando      Red Bull Salzburg       24/25 RB Bragantino       6.00       2.000  0.333333
+    Luan Cândido             RB Leipzig       21/22 RB Bragantino       8.00       1.500  0.187500
+
+Salzburg -> Leipzig sales in sample: 4
+
+                                   sample  n_sister  n_outside  mean_sister  mean_outside  ratio_of_means  p_permutation  p_mannwhitney  geo_ratio_FE  geo_ratio_p
+                    All sister vs outside        18        337        5.071         4.301           1.179          0.907          0.029         2.024        0.025
+              Excluding Salzburg->Leipzig        14        337        1.901         4.301           0.442          0.504          0.417         1.230        0.446
+                        CFG + BlueCo only        10        194        2.429         2.088           1.163          0.798          0.020         2.062        0.000
+Farm-side counted as sister (sensitivity)        18        337        5.071         4.301           1.179          0.911          0.029         2.024        0.025
+         Winsorised at outside p95 (8.6x)        18        337        3.376         1.963           1.719          0.058          0.028         2.024        0.025
+
+Leave-one-sister-sale-out (ratio of means):
+         dropped  ratio_of_means  p_permutation
+   Emil Forsberg           1.237          0.878
+  Thiago Martins           1.221          0.886
+      Naby Keïta           0.977          0.988
+ Dayot Upamecano           1.133          0.930
+  Yangel Herrera           1.180          0.910
+  Amadou Haidara           0.923          0.959
+    Luan Cândido           1.246          0.873
+Taty Castellanos           1.209          0.888
+        Fernando           1.244          0.876
+ Emmanuel Emegha           1.222          0.884
+ Nicolás Acevedo           1.233          0.884
+  Benjamin Sesko           1.075          0.961
+           Sávio           1.196          0.895
+  Valentín Barco           1.193          0.902
+    Mamadou Sarr           1.229          0.885
+  Douglas Mendes           1.235          0.882
+   Dermane Karim           1.232          0.883
+  Mathis Amougou           1.235          0.883
+
+                           sample    n  mean  median  geo_mean
+sale_type                                                     
+outside                      main  337  4.30    1.12      1.14
+sister                       main   18  5.07    1.97      2.32
+outside    excl Salzburg->Leipzig  337  4.30    1.12      1.14
+sister     excl Salzburg->Leipzig   14  1.90    1.30      1.36
+
+== B. Book profit under straight-line amortization (EUR m) ==
+                              amort_years  n_sister  n_outside  mean_sister  mean_outside  median_sister  median_outside  p_welch  p_mannwhitney  FE_diff  FE_p
+                                        5        47       1578        4.924         2.455          0.800             0.0    0.079          0.003    1.600 0.212
+                                        3        47       1578        5.346         3.067          0.800             0.0    0.117          0.006    1.189 0.367
+              5 (excl. Salzburg->Leipzig)        35       1578        3.723         2.455          0.400             0.0    0.363          0.032    0.158 0.900
+5 (fee-bearing sales only (sale fee > 0))        28        519        8.389         7.820          2.925             2.2    0.792          0.214   -0.346 0.861
+ 5 (fee-bearing, excl. Salzburg->Leipzig)        21        519        6.326         7.820          2.560             2.2    0.501          0.757   -2.713 0.177
+
+== C. Fee disclosure on sales (permanent exits only) ==
+    outcome  share_sister  share_outside  n_sister  n_outside  fisher_odds  fisher_p
+undisclosed         0.103          0.224        68       2482        2.521     0.017
+       free         0.338          0.539        68       2482        2.292     0.001
+
+Adjusted (group + era FE, clustered by selling club):
+    outcome  OR_sister     p  ci_low  ci_high
+undisclosed      0.390 0.219   0.087    1.749
+       free      0.484 0.005   0.293    0.799
+
+== D. How much of the sample has usable fees? ==
+         spells_sold  both_fees_positive  acq_fee_missing  sale_fee_missing
+group                                                                      
+BlueCo           110                  43                2                 7
+CFG             1405                 161              311               267
+RedBull         1090                 151              329               343

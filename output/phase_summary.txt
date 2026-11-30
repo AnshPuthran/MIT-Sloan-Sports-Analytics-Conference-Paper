@@ -1,0 +1,31 @@
+MCO clubs in panel: 116  club-seasons with data: 3241
+        clubs  club_seasons
+phase                      
+during    113           822
+post       13            28
+pre       108          2391
+
+Means by phase (pooled club-seasons):
+        tier   ppg  rank_pct  spend_m  income_m  net_spend_m  n_arr  n_dep
+phase                                                                     
+during  1.37  1.57      0.64    32.00     22.06         9.94  17.33  19.31
+post    1.57  1.54      0.62     8.87     22.96       -14.09  14.75  18.93
+pre     1.51  1.48      0.59     8.69      6.99         1.70  14.98  15.73
+
+Within-club changes between phases:
+        change    variable  clubs  mean_change  median_change  share_increase
+ pre -> during        tier     91       -0.082          0.000           0.253
+ pre -> during         ppg     91        0.068          0.010           0.527
+ pre -> during    rank_pct     91        0.058          0.012           0.538
+ pre -> during     spend_m    104       26.587          3.587           0.769
+ pre -> during net_spend_m    104       10.816          0.129           0.558
+during -> post        tier      9       -0.013          0.000           0.111
+during -> post         ppg      9        0.038          0.077           0.556
+during -> post    rank_pct      9        0.025         -0.035           0.444
+during -> post     spend_m     13       -4.442          0.000           0.231
+during -> post net_spend_m     13       -7.648         -0.283           0.231
+   pre -> post        tier      9        0.015          0.000           0.222
+   pre -> post         ppg      9       -0.021         -0.063           0.444
+   pre -> post    rank_pct      9       -0.040         -0.069           0.444
+   pre -> post     spend_m     12        2.920         -0.001           0.333
+   pre -> post net_spend_m     12       -8.656         -0.385           0.250

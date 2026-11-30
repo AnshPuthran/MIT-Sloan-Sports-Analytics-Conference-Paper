@@ -1,0 +1,8 @@
+model,variant,logloss,auc,acc
+gradient boosting,with sister flag,1.111,0.6576,0.4876
+gradient boosting,without,1.1113,0.657,0.487
+multinomial logit (L2),with sister flag,1.1227,0.6484,0.4806
+multinomial logit (L2),without,1.1224,0.6483,0.4801
+prior (no features),-,1.1787,0.5,0.4422
+random forest,with sister flag,1.1193,0.6528,0.4811
+random forest,without,1.1219,0.6513,0.4799
